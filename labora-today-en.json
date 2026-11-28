@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:35:26Z",
+  "generatedAt": "2026-11-28T23:42:35Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Byzantine Golden Legend",
-      "publishedAt": "2026-11-28T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/the-byzantine-golden-legend.html"
+      "title": "Music for the First Vespers of Advent",
+      "publishedAt": "2026-11-28T23:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/11/music-for-first-vespers-of-advent.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Bamberg Apocalypse (Part 2)",
-      "publishedAt": "2026-11-27T20:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/the-bamberg-apocalypse-part-2.html"
+      "title": "The Byzantine Golden Legend",
+      "publishedAt": "2026-11-28T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/11/the-byzantine-golden-legend.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -95,6 +95,14 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
+      "title": "The Bamberg Apocalypse (Part 2)",
+      "publishedAt": "2026-11-27T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/11/the-bamberg-apocalypse-part-2.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
       "title": "The End and the Beginning of the Church Year: Interlocking Clasps in the Hidden Season",
       "publishedAt": "2026-11-27T12:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/11/the-end-and-beginning-of-church-year.html"
@@ -108,14 +116,6 @@
       "url": "https://www.newliturgicalmovement.org/2026/11/an-excellent-new-resource-for-dominican.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "A Proper Hymn of St Catherine of Alexandria",
-      "publishedAt": "2026-11-25T21:10:16.321000Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/a-proper-hymn-of-st-catherine-of.html"
-    },
-    {
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-11-28T17:35:23Z",
-    "lastSucceeded": "2026-11-28T17:35:26Z",
+    "lastFetched": "2026-11-28T23:42:32Z",
+    "lastSucceeded": "2026-11-28T23:42:35Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
