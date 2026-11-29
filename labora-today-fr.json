@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:33:11Z",
+  "generatedAt": "2026-11-29T17:54:40Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -15,9 +15,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Des responsables pentecôtistes reçus au Vatican par Léon XIV",
-      "publishedAt": "2026-11-28T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-11/vatican-responsables-pentecotistes-pape-leon-xiv-audience.html"
+      "title": "Angélus: l'Avent nous invite à écouter la voix de Dieu dans le silence",
+      "publishedAt": "2026-11-29T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-11/angelus-avent-pape-leon-xiv-dieu-decembre-29-vatican.html"
     },
     {
       "source": "Riposte Catholique",
@@ -47,9 +47,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV à la marine italienne : construisez la paix en œuvrant pour le bien commun",
-      "publishedAt": "2026-11-28T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-11/pape-leon-xiv-audience-discours-corps-commissariat-militaire.html"
+      "title": "Dans une paroisse romaine, le Pape invite la jeunesse à participer à la mission de l'Église",
+      "publishedAt": "2026-11-29T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-11/leon-xiv-pape-jeunes-paroisse-rome-carlo-da-sezze-italie.html"
     },
     {
       "source": "Riposte Catholique",
@@ -63,17 +63,17 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Onze martyrs béatifiés à Madrid par le cardinal Semeraro",
+      "title": "«PodLectio»: depuis la Terre Sainte, la consolation de la Parole de Dieu",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-11/beatification-martyrs-espagne-saints-semeraro.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-11/terre-sainte-podcast-temps-avent-custode-dieu-vatican-noel.html"
     },
     {
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Le Pape encourage à la quête de la Vérité qui unit les traditions religieuses",
-      "publishedAt": "2026-11-28T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-11/pape-unite-dialogue-interreligieux-saint-augustin-verite.html"
+      "title": "Le Pape invite à prendre exemple sur les onze martyrs béatifiés en Espagne",
+      "publishedAt": "2026-11-29T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-11/pape-leon-xiv-beatification-martyrs-espagnol-avent-angelus-avent.html"
     },
     {
       "source": "Riposte Catholique",
@@ -87,25 +87,25 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Le Saint-Siège enjoint à fonder les télécommunications sur l'équité et le bien commun",
+      "title": "Onze martyrs béatifiés à Madrid par le cardinal Semeraro",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-11/saint-siege-ia-conference-telecommunications-doha.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-11/beatification-martyrs-espagne-saints-semeraro.html"
     },
     {
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "À Sant’Andrea delle Fratte, le Pape, évêque de Rome et pasteur de l'Église universelle",
-      "publishedAt": "2026-11-27T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-11/messe-pape-paroisse-rome-homelie-conversion-vierge.html"
+      "title": "Des responsables pentecôtistes reçus au Vatican par Léon XIV",
+      "publishedAt": "2026-11-28T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-11/vatican-responsables-pentecotistes-pape-leon-xiv-audience.html"
     },
     {
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Le Pape exhorte les supérieurs religieux à «servir avec charité» pour favoriser l'unité",
-      "publishedAt": "2026-11-26T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-11/leon-xiv-invite-religieux-monde-entier-servir-paix-desarmee.html"
+      "title": "Léon XIV à la marine italienne : construisez la paix en œuvrant pour le bien commun",
+      "publishedAt": "2026-11-28T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-11/pape-leon-xiv-audience-discours-corps-commissariat-militaire.html"
     },
     {
       "source": "Riposte Catholique",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-11-29T07:33:07Z",
-    "lastSucceeded": "2026-11-29T07:33:11Z",
+    "lastFetched": "2026-11-29T17:54:34Z",
+    "lastSucceeded": "2026-11-29T17:54:40Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:33:07Z",
+  "generatedAt": "2026-11-29T17:54:33Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Music for the First Vespers of Advent",
-      "publishedAt": "2026-11-28T23:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/music-for-first-vespers-of-advent.html"
+      "title": "The First Sunday of Advent 2026",
+      "publishedAt": "2026-11-29T12:30:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/11/the-first-sunday-of-advent-2026.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Byzantine Golden Legend",
-      "publishedAt": "2026-11-28T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/the-byzantine-golden-legend.html"
+      "title": "Music for the First Vespers of Advent",
+      "publishedAt": "2026-11-28T23:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/11/music-for-first-vespers-of-advent.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -95,6 +95,14 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
+      "title": "The Byzantine Golden Legend",
+      "publishedAt": "2026-11-28T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/11/the-byzantine-golden-legend.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
       "title": "The Bamberg Apocalypse (Part 2)",
       "publishedAt": "2026-11-27T20:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/11/the-bamberg-apocalypse-part-2.html"
@@ -108,14 +116,6 @@
       "url": "https://www.newliturgicalmovement.org/2026/11/the-end-and-beginning-of-church-year.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "An Excellent New Resource for the Dominican Rite",
-      "publishedAt": "2026-11-26T14:15:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/an-excellent-new-resource-for-dominican.html"
-    },
-    {
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-11-29T07:33:05Z",
-    "lastSucceeded": "2026-11-29T07:33:07Z",
+    "lastFetched": "2026-11-29T17:54:30Z",
+    "lastSucceeded": "2026-11-29T17:54:33Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
