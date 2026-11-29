@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-28T23:42:35Z",
+  "generatedAt": "2026-11-29T07:33:07Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Saturday of the Thirty-Fourth Week of Ordinary Time",
-    "date": "2026-11-28",
-    "url": "https://opusdei.org/en/meditation/meditations-saturday-of-the-thirty-fourth-week-of-ordinary-time/",
-    "subtitle": "Some reflections that can assist our prayer during the thirty-fourth week of Ordinary Time. The topics are: a vigilant attitude; virtues free us; virtues unite us with others."
+    "title": "Meditations: Sunday of the First Week of Advent (Year B)",
+    "date": "2026-11-29",
+    "url": "https://opusdei.org/en/meditation/sunday-of-the-first-week-of-advent/",
+    "subtitle": "Some reflections that can assist our prayer as we begin the season of Advent."
   },
   "headlines": [
     {
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-11-28T23:42:32Z",
-    "lastSucceeded": "2026-11-28T23:42:35Z",
+    "lastFetched": "2026-11-29T07:33:05Z",
+    "lastSucceeded": "2026-11-29T07:33:07Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
