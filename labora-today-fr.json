@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-29T17:54:40Z",
+  "generatedAt": "2026-11-30T00:21:31Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : 1er dimanche de l’Avent (année B)",
-    "date": "2026-11-29",
-    "url": "https://opusdei.org/fr/meditation/1er-dimanche-de-lavent-annee-b/",
-    "subtitle": "Réflexion pour la méditation du premier dimanche de l'Avent. Les thèmes proposés sont les suivants : recommencer chaque jour ; s'appuyer sur la grâce de Dieu ; avoir confiance en son aide."
+    "title": "Méditation : Premier jour de la neuvaine en l’honneur de l’Immaculée Conception",
+    "date": "2026-11-30",
+    "url": "https://opusdei.org/fr/meditation/meditation-30-novembre-premier-jour-de-la-neuvaine-en-lhonneur-de-limmaculee/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : Marie, bienheureuse ; la perplexité des auditeurs ; la grandeur de la Vierge Marie."
   },
   "headlines": [
     {
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-11-29T17:54:34Z",
-    "lastSucceeded": "2026-11-29T17:54:40Z",
+    "lastFetched": "2026-11-30T00:21:23Z",
+    "lastSucceeded": "2026-11-30T00:21:31Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

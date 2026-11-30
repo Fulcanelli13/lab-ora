@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-29T17:54:33Z",
+  "generatedAt": "2026-11-30T00:21:23Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Sunday of the First Week of Advent (Year B)",
-    "date": "2026-11-29",
-    "url": "https://opusdei.org/en/meditation/sunday-of-the-first-week-of-advent/",
-    "subtitle": "Some reflections that can assist our prayer as we begin the season of Advent."
+    "title": "Meditations: Monday of the First Week of Advent",
+    "date": "2026-11-30",
+    "url": "https://opusdei.org/en/meditation/meditations-monday-of-the-first-week-of-advent/",
+    "subtitle": "Some reflections that can guide our prayer as we begin a new liturgical year in the Church."
   },
   "headlines": [
     {
@@ -92,6 +92,14 @@
       "url": "https://advaticanum.com/article/italian-church-releases-long-awaited-abuse-report-but-28-dioceses-fail-to-participate/"
     },
     {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Credential Letters of the Ambassador of Ireland to the Holy See",
+      "publishedAt": "2026-11-28T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/28/261128b.html"
+    },
+    {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
@@ -100,34 +108,26 @@
       "url": "https://www.newliturgicalmovement.org/2026/11/the-byzantine-golden-legend.html"
     },
     {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Audience with participants in the International Conference on Saint Augustine",
+      "publishedAt": "2026-11-28T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/28/261128d.html"
+    },
+    {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
       "title": "The Bamberg Apocalypse (Part 2)",
       "publishedAt": "2026-11-27T20:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/11/the-bamberg-apocalypse-part-2.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The End and the Beginning of the Church Year: Interlocking Clasps in the Hidden Season",
-      "publishedAt": "2026-11-27T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/the-end-and-beginning-of-church-year.html"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Pope Leo XIV thanks researchers behind major study finding Traditional Latin Mass Catholics largely accept Vatican II",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-thanks-researchers-behind-major-study-finding-traditional-latin-mass-catholics-largely-accept-vatican-ii/"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-11-29T17:54:30Z",
-    "lastSucceeded": "2026-11-29T17:54:33Z",
+    "lastFetched": "2026-11-30T00:21:20Z",
+    "lastSucceeded": "2026-11-30T00:21:23Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,13 +151,13 @@
       }
     },
     "itemCounts": {
-      "vatican": 4,
+      "vatican": 3,
       "outside_walls": 3,
-      "official": 2,
-      "tradition": 5
+      "official": 4,
+      "tradition": 4
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 3,
+    "duplicatesRemoved": 1,
     "policy": {
       "target": 14,
       "hardMax": 15,
