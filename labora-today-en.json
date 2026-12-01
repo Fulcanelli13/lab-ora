@@ -1,16 +1,48 @@
 {
-  "generatedAt": "2026-11-30T13:48:16Z",
+  "generatedAt": "2026-12-01T05:49:03Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Monday of the First Week of Advent",
-    "date": "2026-11-30",
-    "url": "https://opusdei.org/en/meditation/meditations-monday-of-the-first-week-of-advent/",
-    "subtitle": "Some reflections that can guide our prayer as we begin a new liturgical year in the Church."
+    "title": "Meditations: Novena to the Immaculate Conception, Day 2 (1 December)",
+    "date": "2026-12-01",
+    "url": "https://opusdei.org/en/meditation/1-december-2nd-day-of-the-novena-to-the-immaculate-conception/",
+    "subtitle": "In preparation for the feast of the Immaculate Conception, here are some ideas to reflect on during the novena."
   },
   "headlines": [
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Pope Francis wanted to ordain married men but feared opposition, Cardinal Fernández says",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-francis-wanted-to-ordain-married-men-but-feared-opposition-cardinal-fernandez-says/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Exclusive interview – Cardinal Kikuchi: There is value in preserving pre-Vatican II liturgies",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/exclusive-interview-cardinal-kikuchi-there-is-value-in-preserving-pre-vatican-ii-liturgies/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Resignations and Appointments",
+      "publishedAt": "2026-11-30T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/30/261130c.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "An Altarpiece of St Andrew the Apostle",
+      "publishedAt": "2026-11-30T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/11/an-altarpiece-of-st-andrew-apostle.html"
+    },
     {
       "source": "Ad Vaticanum",
       "lane": "vatican",
@@ -31,17 +63,17 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Resignations and Appointments",
+      "title": "Audience of the Holy Father Leo XIV with participants in the Plenary Assembly of the Pontifical Committee for International Eucharistic Congresses",
       "publishedAt": "2026-11-30T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/30/261130c.html"
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/30/261130f.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "An Altarpiece of St Andrew the Apostle",
-      "publishedAt": "2026-11-30T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/an-altarpiece-of-st-andrew-apostle.html"
+      "title": "The First Sunday of Advent 2026",
+      "publishedAt": "2026-11-29T12:30:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/11/the-first-sunday-of-advent-2026.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -71,38 +103,6 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The First Sunday of Advent 2026",
-      "publishedAt": "2026-11-29T12:30:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/the-first-sunday-of-advent-2026.html"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "‘No one is excluded’: Papal Almoner on traditional Catholics and Pope Leo’s charitable priorities",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/no-one-is-excluded-papal-almoner-on-traditional-catholics-and-pope-leos-charitable-priorities/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Vatican appoints three commissioners to oversee Heralds of the Gospel",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/vatican-appoints-three-commissioners-to-oversee-heralds-of-the-gospel/"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Audience with the Vatican Chapter and the staff of the Fabric of Saint Peter and the Vicariate of Vatican City State",
-      "publishedAt": "2026-11-30T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/30/261130a.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
       "title": "Music for the First Vespers of Advent",
       "publishedAt": "2026-11-28T23:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/11/music-for-first-vespers-of-advent.html"
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-11-30T13:48:13Z",
-    "lastSucceeded": "2026-11-30T13:48:16Z",
+    "lastFetched": "2026-12-01T05:48:59Z",
+    "lastSucceeded": "2026-12-01T05:49:03Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
