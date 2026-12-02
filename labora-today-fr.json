@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-01T05:49:09Z",
+  "generatedAt": "2026-12-02T02:42:52Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : Deuxième jour de la neuvaine en l’honneur de l’Immaculée Conception",
-    "date": "2026-12-01",
-    "url": "https://opusdei.org/fr/meditation/meditation-1er-decembre-deuxieme-jour-de-la-neuvaine-en-lhonneur-de-limmaculee/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : La pauvreté de Bethléem ; la richesse de la Vierge Marie ; la valeur de chaque personne."
+    "title": "Méditation : Troisième jour de la neuvaine en l’honneur de l’Immaculée Conception",
+    "date": "2026-12-02",
+    "url": "https://opusdei.org/fr/meditation/meditation-2-decembre-troisieme-jour-de-la-neuvaine-en-lhonneur-de-limmaculee/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : Les Mages rencontrent la douceur ; la colère d’Hérode ; la terre des doux."
   },
   "headlines": [
     {
@@ -23,17 +23,25 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Angleterre : originaire du Nigeria, il devient évêque auxiliaire de Cardiff-Menevia",
-      "publishedAt": "2026-11-28T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219649"
+      "title": "Les facultés dont disposait la Fraternité Saint-Pie X ont été révoquées",
+      "publishedAt": "2026-12-01T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219660"
     },
     {
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "En Terre Sainte, le cardinal Gugerotti s'entretient avec le curé de Gaza",
+      "title": "Mauritanie et Saint-Siège, dix ans de dialogue: la diplomatie au service de la paix",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-11/cardinal-gugerotti-eglise-de-gaza-tragedie-humanitaire.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/mauritanie-vatican-dialogue-diplomatie-paix-solidarite-migration.html"
+    },
+    {
+      "source": "Paix Liturgique",
+      "lane": "tradition",
+      "language": "fr",
+      "title": "MGR ROBERT MUTSAERTS UN ÉVÊQUE !",
+      "publishedAt": "2026-12-01T12:00:00Z",
+      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4546"
     },
     {
       "source": "Vatican News",
@@ -47,17 +55,17 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Il parle du diable avec le pape François pour être ensuite créé cardinal",
+      "title": "Angleterre : originaire du Nigeria, il devient évêque auxiliaire de Cardiff-Menevia",
       "publishedAt": "2026-11-28T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219641"
+      "url": "https://riposte-catholique.fr/archives/219649"
     },
     {
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Cinq perles cachées dans le Journal intime du Pape François",
+      "title": "Le Saint-Siège clarifie la situation schismatique de la Fraternité Saint-Pie X",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-11/editorial-tornielli-journal-pape-francois.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/saint-siege-clarifie-definitivement-situation-schismatique.html"
     },
     {
       "source": "Vatican News",
@@ -71,25 +79,25 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Rome: le cardinal Müller célèbre la messe traditionnelle",
-      "publishedAt": "2026-11-26T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219634"
+      "title": "Il parle du diable avec le pape François pour être ensuite créé cardinal",
+      "publishedAt": "2026-11-28T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219641"
     },
     {
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "«PodLectio»: depuis la Terre Sainte, la consolation de la Parole de Dieu",
+      "title": "Vietnam-Saint-Siège: contacts renforcés en vue d’une éventuelle visite papale",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-11/terre-sainte-podcast-temps-avent-custode-dieu-vatican-noel.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/vietnam-saint-siege-travail-conjoint-relations-bilaterale-eglise.html"
     },
     {
-      "source": "Vatican News",
-      "lane": "vatican",
+      "source": "Riposte Catholique",
+      "lane": "outside_walls",
       "language": "fr",
-      "title": "Dans une paroisse romaine, le Pape exhorte les jeunes à s'engager",
-      "publishedAt": "2026-11-29T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-11/leon-xiv-pape-jeunes-paroisse-rome-carlo-da-sezze-italie.html"
+      "title": "Rome: le cardinal Müller célèbre la messe traditionnelle",
+      "publishedAt": "2026-11-26T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219634"
     },
     {
       "source": "Riposte Catholique",
@@ -100,34 +108,26 @@
       "url": "https://riposte-catholique.fr/archives/219623"
     },
     {
-      "source": "Riposte Catholique",
-      "lane": "outside_walls",
-      "language": "fr",
-      "title": "Publication du journal spirituel du pape François",
-      "publishedAt": "2026-11-24T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219616"
-    },
-    {
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Onze martyrs béatifiés à Madrid par le cardinal Semeraro",
+      "title": "Cinq perles cachées dans le Journal intime du Pape François",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-11/beatification-martyrs-espagne-saints-semeraro.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-11/editorial-tornielli-journal-pape-francois.html"
     },
     {
       "source": "Vatican News",
-      "lane": "official",
+      "lane": "vatican",
       "language": "fr",
-      "title": "Le Saint-Siège enjoint à fonder les télécommunications sur l'équité et le bien commun",
+      "title": "En décembre, Léon XIV invite à prier «pour les familles monoparentales»",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-11/saint-siege-ia-conference-telecommunications-doha.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/intention-priere-decembre-familles-monoparentale-eglise-soutient.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-01T05:49:04Z",
-    "lastSucceeded": "2026-12-01T05:49:09Z",
+    "lastFetched": "2026-12-02T02:42:43Z",
+    "lastSucceeded": "2026-12-02T02:42:52Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,8 +153,8 @@
     "itemCounts": {
       "vatican": 4,
       "outside_walls": 5,
-      "official": 5,
-      "tradition": 0
+      "official": 4,
+      "tradition": 1
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,

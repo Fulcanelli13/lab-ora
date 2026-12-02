@@ -1,23 +1,55 @@
 {
-  "generatedAt": "2026-12-01T05:49:03Z",
+  "generatedAt": "2026-12-02T02:42:43Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Novena to the Immaculate Conception, Day 2 (1 December)",
-    "date": "2026-12-01",
-    "url": "https://opusdei.org/en/meditation/1-december-2nd-day-of-the-novena-to-the-immaculate-conception/",
-    "subtitle": "In preparation for the feast of the Immaculate Conception, here are some ideas to reflect on during the novena."
+    "title": "Meditations: Wednesday of the First Week of Advent",
+    "date": "2026-12-02",
+    "url": "https://opusdei.org/en/meditation/wednesday-of-the-first-week-of-advent/",
+    "subtitle": "Some reflections that can assist our prayer during this time of Advent."
   },
   "headlines": [
     {
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
-      "title": "Pope Francis wanted to ordain married men but feared opposition, Cardinal Fernández says",
+      "title": "Vatican rules SSPX priests lack valid faculties for Confession and marriage after episcopal consecrations",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-francis-wanted-to-ordain-married-men-but-feared-opposition-cardinal-fernandez-says/"
+      "url": "https://advaticanum.com/article/vatican-rules-sspx-priests-lack-valid-faculties-for-confession-and-marriage-after-episcopal-consecrations/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Seventeen US bishops attend private seminars organised by New Ways Ministry",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/seventeen-us-bishops-attend-private-seminars-organised-by-new-ways-ministry/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Joint Press Release on the XIII Meeting of the Viet Nam – Holy See Joint Working Group, Monday, 30 November 2026",
+      "publishedAt": "2026-12-01T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/01/261201a.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "A Magnificent Pulpit Dedicated to St Andrew",
+      "publishedAt": "2026-12-01T19:03:37.192000Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/a-magnificent-pulpit-dedicated-to-st.html"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Pope Leo XIV summons cardinals to Rome for third extraordinary consistory",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-leo-xiv-summons-cardinals-to-rome-for-third-extraordinary-consistory/"
     },
     {
       "source": "Ad Vaticanum",
@@ -39,17 +71,17 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "An Altarpiece of St Andrew the Apostle",
-      "publishedAt": "2026-11-30T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/an-altarpiece-of-st-andrew-apostle.html"
+      "title": "Heroes and Saints: Dony Mac Manus and the Naval Academy’s Global War on Terrorism Memorial",
+      "publishedAt": "2026-12-01T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/heroes-and-saints-dony-mac-manus-and.html"
     },
     {
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
-      "title": "Pope Leo XIV makes two Vatican appointments and reforms Church’s prison ministry",
+      "title": "Pope Francis wanted to ordain married men but feared opposition, Cardinal Fernández says",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-makes-two-vatican-appointments-and-reforms-churchs-prison-ministry/"
+      "url": "https://advaticanum.com/article/pope-francis-wanted-to-ordain-married-men-but-feared-opposition-cardinal-fernandez-says/"
     },
     {
       "source": "Ad Vaticanum",
@@ -71,25 +103,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The First Sunday of Advent 2026",
-      "publishedAt": "2026-11-29T12:30:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/the-first-sunday-of-advent-2026.html"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Pope Francis’s private diary reveals encounters with the devil and a profound spiritual crisis",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-franciss-private-diary-reveals-encounters-with-the-devil-and-a-profound-spiritual-crisis/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Papal nuncio to Germany reminds Catholic leaders that synodality means listening to God",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/papal-nuncio-to-germany-reminds-catholic-leaders-that-synodality-means-listening-to-god/"
+      "title": "An Altarpiece of St Andrew the Apostle",
+      "publishedAt": "2026-11-30T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/11/an-altarpiece-of-st-andrew-apostle.html"
     },
     {
       "source": "Holy See Press Office",
@@ -100,34 +116,18 @@
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/30/261130b.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
+      "source": "Holy See Press Office",
+      "lane": "official",
       "language": "en",
-      "title": "Music for the First Vespers of Advent",
-      "publishedAt": "2026-11-28T23:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/music-for-first-vespers-of-advent.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The Byzantine Golden Legend",
-      "publishedAt": "2026-11-28T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/the-byzantine-golden-legend.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The Bamberg Apocalypse (Part 2)",
-      "publishedAt": "2026-11-27T20:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/the-bamberg-apocalypse-part-2.html"
+      "title": "Audience with the Vatican Chapter and the staff of the Fabric of Saint Peter and the Vicariate of Vatican City State",
+      "publishedAt": "2026-11-30T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/30/261130a.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-01T05:48:59Z",
-    "lastSucceeded": "2026-12-01T05:49:03Z",
+    "lastFetched": "2026-12-02T02:42:39Z",
+    "lastSucceeded": "2026-12-02T02:42:43Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,11 +153,11 @@
     "itemCounts": {
       "vatican": 3,
       "outside_walls": 3,
-      "official": 3,
-      "tradition": 5
+      "official": 5,
+      "tradition": 3
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 2,
+    "duplicatesRemoved": 0,
     "policy": {
       "target": 14,
       "hardMax": 15,
