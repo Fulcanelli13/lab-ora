@@ -1,23 +1,55 @@
 {
-  "generatedAt": "2026-12-03T02:26:11Z",
+  "generatedAt": "2026-12-04T04:23:25Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Thursday of the First Week in Advent",
-    "date": "2026-12-03",
-    "url": "https://opusdei.org/en/meditation/meditations-thursday-of-the-first-week-in-advent/",
-    "subtitle": "Some reflections that can assist our prayer during this time of Advent."
+    "title": "Meditations: Friday of the First Week of Advent",
+    "date": "2026-12-04",
+    "url": "https://opusdei.org/en/meditation/meditations-friday-of-the-first-week-of-advent/",
+    "subtitle": "Some reflections that can enrich our prayer during this season of Advent."
   },
   "headlines": [
     {
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
-      "title": "Pope Leo XIV condemns Israeli settler attacks on Christian places of worship in the West Bank",
+      "title": "Vatican safeguarding commission proposes ad limina-style mechanism for religious superiors",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-condemns-israeli-settler-attacks-on-christian-places-of-worship-in-the-west-bank/"
+      "url": "https://advaticanum.com/article/vatican-safeguarding-commission-proposes-ad-limina-style-mechanism-for-religious-superiors/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Young Catholics ‘almost universally’ favour deeper liturgical experience, says bishop",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/young-catholics-almost-universally-favour-deeper-liturgical-experience-says-bishop/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Audience of the Holy Father with participants in the General Assembly of the World Union of Catholic Teachers",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203e.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "The Church of St Francis Xavier in Lucerne, Switzerland",
+      "publishedAt": "2026-12-03T20:15:35.060000Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-church-of-st-francis-xavier-in.html"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Pope Leo XIV will not attend Davos, Vatican confirms",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-leo-xiv-will-not-attend-davos-vatican-confirms/"
     },
     {
       "source": "Ad Vaticanum",
@@ -31,25 +63,25 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-02T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/02/261202c.html"
+      "title": "Audiences",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203b.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Josquin des Prez’s O Virgo Virginum",
-      "publishedAt": "2026-12-02T20:45:07.857000Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/josquin-des-prezs-o-virgo-virginum.html"
+      "title": "The Bamberg Apocalypse (Part 3)",
+      "publishedAt": "2026-12-03T14:30:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-bamberg-apocalypse-part-3.html"
     },
     {
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
-      "title": "Pope Leo XIV reportedly considering invitation to headline World Economic Forum in Davos",
+      "title": "Pope Leo XIV condemns Israeli settler attacks on Christian places of worship in the West Bank",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-reportedly-considering-invitation-to-headline-world-economic-forum-in-davos/"
+      "url": "https://advaticanum.com/article/pope-leo-xiv-condemns-israeli-settler-attacks-on-christian-places-of-worship-in-the-west-bank/"
     },
     {
       "source": "Ad Vaticanum",
@@ -63,9 +95,25 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Audiences",
+      "title": "Audience with the Ambassadors of the Republic of Guinea-Bissau, the Kingdom of Norway, the Republic of Estonia, the Republic of Botswana and the Republic of the Marshall Islands",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203a.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "Josquin des Prez’s O Virgo Virginum",
+      "publishedAt": "2026-12-02T20:45:07.857000Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/josquin-des-prezs-o-virgo-virginum.html"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Resignations and Appointments",
       "publishedAt": "2026-12-02T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/02/261202b.html"
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/02/261202c.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -74,60 +122,12 @@
       "title": "Paul VI’s Arrival at John F. Kennedy Airport and Visit to St. Patrick’s on October 4, 1965",
       "publishedAt": "2026-12-02T12:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/paul-vis-arrival-at-john-f-kennedy.html"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Vatican rules SSPX priests lack valid faculties for Confession and marriage after episcopal consecrations",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/vatican-rules-sspx-priests-lack-valid-faculties-for-confession-and-marriage-after-episcopal-consecrations/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Exclusive interview – Cardinal Kikuchi: There is value in preserving pre-Vatican II liturgies",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/exclusive-interview-cardinal-kikuchi-there-is-value-in-preserving-pre-vatican-ii-liturgies/"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Audience of the Holy Father Leo XIV with participants in the Plenary Assembly of the Pontifical Committee for International Eucharistic Congresses",
-      "publishedAt": "2026-11-30T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/30/261130f.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "A Magnificent Pulpit Dedicated to St Andrew",
-      "publishedAt": "2026-12-01T19:03:37.192000Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/a-magnificent-pulpit-dedicated-to-st.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Heroes and Saints: Dony Mac Manus and the Naval Academy’s Global War on Terrorism Memorial",
-      "publishedAt": "2026-12-01T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/heroes-and-saints-dony-mac-manus-and.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "An Altarpiece of St Andrew the Apostle",
-      "publishedAt": "2026-11-30T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/11/an-altarpiece-of-st-andrew-apostle.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-03T02:26:07Z",
-    "lastSucceeded": "2026-12-03T02:26:11Z",
+    "lastFetched": "2026-12-04T04:23:22Z",
+    "lastSucceeded": "2026-12-04T04:23:25Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,11 +153,11 @@
     "itemCounts": {
       "vatican": 3,
       "outside_walls": 3,
-      "official": 3,
-      "tradition": 5
+      "official": 4,
+      "tradition": 4
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 2,
+    "duplicatesRemoved": 1,
     "policy": {
       "target": 14,
       "hardMax": 15,

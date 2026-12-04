@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-03T02:26:25Z",
+  "generatedAt": "2026-12-04T04:23:36Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : Quatrième jour de la neuvaine en l’honneur de l’Immaculée Conception",
-    "date": "2026-12-03",
-    "url": "https://opusdei.org/fr/meditation/meditation-3-decembre-quatrieme-jour-de-la-neuvaine-en-lhonneur-de-limmaculee/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : Pardonner à tous ; le don des larmes ; être une consolation pour Dieu."
+    "title": "Méditation : Cinquième jour de la neuvaine en l’honneur de l’Immaculée Conception",
+    "date": "2026-12-04",
+    "url": "https://opusdei.org/fr/meditation/meditation-4-decembre-cinquieme-jour-de-la-neuvaine-en-lhonneur-de-limmaculee/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : Faim et soif de Dieu ; un regard compatissant ; la nourriture de Jésus."
   },
   "headlines": [
     {
@@ -23,17 +23,17 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Les facultés dont disposait la Fraternité Saint-Pie X ont été révoquées",
-      "publishedAt": "2026-12-01T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219660"
+      "title": "La Fraternité Saint-Pie X répond à Rome",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219663"
     },
     {
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Pour le cardinal Parolin la communauté de travail doit témoigner de l’unité",
+      "title": "Le rapport de la Commission pour la protection des mineurs, «un exercice de vérité»",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/pour-cardinal-parolin-communaute-travail-doit-temoigner-unite.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/abus-commission-protection-des-mineurs-justice-vies-consacrees.html"
     },
     {
       "source": "Paix Liturgique",
@@ -44,12 +44,20 @@
       "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4540"
     },
     {
-      "source": "Vatican News",
-      "lane": "vatican",
+      "source": "Riposte Catholique",
+      "lane": "outside_walls",
       "language": "fr",
-      "title": "Le Pape dénonce les attaques «racistes» et «antichrétiennes» en Cisjordanie",
+      "title": "Les facultés dont disposait la Fraternité Saint-Pie X ont été révoquées",
+      "publishedAt": "2026-12-01T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219660"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "official",
+      "language": "fr",
+      "title": "3e rapport sur la protection des mineurs: «Ne séparez pas la justice de la vérité»",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-condamnation-attaque-raciste-antichretienne-cisjordanie.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/tutelle-mienurs-troisieme-rapport-annuel-justice-vie-conscree.html"
     },
     {
       "source": "Riposte Catholique",
@@ -63,17 +71,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "De l'huile d'olive produite par des chrétiens palestiniens a été offerte au Pape",
+      "title": "Pour le cardinal Parolin la communauté de travail doit témoigner de l’unité",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/huile-olive-chretiens-palestiniens-pape-eglises-orientales.html"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "vatican",
-      "language": "fr",
-      "title": "En décembre, Léon XIV invite à prier «pour les familles monoparentales»",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/intention-priere-decembre-familles-monoparentale-eglise-soutient.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/pour-cardinal-parolin-communaute-travail-doit-temoigner-unite.html"
     },
     {
       "source": "Riposte Catholique",
@@ -82,36 +82,12 @@
       "title": "Il parle du diable avec le pape François pour être ensuite créé cardinal",
       "publishedAt": "2026-11-28T12:00:00Z",
       "url": "https://riposte-catholique.fr/archives/219641"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "Mauritanie et Saint-Siège, dix ans de dialogue: la diplomatie au service de la paix",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/mauritanie-vatican-dialogue-diplomatie-paix-solidarite-migration.html"
-    },
-    {
-      "source": "Riposte Catholique",
-      "lane": "outside_walls",
-      "language": "fr",
-      "title": "Rome: le cardinal Müller célèbre la messe traditionnelle",
-      "publishedAt": "2026-11-26T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219634"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "Le Saint-Siège clarifie la situation schismatique de la Fraternité Saint-Pie X",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/saint-siege-clarifie-definitivement-situation-schismatique.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-03T02:26:11Z",
-    "lastSucceeded": "2026-12-03T02:26:25Z",
+    "lastFetched": "2026-12-04T04:23:25Z",
+    "lastSucceeded": "2026-12-04T04:23:36Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -135,9 +111,9 @@
       }
     },
     "itemCounts": {
-      "vatican": 3,
+      "vatican": 1,
       "outside_walls": 4,
-      "official": 4,
+      "official": 3,
       "tradition": 1
     },
     "discardedMalformed": 0,
