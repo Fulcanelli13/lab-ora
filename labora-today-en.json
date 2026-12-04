@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:55:28Z",
+  "generatedAt": "2026-12-04T22:31:41Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -23,9 +23,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "SSPX accuses Vatican of refusing to address canonical and doctrinal objections",
+      "title": "Archbishop Cordileone suggests traditional Latin Mass could help reunite Catholics and Orthodox",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/sspx-accuses-vatican-of-refusing-to-address-canonical-and-doctrinal-objections/"
+      "url": "https://advaticanum.com/article/archbishop-cordileone-suggests-traditional-latin-mass-could-help-reunite-catholics-and-orthodox/"
     },
     {
       "source": "Holy See Press Office",
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Customs of St. Nicholas and the Birth of Santa Claus",
-      "publishedAt": "2026-12-04T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-customs-of-st-nicholas-and-birth-of.html"
+      "title": "The Curious Case of the Nova Vulgata, Part 1: Lower Criticism at the Expense of God’s Word",
+      "publishedAt": "2026-12-04T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-1.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -55,9 +55,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Young Catholics ‘almost universally’ favour deeper liturgical experience, says bishop",
+      "title": "SSPX accuses Vatican of refusing to address canonical and doctrinal objections",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/young-catholics-almost-universally-favour-deeper-liturgical-experience-says-bishop/"
+      "url": "https://advaticanum.com/article/sspx-accuses-vatican-of-refusing-to-address-canonical-and-doctrinal-objections/"
     },
     {
       "source": "Holy See Press Office",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Church of St Francis Xavier in Lucerne, Switzerland",
-      "publishedAt": "2026-12-03T20:15:35.060000Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-church-of-st-francis-xavier-in.html"
+      "title": "The Customs of St. Nicholas and the Birth of Santa Claus",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-customs-of-st-nicholas-and-birth-of.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -87,9 +87,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Exclusive: Archbishop Viganò’s verified X account follows multiple pornographic profiles",
+      "title": "Young Catholics ‘almost universally’ favour deeper liturgical experience, says bishop",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/exclusive-archbishop-viganos-verified-x-account-follows-multiple-pornographic-profiles/"
+      "url": "https://advaticanum.com/article/young-catholics-almost-universally-favour-deeper-liturgical-experience-says-bishop/"
     },
     {
       "source": "Holy See Press Office",
@@ -103,9 +103,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Bamberg Apocalypse (Part 3)",
-      "publishedAt": "2026-12-03T14:30:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-bamberg-apocalypse-part-3.html"
+      "title": "The Church of St Francis Xavier in Lucerne, Switzerland",
+      "publishedAt": "2026-12-03T20:15:35.060000Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-church-of-st-francis-xavier-in.html"
     },
     {
       "source": "Holy See Press Office",
@@ -119,15 +119,15 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Josquin des Prez’s O Virgo Virginum",
-      "publishedAt": "2026-12-02T20:45:07.857000Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/josquin-des-prezs-o-virgo-virginum.html"
+      "title": "The Bamberg Apocalypse (Part 3)",
+      "publishedAt": "2026-12-03T14:30:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-bamberg-apocalypse-part-3.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-04T14:55:25Z",
-    "lastSucceeded": "2026-12-04T14:55:28Z",
+    "lastFetched": "2026-12-04T22:31:40Z",
+    "lastSucceeded": "2026-12-04T22:31:41Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

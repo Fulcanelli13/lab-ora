@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:55:38Z",
+  "generatedAt": "2026-12-04T22:31:51Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -12,12 +12,28 @@
   },
   "headlines": [
     {
-      "source": "Vatican News",
-      "lane": "vatican",
+      "source": "Riposte Catholique",
+      "lane": "outside_walls",
       "language": "fr",
-      "title": "Le Pape exprime sa solidarité envers les victimes des inondations au Pérou",
+      "title": "Deux patriarches catholiques de rite oriental démis de leur fonction par leur synode",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219665"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "official",
+      "language": "fr",
+      "title": "Première méditation de l’Avent: Ruth, figure de confiance et de fidélité",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-solidarite-victime-inondation-perou-piura-communaute-eglise.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/premiere-meditations-avent-ruth-figure-confiance-fidelite.html"
+    },
+    {
+      "source": "Paix Liturgique",
+      "lane": "tradition",
+      "language": "fr",
+      "title": "LA DÉCENNIE DÉCADENTE (2016/2026)",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4540"
     },
     {
       "source": "Riposte Catholique",
@@ -31,9 +47,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Première méditation de l’Avent: Ruth, figure de confiance et de fidélité",
+      "title": "Deux patriarches des Églises orientales ont été révoqués par leur synode",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/premiere-meditations-avent-ruth-figure-confiance-fidelite.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/les-patriarches-antioche-syriaques-et-cilicie-armeniens-revoques.html"
     },
     {
       "source": "Riposte Catholique",
@@ -47,9 +63,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Deux patriarches des Églises orientales ont été révoqués par leur synode",
+      "title": "Le rapport de la Commission pour la protection des mineurs, «un exercice de vérité»",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/les-patriarches-antioche-syriaques-et-cilicie-armeniens-revoques.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/abus-commission-protection-des-mineurs-justice-vies-consacrees.html"
     },
     {
       "source": "Riposte Catholique",
@@ -58,14 +74,6 @@
       "title": "Angleterre : originaire du Nigeria, il devient évêque auxiliaire de Cardiff-Menevia",
       "publishedAt": "2026-11-28T12:00:00Z",
       "url": "https://riposte-catholique.fr/archives/219649"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "Le rapport de la Commission pour la protection des mineurs, «un exercice de vérité»",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/abus-commission-protection-des-mineurs-justice-vies-consacrees.html"
     },
     {
       "source": "Riposte Catholique",
@@ -86,8 +94,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-04T14:55:28Z",
-    "lastSucceeded": "2026-12-04T14:55:38Z",
+    "lastFetched": "2026-12-04T22:31:41Z",
+    "lastSucceeded": "2026-12-04T22:31:51Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -111,10 +119,10 @@
       }
     },
     "itemCounts": {
-      "vatican": 1,
-      "outside_walls": 4,
+      "vatican": 0,
+      "outside_walls": 5,
       "official": 4,
-      "tradition": 0
+      "tradition": 1
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,
