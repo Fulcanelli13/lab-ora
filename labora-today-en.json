@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:23:25Z",
+  "generatedAt": "2026-12-04T14:55:28Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -11,6 +11,38 @@
     "subtitle": "Some reflections that can enrich our prayer during this season of Advent."
   },
   "headlines": [
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Papal preacher warns against excessive idealisation of the Virgin Mary",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/papal-preacher-warns-against-excessive-idealisation-of-the-virgin-mary/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "SSPX accuses Vatican of refusing to address canonical and doctrinal objections",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/sspx-accuses-vatican-of-refusing-to-address-canonical-and-doctrinal-objections/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Resignations and Appointments",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204c.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "The Customs of St. Nicholas and the Birth of Santa Claus",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-customs-of-st-nicholas-and-birth-of.html"
+    },
     {
       "source": "Ad Vaticanum",
       "lane": "vatican",
@@ -31,9 +63,9 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Audience of the Holy Father with participants in the General Assembly of the World Union of Catholic Teachers",
-      "publishedAt": "2026-12-03T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203e.html"
+      "title": "Audiences",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204b.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -63,9 +95,9 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Audiences",
+      "title": "Audience of the Holy Father with a delegation from the “Federación de Comunidades Judías de España”",
       "publishedAt": "2026-12-03T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203b.html"
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203f.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -76,28 +108,12 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/the-bamberg-apocalypse-part-3.html"
     },
     {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Pope Leo XIV condemns Israeli settler attacks on Christian places of worship in the West Bank",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-condemns-israeli-settler-attacks-on-christian-places-of-worship-in-the-west-bank/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Seventeen US bishops attend private seminars organised by New Ways Ministry",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/seventeen-us-bishops-attend-private-seminars-organised-by-new-ways-ministry/"
-    },
-    {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Audience with the Ambassadors of the Republic of Guinea-Bissau, the Kingdom of Norway, the Republic of Estonia, the Republic of Botswana and the Republic of the Marshall Islands",
+      "title": "Audience of the Holy Father with participants in the General Assembly of the World Union of Catholic Teachers",
       "publishedAt": "2026-12-03T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203a.html"
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203e.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -106,28 +122,12 @@
       "title": "Josquin des Prez’s O Virgo Virginum",
       "publishedAt": "2026-12-02T20:45:07.857000Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/josquin-des-prezs-o-virgo-virginum.html"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-02T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/02/261202c.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Paul VI’s Arrival at John F. Kennedy Airport and Visit to St. Patrick’s on October 4, 1965",
-      "publishedAt": "2026-12-02T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/paul-vis-arrival-at-john-f-kennedy.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-04T04:23:22Z",
-    "lastSucceeded": "2026-12-04T04:23:25Z",
+    "lastFetched": "2026-12-04T14:55:25Z",
+    "lastSucceeded": "2026-12-04T14:55:28Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

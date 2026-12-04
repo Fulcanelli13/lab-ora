@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:23:36Z",
+  "generatedAt": "2026-12-04T14:55:38Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -31,17 +31,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Le rapport de la Commission pour la protection des mineurs, «un exercice de vérité»",
+      "title": "Première méditation de l’Avent: Ruth, figure de confiance et de fidélité",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/abus-commission-protection-des-mineurs-justice-vies-consacrees.html"
-    },
-    {
-      "source": "Paix Liturgique",
-      "lane": "tradition",
-      "language": "fr",
-      "title": "LA DÉCENNIE DÉCADENTE (2016/2026)",
-      "publishedAt": "2026-12-03T12:00:00Z",
-      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4540"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/premiere-meditations-avent-ruth-figure-confiance-fidelite.html"
     },
     {
       "source": "Riposte Catholique",
@@ -55,9 +47,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "3e rapport sur la protection des mineurs: «Ne séparez pas la justice de la vérité»",
+      "title": "Deux patriarches des Églises orientales ont été révoqués par leur synode",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/tutelle-mienurs-troisieme-rapport-annuel-justice-vie-conscree.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/les-patriarches-antioche-syriaques-et-cilicie-armeniens-revoques.html"
     },
     {
       "source": "Riposte Catholique",
@@ -71,9 +63,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Pour le cardinal Parolin la communauté de travail doit témoigner de l’unité",
+      "title": "Le rapport de la Commission pour la protection des mineurs, «un exercice de vérité»",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/pour-cardinal-parolin-communaute-travail-doit-temoigner-unite.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/abus-commission-protection-des-mineurs-justice-vies-consacrees.html"
     },
     {
       "source": "Riposte Catholique",
@@ -82,12 +74,20 @@
       "title": "Il parle du diable avec le pape François pour être ensuite créé cardinal",
       "publishedAt": "2026-11-28T12:00:00Z",
       "url": "https://riposte-catholique.fr/archives/219641"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "official",
+      "language": "fr",
+      "title": "3e rapport sur la protection des mineurs: «Ne séparez pas la justice de la vérité»",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/tutelle-mienurs-troisieme-rapport-annuel-justice-vie-conscree.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-04T04:23:25Z",
-    "lastSucceeded": "2026-12-04T04:23:36Z",
+    "lastFetched": "2026-12-04T14:55:28Z",
+    "lastSucceeded": "2026-12-04T14:55:38Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -113,8 +113,8 @@
     "itemCounts": {
       "vatican": 1,
       "outside_walls": 4,
-      "official": 3,
-      "tradition": 1
+      "official": 4,
+      "tradition": 0
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,
