@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:53:15Z",
+  "generatedAt": "2026-12-05T18:03:29Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -31,17 +31,17 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-04T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204c.html"
+      "title": "Audiences",
+      "publishedAt": "2026-12-05T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/05/261205a.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Curious Case of the Nova Vulgata, Part 1: Lower Criticism at the Expense of God’s Word",
-      "publishedAt": "2026-12-04T20:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-1.html"
+      "title": "“Microphones Do Not Belong in Churches”: A Presentation by Dr Brian Butcher",
+      "publishedAt": "2026-12-05T13:45:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/microphones-do-not-belong-in-churches.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -63,17 +63,17 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Audiences",
+      "title": "Resignations and Appointments",
       "publishedAt": "2026-12-04T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204b.html"
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204c.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Customs of St. Nicholas and the Birth of Santa Claus",
-      "publishedAt": "2026-12-04T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-customs-of-st-nicholas-and-birth-of.html"
+      "title": "The Curious Case of the Nova Vulgata, Part 1: Lower Criticism at the Expense of God’s Word",
+      "publishedAt": "2026-12-04T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-1.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -103,6 +103,14 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
+      "title": "The Customs of St. Nicholas and the Birth of Santa Claus",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-customs-of-st-nicholas-and-birth-of.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
       "title": "The Church of St Francis Xavier in Lucerne, Switzerland",
       "publishedAt": "2026-12-03T20:15:35.060000Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-church-of-st-francis-xavier-in.html"
@@ -114,20 +122,12 @@
       "title": "Audience of the Holy Father with participants in the General Assembly of the World Union of Catholic Teachers",
       "publishedAt": "2026-12-03T12:00:00Z",
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203e.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The Bamberg Apocalypse (Part 3)",
-      "publishedAt": "2026-12-03T14:30:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-bamberg-apocalypse-part-3.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-05T07:53:12Z",
-    "lastSucceeded": "2026-12-05T07:53:15Z",
+    "lastFetched": "2026-12-05T18:03:26Z",
+    "lastSucceeded": "2026-12-05T18:03:29Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

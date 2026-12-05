@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:53:27Z",
+  "generatedAt": "2026-12-05T18:03:39Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -66,36 +66,12 @@
       "title": "Le rapport de la Commission pour la protection des mineurs, «un exercice de vérité»",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/abus-commission-protection-des-mineurs-justice-vies-consacrees.html"
-    },
-    {
-      "source": "Riposte Catholique",
-      "lane": "outside_walls",
-      "language": "fr",
-      "title": "Angleterre : originaire du Nigeria, il devient évêque auxiliaire de Cardiff-Menevia",
-      "publishedAt": "2026-11-28T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219649"
-    },
-    {
-      "source": "Riposte Catholique",
-      "lane": "outside_walls",
-      "language": "fr",
-      "title": "Il parle du diable avec le pape François pour être ensuite créé cardinal",
-      "publishedAt": "2026-11-28T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219641"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "3e rapport sur la protection des mineurs: «Ne séparez pas la justice de la vérité»",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/tutelle-mienurs-troisieme-rapport-annuel-justice-vie-conscree.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-05T07:53:15Z",
-    "lastSucceeded": "2026-12-05T07:53:27Z",
+    "lastFetched": "2026-12-05T18:03:29Z",
+    "lastSucceeded": "2026-12-05T18:03:39Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -120,8 +96,8 @@
     },
     "itemCounts": {
       "vatican": 0,
-      "outside_walls": 5,
-      "official": 4,
+      "outside_walls": 3,
+      "official": 3,
       "tradition": 1
     },
     "discardedMalformed": 0,
