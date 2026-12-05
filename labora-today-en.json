@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T22:31:41Z",
+  "generatedAt": "2026-12-05T07:53:15Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Friday of the First Week of Advent",
-    "date": "2026-12-04",
-    "url": "https://opusdei.org/en/meditation/meditations-friday-of-the-first-week-of-advent/",
-    "subtitle": "Some reflections that can enrich our prayer during this season of Advent."
+    "title": "Meditations: Saturday of the First Week of Advent",
+    "date": "2026-12-05",
+    "url": "https://opusdei.org/en/meditation/meditations-saturday-of-the-first-week-of-advent/",
+    "subtitle": "Some reflections that can enrich our prayer during this time of Advent."
   },
   "headlines": [
     {
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-04T22:31:40Z",
-    "lastSucceeded": "2026-12-04T22:31:41Z",
+    "lastFetched": "2026-12-05T07:53:12Z",
+    "lastSucceeded": "2026-12-05T07:53:15Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

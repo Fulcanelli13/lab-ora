@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T22:31:51Z",
+  "generatedAt": "2026-12-05T07:53:27Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : Cinquième jour de la neuvaine en l’honneur de l’Immaculée Conception",
-    "date": "2026-12-04",
-    "url": "https://opusdei.org/fr/meditation/meditation-4-decembre-cinquieme-jour-de-la-neuvaine-en-lhonneur-de-limmaculee/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : Faim et soif de Dieu ; un regard compatissant ; la nourriture de Jésus."
+    "title": "Méditation : Sixième jour de la neuvaine en l’honneur de l’Immaculée Conception",
+    "date": "2026-12-05",
+    "url": "https://opusdei.org/fr/meditation/meditation-5-decembre-sixieme-jour-de-la-neuvaine-en-lhonneur-de-limmaculee/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : Marie pousse notre cœur vers Dieu ; Mère de miséricorde ; reconnaître le pardon de Jésus."
   },
   "headlines": [
     {
@@ -94,8 +94,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-04T22:31:41Z",
-    "lastSucceeded": "2026-12-04T22:31:51Z",
+    "lastFetched": "2026-12-05T07:53:15Z",
+    "lastSucceeded": "2026-12-05T07:53:27Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
