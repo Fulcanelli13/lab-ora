@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T00:09:38Z",
+  "generatedAt": "2026-12-06T07:39:51Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Saturday of the First Week of Advent",
+    "title": "Meditations: Sunday of the Second Week of Advent (Year B)",
     "date": "2026-12-06",
-    "url": "https://opusdei.org/en/meditation/meditations-saturday-of-the-first-week-of-advent/",
-    "subtitle": "Some reflections that can enrich our prayer during this time of Advent."
+    "url": "https://opusdei.org/en/meditation/meditations-sunday-of-the-second-week-of-advent-year-b/",
+    "subtitle": "Some reflections that can assist our prayer in the second week of Advent. The topics are: God’s mercy and patience; a call to conversion; rejecting sin."
   },
   "headlines": [
     {
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-06T00:09:35Z",
-    "lastSucceeded": "2026-12-06T00:09:38Z",
+    "lastFetched": "2026-12-06T07:39:46Z",
+    "lastSucceeded": "2026-12-06T07:39:51Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:09:49Z",
+  "generatedAt": "2026-12-06T07:40:00Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -26,6 +26,14 @@
       "title": "Première méditation de l’Avent: Ruth, figure de confiance et de fidélité",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/premiere-meditations-avent-ruth-figure-confiance-fidelite.html"
+    },
+    {
+      "source": "Paix Liturgique",
+      "lane": "tradition",
+      "language": "fr",
+      "title": "LA DÉCENNIE DÉCADENTE (2016/2026)",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4540"
     },
     {
       "source": "Riposte Catholique",
@@ -62,8 +70,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-06T00:09:38Z",
-    "lastSucceeded": "2026-12-06T00:09:49Z",
+    "lastFetched": "2026-12-06T07:39:51Z",
+    "lastSucceeded": "2026-12-06T07:40:00Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -90,7 +98,7 @@
       "vatican": 0,
       "outside_walls": 3,
       "official": 3,
-      "tradition": 0
+      "tradition": 1
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,
