@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T18:03:29Z",
+  "generatedAt": "2026-12-06T00:09:38Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
     "title": "Meditations: Saturday of the First Week of Advent",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "url": "https://opusdei.org/en/meditation/meditations-saturday-of-the-first-week-of-advent/",
     "subtitle": "Some reflections that can enrich our prayer during this time of Advent."
   },
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "“Microphones Do Not Belong in Churches”: A Presentation by Dr Brian Butcher",
-      "publishedAt": "2026-12-05T13:45:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/microphones-do-not-belong-in-churches.html"
+      "title": "The Cathedral of St Gregory the Illuminator in Yerevan, Armenia",
+      "publishedAt": "2026-12-05T20:15:02.435000Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-cathedral-of-st-gregory-illuminator.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Curious Case of the Nova Vulgata, Part 1: Lower Criticism at the Expense of God’s Word",
-      "publishedAt": "2026-12-04T20:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-1.html"
+      "title": "“Microphones Do Not Belong in Churches”: A Presentation by Dr Brian Butcher",
+      "publishedAt": "2026-12-05T13:45:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/microphones-do-not-belong-in-churches.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -103,17 +103,17 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Customs of St. Nicholas and the Birth of Santa Claus",
-      "publishedAt": "2026-12-04T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-customs-of-st-nicholas-and-birth-of.html"
+      "title": "The Curious Case of the Nova Vulgata, Part 1: Lower Criticism at the Expense of God’s Word",
+      "publishedAt": "2026-12-04T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-1.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Church of St Francis Xavier in Lucerne, Switzerland",
-      "publishedAt": "2026-12-03T20:15:35.060000Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-church-of-st-francis-xavier-in.html"
+      "title": "The Customs of St. Nicholas and the Birth of Santa Claus",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-customs-of-st-nicholas-and-birth-of.html"
     },
     {
       "source": "Holy See Press Office",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-05T18:03:26Z",
-    "lastSucceeded": "2026-12-05T18:03:29Z",
+    "lastFetched": "2026-12-06T00:09:35Z",
+    "lastSucceeded": "2026-12-06T00:09:38Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

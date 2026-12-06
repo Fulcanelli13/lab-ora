@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-05T18:03:39Z",
+  "generatedAt": "2026-12-06T00:09:49Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : Sixième jour de la neuvaine en l’honneur de l’Immaculée Conception",
-    "date": "2026-12-05",
-    "url": "https://opusdei.org/fr/meditation/meditation-5-decembre-sixieme-jour-de-la-neuvaine-en-lhonneur-de-limmaculee/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : Marie pousse notre cœur vers Dieu ; Mère de miséricorde ; reconnaître le pardon de Jésus."
+    "title": "Méditation : Septième jour de la neuvaine en l’honneur de l’Immaculée Conception",
+    "date": "2026-12-06",
+    "url": "https://opusdei.org/fr/meditation/meditation-6-decembre-septieme-jour-de-la-neuvaine-en-lhonneur-de-limmaculee/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : remplir notre cœur ; le besoin de se purifier ; préambule de la vie éternelle."
   },
   "headlines": [
     {
@@ -26,14 +26,6 @@
       "title": "Première méditation de l’Avent: Ruth, figure de confiance et de fidélité",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/premiere-meditations-avent-ruth-figure-confiance-fidelite.html"
-    },
-    {
-      "source": "Paix Liturgique",
-      "lane": "tradition",
-      "language": "fr",
-      "title": "LA DÉCENNIE DÉCADENTE (2016/2026)",
-      "publishedAt": "2026-12-03T12:00:00Z",
-      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4540"
     },
     {
       "source": "Riposte Catholique",
@@ -70,8 +62,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-05T18:03:29Z",
-    "lastSucceeded": "2026-12-05T18:03:39Z",
+    "lastFetched": "2026-12-06T00:09:38Z",
+    "lastSucceeded": "2026-12-06T00:09:49Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -98,7 +90,7 @@
       "vatican": 0,
       "outside_walls": 3,
       "official": 3,
-      "tradition": 1
+      "tradition": 0
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,
