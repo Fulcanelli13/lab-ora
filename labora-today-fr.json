@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-06T07:40:00Z",
+  "generatedAt": "2026-12-06T17:55:59Z",
   "language": "fr",
-  "meditation": {
-    "source": "Opus Dei",
-    "lane": "meditation",
-    "language": "fr",
-    "title": "Méditation : Septième jour de la neuvaine en l’honneur de l’Immaculée Conception",
-    "date": "2026-12-06",
-    "url": "https://opusdei.org/fr/meditation/meditation-6-decembre-septieme-jour-de-la-neuvaine-en-lhonneur-de-limmaculee/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : remplir notre cœur ; le besoin de se purifier ; préambule de la vie éternelle."
-  },
+  "meditation": null,
   "headlines": [
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "Angélus: «que celui qui accueille Jésus renaisse à une vie nouvelle»",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/angelus-pape-leon-xiv-avent-preparer-naissance-jesus-renouveau.html"
+    },
     {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
@@ -34,6 +34,14 @@
       "title": "LA DÉCENNIE DÉCADENTE (2016/2026)",
       "publishedAt": "2026-12-03T12:00:00Z",
       "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4540"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "Léon XIV: «Aucune raison ne peut justifier la violence contre les civils» en Ukraine",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-leon-xiv-appels-angelus-ukraine-bande-de-gaza-guerre-paix.html"
     },
     {
       "source": "Riposte Catholique",
@@ -70,12 +78,13 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-06T07:39:51Z",
-    "lastSucceeded": "2026-12-06T07:40:00Z",
+    "lastFetched": "2026-12-06T17:55:36Z",
+    "lastSucceeded": "2026-12-06T17:55:59Z",
     "adapters": {
       "opus_dei": {
-        "ok": true,
-        "count": 1
+        "ok": false,
+        "count": 0,
+        "error": "TimeoutError: The read operation timed out"
       },
       "vatican_news_pape_fr": {
         "ok": true,
@@ -95,7 +104,7 @@
       }
     },
     "itemCounts": {
-      "vatican": 0,
+      "vatican": 2,
       "outside_walls": 3,
       "official": 3,
       "tradition": 1

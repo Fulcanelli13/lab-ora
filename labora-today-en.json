@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:39:51Z",
+  "generatedAt": "2026-12-06T17:55:36Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Cathedral of St Gregory the Illuminator in Yerevan, Armenia",
-      "publishedAt": "2026-12-05T20:15:02.435000Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-cathedral-of-st-gregory-illuminator.html"
+      "title": "The Second Sunday of Advent 2026",
+      "publishedAt": "2026-12-06T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-second-sunday-of-advent-2026.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "“Microphones Do Not Belong in Churches”: A Presentation by Dr Brian Butcher",
-      "publishedAt": "2026-12-05T13:45:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/microphones-do-not-belong-in-churches.html"
+      "title": "The Cathedral of St Gregory the Illuminator in Yerevan, Armenia",
+      "publishedAt": "2026-12-05T20:15:02.435000Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-cathedral-of-st-gregory-illuminator.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -103,6 +103,14 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
+      "title": "“Microphones Do Not Belong in Churches”: A Presentation by Dr Brian Butcher",
+      "publishedAt": "2026-12-05T13:45:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/microphones-do-not-belong-in-churches.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
       "title": "The Curious Case of the Nova Vulgata, Part 1: Lower Criticism at the Expense of God’s Word",
       "publishedAt": "2026-12-04T20:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-1.html"
@@ -114,20 +122,12 @@
       "title": "The Customs of St. Nicholas and the Birth of Santa Claus",
       "publishedAt": "2026-12-04T12:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-customs-of-st-nicholas-and-birth-of.html"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Audience of the Holy Father with participants in the General Assembly of the World Union of Catholic Teachers",
-      "publishedAt": "2026-12-03T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203e.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-06T07:39:46Z",
-    "lastSucceeded": "2026-12-06T07:39:51Z",
+    "lastFetched": "2026-12-06T17:55:30Z",
+    "lastSucceeded": "2026-12-06T17:55:36Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,8 +153,8 @@
     "itemCounts": {
       "vatican": 3,
       "outside_walls": 3,
-      "official": 4,
-      "tradition": 4
+      "official": 3,
+      "tradition": 5
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 1,
