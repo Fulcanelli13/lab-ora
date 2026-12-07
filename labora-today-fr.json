@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:18:15Z",
+  "generatedAt": "2026-12-07T13:35:47Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -12,14 +12,6 @@
   },
   "headlines": [
     {
-      "source": "Vatican News",
-      "lane": "vatican",
-      "language": "fr",
-      "title": "Angélus: «que celui qui accueille Jésus renaisse à une vie nouvelle»",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/angelus-pape-leon-xiv-avent-preparer-naissance-jesus-renouveau.html"
-    },
-    {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
@@ -31,25 +23,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Première méditation de l’Avent: Ruth, figure de confiance et de fidélité",
+      "title": "Prix Zayed, Ravasi: la fraternité, c’est construire l’harmonie dans la diversité",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/premiere-meditations-avent-ruth-figure-confiance-fidelite.html"
-    },
-    {
-      "source": "Paix Liturgique",
-      "lane": "tradition",
-      "language": "fr",
-      "title": "AUX ÉTATS-UNIS, SEUL LE CATHOLICISME TRADITIONNEL RÉSISTE À LA CRISE",
-      "publishedAt": "2026-12-07T12:00:00Z",
-      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4547"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "vatican",
-      "language": "fr",
-      "title": "Léon XIV: «Aucune raison ne peut justifier la violence contre les civils» en Ukraine",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-leon-xiv-appels-angelus-ukraine-bande-de-gaza-guerre-paix.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/prix-zayed-ravasi-fraternite-construire-l-harmonie-la-diversite.html"
     },
     {
       "source": "Riposte Catholique",
@@ -79,9 +55,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Le rapport de la Commission pour la protection des mineurs, «un exercice de vérité»",
+      "title": "Première méditation de l’Avent: Ruth, figure de confiance et de fidélité",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/abus-commission-protection-des-mineurs-justice-vies-consacrees.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/premiere-meditations-avent-ruth-figure-confiance-fidelite.html"
     },
     {
       "source": "Riposte Catholique",
@@ -94,8 +70,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-07T00:18:04Z",
-    "lastSucceeded": "2026-12-07T00:18:15Z",
+    "lastFetched": "2026-12-07T13:35:37Z",
+    "lastSucceeded": "2026-12-07T13:35:47Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -119,10 +95,10 @@
       }
     },
     "itemCounts": {
-      "vatican": 2,
+      "vatican": 0,
       "outside_walls": 4,
       "official": 3,
-      "tradition": 1
+      "tradition": 0
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,

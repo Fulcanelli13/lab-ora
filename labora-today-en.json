@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:18:03Z",
+  "generatedAt": "2026-12-07T13:35:37Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -23,25 +23,25 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Archbishop Cordileone suggests traditional Latin Mass could help reunite Catholics and Orthodox",
+      "title": "Cardinal Ghirlanda defends non-sacramental origin of governing authority in the Church",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/archbishop-cordileone-suggests-traditional-latin-mass-could-help-reunite-catholics-and-orthodox/"
+      "url": "https://advaticanum.com/article/cardinal-ghirlanda-defends-non-sacramental-origin-of-governing-authority-in-the-church/"
     },
     {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Audiences",
-      "publishedAt": "2026-12-05T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/05/261205a.html"
+      "title": "Resignations and Appointments",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/07/261207c.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "A Sequence for the Feast of St Nicholas",
-      "publishedAt": "2026-12-06T21:45:47.391000Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/a-sequence-for-feast-of-st-nicholas.html"
+      "title": "The Curious Case of the Nova Vulgata, Part 2: Non-Liturgical, Non-Christian Texts",
+      "publishedAt": "2026-12-07T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-2.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -55,25 +55,25 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "SSPX accuses Vatican of refusing to address canonical and doctrinal objections",
+      "title": "Archbishop Cordileone suggests traditional Latin Mass could help reunite Catholics and Orthodox",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/sspx-accuses-vatican-of-refusing-to-address-canonical-and-doctrinal-objections/"
+      "url": "https://advaticanum.com/article/archbishop-cordileone-suggests-traditional-latin-mass-could-help-reunite-catholics-and-orthodox/"
     },
     {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Audience with the Promoters and Artists of the “Concert with the Poor”",
-      "publishedAt": "2026-12-05T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/05/261205b.html"
+      "title": "Audience of the Holy Father with the Communities of the Pontifical Irish, Scots and Beda Colleges",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/07/261207a.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Second Sunday of Advent 2026",
-      "publishedAt": "2026-12-06T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-second-sunday-of-advent-2026.html"
+      "title": "A Sequence for the Feast of St Nicholas",
+      "publishedAt": "2026-12-06T21:45:47.391000Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/a-sequence-for-feast-of-st-nicholas.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -87,17 +87,33 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Young Catholics ‘almost universally’ favour deeper liturgical experience, says bishop",
+      "title": "SSPX accuses Vatican of refusing to address canonical and doctrinal objections",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/young-catholics-almost-universally-favour-deeper-liturgical-experience-says-bishop/"
+      "url": "https://advaticanum.com/article/sspx-accuses-vatican-of-refusing-to-address-canonical-and-doctrinal-objections/"
     },
     {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-04T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204c.html"
+      "title": "Audiences",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/07/261207b.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "The Second Sunday of Advent 2026",
+      "publishedAt": "2026-12-06T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-second-sunday-of-advent-2026.html"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Credential Letters of the Ambassador of Austria to the Holy See",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/07/261207g.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -106,28 +122,12 @@
       "title": "The Cathedral of St Gregory the Illuminator in Yerevan, Armenia",
       "publishedAt": "2026-12-05T20:15:02.435000Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-cathedral-of-st-gregory-illuminator.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "“Microphones Do Not Belong in Churches”: A Presentation by Dr Brian Butcher",
-      "publishedAt": "2026-12-05T13:45:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/microphones-do-not-belong-in-churches.html"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "First Sermon of Advent",
-      "publishedAt": "2026-12-04T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204a.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-07T00:18:00Z",
-    "lastSucceeded": "2026-12-07T00:18:03Z",
+    "lastFetched": "2026-12-07T13:35:35Z",
+    "lastSucceeded": "2026-12-07T13:35:37Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
