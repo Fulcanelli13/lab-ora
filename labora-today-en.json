@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T13:35:37Z",
+  "generatedAt": "2026-12-08T04:25:43Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Monday of the Second Week of Advent",
-    "date": "2026-12-07",
-    "url": "https://opusdei.org/en/meditation/meditations-monday-of-the-second-week-of-advent/",
-    "subtitle": "Some reflections that can assist our prayer during this time of Advent."
+    "title": "Meditations: Immaculate Conception of Mary",
+    "date": "2026-12-08",
+    "url": "https://opusdei.org/en/meditation/meditations-immaculate-conception-of-mary/",
+    "subtitle": "Some reflections that can assist our prayer on the Solemnity of the Immaculate Conception."
   },
   "headlines": [
     {
@@ -23,9 +23,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Cardinal Ghirlanda defends non-sacramental origin of governing authority in the Church",
+      "title": "Exclusive: ‘They are not weirdos’, ‘thanks be to God they are there’: Archbishop Fisher on Traditional Latin Mass Catholics",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-ghirlanda-defends-non-sacramental-origin-of-governing-authority-in-the-church/"
+      "url": "https://advaticanum.com/article/exclusive-they-are-not-weirdos-thanks-be-to-god-they-are-there-archbishop-fisher-on-traditional-latin-mass-catholics/"
     },
     {
       "source": "Holy See Press Office",
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Curious Case of the Nova Vulgata, Part 2: Non-Liturgical, Non-Christian Texts",
-      "publishedAt": "2026-12-07T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-2.html"
+      "title": "The Basilica of St Ambrose in Milan",
+      "publishedAt": "2026-12-07T21:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-basilica-of-st-ambrose-in-milan.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -55,9 +55,41 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Archbishop Cordileone suggests traditional Latin Mass could help reunite Catholics and Orthodox",
+      "title": "Kansas City Archbishop denies condemning kneeling for Communion or Prayer to St Michael",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/archbishop-cordileone-suggests-traditional-latin-mass-could-help-reunite-catholics-and-orthodox/"
+      "url": "https://advaticanum.com/article/kansas-city-archbishop-denies-condemning-kneeling-for-communion-or-prayer-to-st-michael/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Audience of the Holy Father with the members of the “Leaders pour la paix” Association",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/07/261207h.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "The Curious Case of the Nova Vulgata, Part 2: Non-Liturgical, Non-Christian Texts",
+      "publishedAt": "2026-12-07T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-2.html"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Pope Leo XIV will not attend Davos, Vatican confirms",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-leo-xiv-will-not-attend-davos-vatican-confirms/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Cardinal Pizzaballa warns American Catholics against exporting their divisions to the Holy Land",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/cardinal-pizzaballa-warns-american-catholics-against-exporting-their-divisions-to-the-holy-land/"
     },
     {
       "source": "Holy See Press Office",
@@ -76,22 +108,6 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/a-sequence-for-feast-of-st-nicholas.html"
     },
     {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Pope Leo XIV will not attend Davos, Vatican confirms",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-will-not-attend-davos-vatican-confirms/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "SSPX accuses Vatican of refusing to address canonical and doctrinal objections",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/sspx-accuses-vatican-of-refusing-to-address-canonical-and-doctrinal-objections/"
-    },
-    {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
@@ -106,28 +122,12 @@
       "title": "The Second Sunday of Advent 2026",
       "publishedAt": "2026-12-06T12:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-second-sunday-of-advent-2026.html"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Credential Letters of the Ambassador of Austria to the Holy See",
-      "publishedAt": "2026-12-07T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/07/261207g.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The Cathedral of St Gregory the Illuminator in Yerevan, Armenia",
-      "publishedAt": "2026-12-05T20:15:02.435000Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-cathedral-of-st-gregory-illuminator.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-07T13:35:35Z",
-    "lastSucceeded": "2026-12-07T13:35:37Z",
+    "lastFetched": "2026-12-08T04:25:40Z",
+    "lastSucceeded": "2026-12-08T04:25:43Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

@@ -1,16 +1,24 @@
 {
-  "generatedAt": "2026-12-07T13:35:47Z",
+  "generatedAt": "2026-12-08T04:25:54Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : Huitième jour de la neuvaine en l’honneur de l’Immaculée Conception",
-    "date": "2026-12-07",
-    "url": "https://opusdei.org/fr/meditation/meditation-7-decembre-huitieme-jour-de-la-neuvaine-en-lhonneur-de-limmaculee/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : Marie, Reine de la paix ; se réconcilier avec son frère ; la paix des enfants de Dieu."
+    "title": "Méditation : Immaculée Conception de Marie",
+    "date": "2026-12-08",
+    "url": "https://opusdei.org/fr/meditation/meditation-8-decembre-immaculee-conception-de-marie/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : le dogme de l’Immaculée Conception de Marie ; la beauté d’une vie sainte ; appelés à une vie de foi, d’espérance et de charité."
   },
   "headlines": [
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "Le droit humanitaire est bafoué, les civils en paient le prix fort, estime le Pape",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/droit-humanitaire-civil-intelligence-artificielle-dignite-paix.html"
+    },
     {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
@@ -23,9 +31,17 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Prix Zayed, Ravasi: la fraternité, c’est construire l’harmonie dans la diversité",
+      "title": "Inauguration de la crèche et des illuminations du sapin de Noël",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/prix-zayed-ravasi-fraternite-construire-l-harmonie-la-diversite.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/inauguration-creche-illumination-sapin-noel-vatican-gubbio.html"
+    },
+    {
+      "source": "Paix Liturgique",
+      "lane": "tradition",
+      "language": "fr",
+      "title": "AUX ÉTATS-UNIS, SEUL LE CATHOLICISME TRADITIONNEL RÉSISTE À LA CRISE",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4547"
     },
     {
       "source": "Riposte Catholique",
@@ -39,9 +55,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Deux patriarches des Églises orientales ont été révoqués par leur synode",
+      "title": "Cardinal Ravasi: la fraternité, c’est construire l’harmonie dans la diversité",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/les-patriarches-antioche-syriaques-et-cilicie-armeniens-revoques.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/prix-zayed-ravasi-fraternite-construire-l-harmonie-la-diversite.html"
     },
     {
       "source": "Riposte Catholique",
@@ -50,14 +66,6 @@
       "title": "La Fraternité Saint-Pie X répond à Rome",
       "publishedAt": "2026-12-03T12:00:00Z",
       "url": "https://riposte-catholique.fr/archives/219663"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "Première méditation de l’Avent: Ruth, figure de confiance et de fidélité",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/premiere-meditations-avent-ruth-figure-confiance-fidelite.html"
     },
     {
       "source": "Riposte Catholique",
@@ -70,8 +78,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-07T13:35:37Z",
-    "lastSucceeded": "2026-12-07T13:35:47Z",
+    "lastFetched": "2026-12-08T04:25:43Z",
+    "lastSucceeded": "2026-12-08T04:25:54Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -95,10 +103,10 @@
       }
     },
     "itemCounts": {
-      "vatican": 0,
+      "vatican": 1,
       "outside_walls": 4,
-      "official": 3,
-      "tradition": 0
+      "official": 2,
+      "tradition": 1
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,
