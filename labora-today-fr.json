@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:50:59Z",
+  "generatedAt": "2026-12-09T21:08:46Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -15,9 +15,57 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV: tant de haine et de division, mais avec Dieu, le monde peut vraiment changer",
+      "title": "Audience générale: Léon XIV insiste sur la coresponsabilité de l’épiscopat",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/audience-generale-pape-leon-concile-mission-eveques.html"
+    },
+    {
+      "source": "Riposte Catholique",
+      "lane": "outside_walls",
+      "language": "fr",
+      "title": "Cameroun: un prêtre kidnappé nommé évêque quelques mois plus tard",
+      "publishedAt": "2026-12-09T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/214372"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "official",
+      "language": "fr",
+      "title": "Cardinal Parolin: la force de l’Europe réside dans ses principes de démocratie",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/cardinal-parolin-europe-democratie-solidarite.html"
+    },
+    {
+      "source": "Paix Liturgique",
+      "lane": "tradition",
+      "language": "fr",
+      "title": "QUI FERA VIVRE L’ÉGLISE DEMAIN ? UNE QUESTION LOURDE D’IDÉOLOGIE",
+      "publishedAt": "2026-12-09T12:00:00Z",
+      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4548"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "Léon XIV: Il y a tant de division, mais avec Dieu, le monde peut vraiment changer",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-leon-creches-saint-pierre-paix-guerres.html"
+    },
+    {
+      "source": "Riposte Catholique",
+      "lane": "outside_walls",
+      "language": "fr",
+      "title": "Nouveaux vitraux de Notre-Dame de Paris: Marine Le Pen s’engage à les retirer",
+      "publishedAt": "2026-12-09T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219707"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "official",
+      "language": "fr",
+      "title": "Décès de Mgr John Magee, secrétaire particulier de trois Papes",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/deces-de-mgr-john-magee-secretaire-particulier-de-trois-papes.html"
     },
     {
       "source": "Riposte Catholique",
@@ -36,22 +84,6 @@
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/inauguration-creche-illumination-sapin-noel-vatican-gubbio.html"
     },
     {
-      "source": "Paix Liturgique",
-      "lane": "tradition",
-      "language": "fr",
-      "title": "QUI FERA VIVRE L’ÉGLISE DEMAIN ? UNE QUESTION LOURDE D’IDÉOLOGIE",
-      "publishedAt": "2026-12-09T12:00:00Z",
-      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4548"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "vatican",
-      "language": "fr",
-      "title": "Le droit humanitaire est bafoué, les civils en paient le prix fort, estime le Pape",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/droit-humanitaire-civil-intelligence-artificielle-dignite-paix.html"
-    },
-    {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
@@ -60,26 +92,26 @@
       "url": "https://riposte-catholique.fr/archives/219665"
     },
     {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "Cardinal Ravasi: la fraternité, c’est construire l’harmonie dans la diversité",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/prix-zayed-ravasi-fraternite-construire-l-harmonie-la-diversite.html"
-    },
-    {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
       "title": "La Fraternité Saint-Pie X répond à Rome",
       "publishedAt": "2026-12-03T12:00:00Z",
       "url": "https://riposte-catholique.fr/archives/219663"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "official",
+      "language": "fr",
+      "title": "Cardinal Ravasi: la fraternité, c’est construire l’harmonie dans la diversité",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/prix-zayed-ravasi-fraternite-construire-l-harmonie-la-diversite.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-09T05:50:52Z",
-    "lastSucceeded": "2026-12-09T05:50:59Z",
+    "lastFetched": "2026-12-09T21:08:38Z",
+    "lastSucceeded": "2026-12-09T21:08:46Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -104,8 +136,8 @@
     },
     "itemCounts": {
       "vatican": 2,
-      "outside_walls": 3,
-      "official": 2,
+      "outside_walls": 5,
+      "official": 4,
       "tradition": 1
     },
     "discardedMalformed": 0,
