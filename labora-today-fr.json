@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T18:35:30Z",
+  "generatedAt": "2026-12-09T05:50:59Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : Immaculée Conception de Marie",
-    "date": "2026-12-08",
-    "url": "https://opusdei.org/fr/meditation/meditation-8-decembre-immaculee-conception-de-marie/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : le dogme de l’Immaculée Conception de Marie ; la beauté d’une vie sainte ; appelés à une vie de foi, d’espérance et de charité."
+    "title": "Méditation : Mercredi de la 2ème semaine de l’Avent",
+    "date": "2026-12-09",
+    "url": "https://opusdei.org/fr/meditation/meditation-mercredi-de-la-2eme-semaine-de-lavent-2/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : Fatigue et découragement, douceur et humilité de cœur, prendre sur soi le joug du Seigneur est doux."
   },
   "headlines": [
     {
@@ -39,9 +39,9 @@
       "source": "Paix Liturgique",
       "lane": "tradition",
       "language": "fr",
-      "title": "AUX ÉTATS-UNIS, SEUL LE CATHOLICISME TRADITIONNEL RÉSISTE À LA CRISE",
-      "publishedAt": "2026-12-07T12:00:00Z",
-      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4547"
+      "title": "QUI FERA VIVRE L’ÉGLISE DEMAIN ? UNE QUESTION LOURDE D’IDÉOLOGIE",
+      "publishedAt": "2026-12-09T12:00:00Z",
+      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4548"
     },
     {
       "source": "Vatican News",
@@ -78,8 +78,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-08T18:35:23Z",
-    "lastSucceeded": "2026-12-08T18:35:30Z",
+    "lastFetched": "2026-12-09T05:50:52Z",
+    "lastSucceeded": "2026-12-09T05:50:59Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

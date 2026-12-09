@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T18:35:23Z",
+  "generatedAt": "2026-12-09T05:50:52Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Immaculate Conception of Mary",
-    "date": "2026-12-08",
-    "url": "https://opusdei.org/en/meditation/meditations-immaculate-conception-of-mary/",
-    "subtitle": "Some reflections that can assist our prayer on the Solemnity of the Immaculate Conception."
+    "title": "Meditations: Wednesday of the Second Week of Advent",
+    "date": "2026-12-09",
+    "url": "https://opusdei.org/en/meditation/meditations-wednesday-of-the-second-week-of-advent/",
+    "subtitle": "Some reflections that can enrich our prayer during this season of Advent."
   },
   "headlines": [
     {
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "How Sacred Art Collapses Time",
-      "publishedAt": "2026-12-08T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/how-sacred-art-collapses-time.html"
+      "title": "Allegories of the Immaculate Conception",
+      "publishedAt": "2026-12-08T19:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/allegories-of-immaculate-conception.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Basilica of St Ambrose in Milan",
-      "publishedAt": "2026-12-07T21:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-basilica-of-st-ambrose-in-milan.html"
+      "title": "How Sacred Art Collapses Time",
+      "publishedAt": "2026-12-08T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/how-sacred-art-collapses-time.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -103,9 +103,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Curious Case of the Nova Vulgata, Part 2: Non-Liturgical, Non-Christian Texts",
-      "publishedAt": "2026-12-07T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-2.html"
+      "title": "The Basilica of St Ambrose in Milan",
+      "publishedAt": "2026-12-07T21:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-basilica-of-st-ambrose-in-milan.html"
     },
     {
       "source": "Holy See Press Office",
@@ -116,18 +116,18 @@
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/07/261207b.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
+      "source": "Holy See Press Office",
+      "lane": "official",
       "language": "en",
-      "title": "A Sequence for the Feast of St Nicholas",
-      "publishedAt": "2026-12-06T21:45:47.391000Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/a-sequence-for-feast-of-st-nicholas.html"
+      "title": "Credential Letters of the Ambassador of Austria to the Holy See",
+      "publishedAt": "2026-12-07T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/07/261207g.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-08T18:35:17Z",
-    "lastSucceeded": "2026-12-08T18:35:23Z",
+    "lastFetched": "2026-12-09T05:50:44Z",
+    "lastSucceeded": "2026-12-09T05:50:52Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,11 +153,11 @@
     "itemCounts": {
       "vatican": 3,
       "outside_walls": 3,
-      "official": 4,
-      "tradition": 4
+      "official": 5,
+      "tradition": 3
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 1,
+    "duplicatesRemoved": 0,
     "policy": {
       "target": 14,
       "hardMax": 15,
