@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T21:08:46Z",
+  "generatedAt": "2026-12-10T09:42:59Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : Mercredi de la 2ème semaine de l’Avent",
-    "date": "2026-12-09",
-    "url": "https://opusdei.org/fr/meditation/meditation-mercredi-de-la-2eme-semaine-de-lavent-2/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : Fatigue et découragement, douceur et humilité de cœur, prendre sur soi le joug du Seigneur est doux."
+    "title": "Méditation : Jeudi de la 2ème semaine de l’Avent",
+    "date": "2026-12-10",
+    "url": "https://opusdei.org/fr/meditation/meditation-jeudi-de-la-2eme-semaine-de-lavent/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : nécessité de la purification intérieure ; la pureté de cœur ; l’amour s’enflamme et s’entretient dans la prière"
   },
   "headlines": [
     {
@@ -110,8 +110,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-09T21:08:38Z",
-    "lastSucceeded": "2026-12-09T21:08:46Z",
+    "lastFetched": "2026-12-10T09:42:53Z",
+    "lastSucceeded": "2026-12-10T09:42:59Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
