@@ -1,16 +1,48 @@
 {
-  "generatedAt": "2026-12-10T09:42:53Z",
+  "generatedAt": "2026-12-11T05:54:48Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Thursday of the Second Week of Advent",
-    "date": "2026-12-10",
-    "url": "https://opusdei.org/en/meditation/meditations-thursday-of-the-second-week-of-advent/",
-    "subtitle": "Some reflections that can assist our prayer during this season of Advent."
+    "title": "Meditations: Friday of the Second Week of Advent",
+    "date": "2026-12-11",
+    "url": "https://opusdei.org/en/meditation/meditations-friday-of-the-second-week-of-advent/",
+    "subtitle": "Some reflections that can assist our prayer as we prepare for our Lord's coming at Christmas."
   },
   "headlines": [
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Vatican’s Amoris Laetitia report leaves Communion for divorced and remarried Catholics an open question",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/vaticans-amoris-laetitia-report-leaves-communion-for-divorced-and-remarried-catholics-an-open-question/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Bishop Conley of Lincoln condemns Nebraska’s algorithm-driven Medicaid cuts for people with disabilities",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/bishop-conley-of-lincoln-condemns-nebraskas-algorithm-driven-medicaid-cuts-for-people-with-disabilities/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Resignations and Appointments",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/10/261210c.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "The Holy House of Loreto",
+      "publishedAt": "2026-12-10T18:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-holy-house-of-loreto.html"
+    },
     {
       "source": "Ad Vaticanum",
       "lane": "vatican",
@@ -23,25 +55,25 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "US bishops reiterate opposition to death penalty following Fort Hood gunman’s execution",
+      "title": "Apostolic Nuncio warns priests against sharing confessional information with AI",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/us-bishops-reiterate-opposition-to-death-penalty-following-fort-hood-gunmans-execution/"
+      "url": "https://advaticanum.com/article/apostolic-nuncio-warns-priests-against-sharing-confessional-information-with-ai/"
     },
     {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-09T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/09/261209c.html"
+      "title": "Audiences",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/10/261210b.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Curious Case of the Nova Vulgata, Part 3: A Three-Year Cycle of Something Nearly Inspired",
-      "publishedAt": "2026-12-09T12:30:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-3.html"
+      "title": "A Carmelite Rorate Mass in Troy, New York, This Saturday",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/a-carmelite-rorate-mass-in-troy-new.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -55,17 +87,17 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Pope Leo XIV wants US bishops to speak ‘in a very direct way’ on immigration policies, says Bishop Seitz",
+      "title": "Founder of Fraternity of Saint Vincent Ferrer warns SSPX’s rupture with Rome is ‘definitive’",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-wants-us-bishops-to-speak-in-a-very-direct-way-on-immigration-policies-says-bishop-seitz/"
+      "url": "https://advaticanum.com/article/founder-of-fraternity-of-saint-vincent-ferrer-warns-sspxs-rupture-with-rome-is-definitive/"
     },
     {
-      "source": "Holy See Press Office",
-      "lane": "official",
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
       "language": "en",
-      "title": "Audience of the Holy Father with the members of the “Leaders pour la paix” Association",
-      "publishedAt": "2026-12-07T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/07/261207h.html"
+      "title": "The Curious Case of the Nova Vulgata, Part 3: A Three-Year Cycle of Something Nearly Inspired",
+      "publishedAt": "2026-12-09T12:30:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-3.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -76,30 +108,6 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/allegories-of-immaculate-conception.html"
     },
     {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Papal preacher warns against excessive idealisation of the Virgin Mary",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/papal-preacher-warns-against-excessive-idealisation-of-the-virgin-mary/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Cardinal Ravasi says State has legitimacy to legislate on end-of-life matters without adhering solely to Church’s position",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-ravasi-says-state-has-legitimacy-to-legislate-on-end-of-life-matters-without-adhering-solely-to-churchs-position/"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Audience of the Holy Father with the Communities of the Pontifical Irish, Scots and Beda Colleges",
-      "publishedAt": "2026-12-07T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/07/261207a.html"
-    },
-    {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
@@ -108,26 +116,18 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/how-sacred-art-collapses-time.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
       "language": "en",
-      "title": "The Basilica of St Ambrose in Milan",
-      "publishedAt": "2026-12-07T21:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-basilica-of-st-ambrose-in-milan.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The Curious Case of the Nova Vulgata, Part 2: Non-Liturgical, Non-Christian Texts",
-      "publishedAt": "2026-12-07T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-2.html"
+      "title": "Papal preacher warns against excessive idealisation of the Virgin Mary",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/papal-preacher-warns-against-excessive-idealisation-of-the-virgin-mary/"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-10T09:42:49Z",
-    "lastSucceeded": "2026-12-10T09:42:53Z",
+    "lastFetched": "2026-12-11T05:54:45Z",
+    "lastSucceeded": "2026-12-11T05:54:48Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,13 +151,13 @@
       }
     },
     "itemCounts": {
-      "vatican": 3,
+      "vatican": 4,
       "outside_walls": 3,
-      "official": 3,
+      "official": 2,
       "tradition": 5
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 2,
+    "duplicatesRemoved": 3,
     "policy": {
       "target": 14,
       "hardMax": 15,

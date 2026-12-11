@@ -1,31 +1,31 @@
 {
-  "generatedAt": "2026-12-10T09:42:59Z",
+  "generatedAt": "2026-12-11T05:54:52Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : Jeudi de la 2ème semaine de l’Avent",
-    "date": "2026-12-10",
-    "url": "https://opusdei.org/fr/meditation/meditation-jeudi-de-la-2eme-semaine-de-lavent/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : nécessité de la purification intérieure ; la pureté de cœur ; l’amour s’enflamme et s’entretient dans la prière"
+    "title": "Méditation : Vendredi de la 2ème semaine de l’Avent",
+    "date": "2026-12-11",
+    "url": "https://opusdei.org/fr/meditation/meditation-vendredi-de-la-2eme-semaine-de-lavent/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : la docilité aux inspirations de Dieu ; voir la réalité sous la perspective de Dieu ; nous préparer pour aller à la rencontre du Seigneur."
   },
   "headlines": [
     {
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Audience générale: Léon XIV insiste sur la coresponsabilité de l’épiscopat",
+      "title": "Rencontre sur «Amoris Laetitia»: de nouvelles méthodes pour accompagner les familles",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/audience-generale-pape-leon-concile-mission-eveques.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/amoris-laetitia-synthese-rencontre-pape-familles.html"
     },
     {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Cameroun: un prêtre kidnappé nommé évêque quelques mois plus tard",
-      "publishedAt": "2026-12-09T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/214372"
+      "title": "Fête de saint Damase, Pape et Confesseur",
+      "publishedAt": "2026-12-11T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219760"
     },
     {
       "source": "Vatican News",
@@ -39,25 +39,33 @@
       "source": "Paix Liturgique",
       "lane": "tradition",
       "language": "fr",
-      "title": "QUI FERA VIVRE L’ÉGLISE DEMAIN ? UNE QUESTION LOURDE D’IDÉOLOGIE",
-      "publishedAt": "2026-12-09T12:00:00Z",
-      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4548"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "vatican",
-      "language": "fr",
-      "title": "Léon XIV: Il y a tant de division, mais avec Dieu, le monde peut vraiment changer",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-leon-creches-saint-pierre-paix-guerres.html"
+      "title": "CONCOURS SOS CALVAIRES : UNE JOLIE LEÇON ÉVANGÉLIQUE",
+      "publishedAt": "2026-12-11T12:00:00Z",
+      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4550"
     },
     {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Nouveaux vitraux de Notre-Dame de Paris: Marine Le Pen s’engage à les retirer",
-      "publishedAt": "2026-12-09T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219707"
+      "title": "Diocèse du Puy-en-Velay: une messe pour l’accueil d’un nouveau séminariste",
+      "publishedAt": "2026-12-11T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219747"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "official",
+      "language": "fr",
+      "title": "Pour l'archevêque de Lima, Saint Toribio est un exemple d’Église en marche",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/cardinal-castillo-saint-toribio-exemple-eglise-renouveau.html"
+    },
+    {
+      "source": "Riposte Catholique",
+      "lane": "outside_walls",
+      "language": "fr",
+      "title": "Chine: une dizaine d’évêques consacrés clandestinement ?",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219740"
     },
     {
       "source": "Vatican News",
@@ -71,9 +79,17 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Diocèse d’Aire et Dax : ordination diaconale d’Arnaud de Gouberville",
-      "publishedAt": "2026-12-06T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219677"
+      "title": "Cameroun: un prêtre kidnappé nommé évêque quelques mois plus tard",
+      "publishedAt": "2026-12-09T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/214372"
+    },
+    {
+      "source": "Riposte Catholique",
+      "lane": "outside_walls",
+      "language": "fr",
+      "title": "Nouveaux vitraux de Notre-Dame de Paris: Marine Le Pen s’engage à les retirer",
+      "publishedAt": "2026-12-09T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219707"
     },
     {
       "source": "Vatican News",
@@ -82,36 +98,12 @@
       "title": "Inauguration de la crèche et des illuminations du sapin de Noël",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/inauguration-creche-illumination-sapin-noel-vatican-gubbio.html"
-    },
-    {
-      "source": "Riposte Catholique",
-      "lane": "outside_walls",
-      "language": "fr",
-      "title": "Deux patriarches catholiques de rite oriental démis de leur fonction par leur synode",
-      "publishedAt": "2026-12-04T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219665"
-    },
-    {
-      "source": "Riposte Catholique",
-      "lane": "outside_walls",
-      "language": "fr",
-      "title": "La Fraternité Saint-Pie X répond à Rome",
-      "publishedAt": "2026-12-03T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219663"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "Cardinal Ravasi: la fraternité, c’est construire l’harmonie dans la diversité",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/prix-zayed-ravasi-fraternite-construire-l-harmonie-la-diversite.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-10T09:42:53Z",
-    "lastSucceeded": "2026-12-10T09:42:59Z",
+    "lastFetched": "2026-12-11T05:54:48Z",
+    "lastSucceeded": "2026-12-11T05:54:52Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -135,7 +127,7 @@
       }
     },
     "itemCounts": {
-      "vatican": 2,
+      "vatican": 1,
       "outside_walls": 5,
       "official": 4,
       "tradition": 1
