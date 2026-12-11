@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:54:48Z",
+  "generatedAt": "2026-12-11T23:37:06Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -11,6 +11,38 @@
     "subtitle": "Some reflections that can assist our prayer as we prepare for our Lord's coming at Christmas."
   },
   "headlines": [
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Pope Leo reminds German Catholics that bishops exercise authority under the Roman Pontiff",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-leo-reminds-german-catholics-that-bishops-exercise-authority-under-the-roman-pontiff/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Minnesota priest pleads guilty to criminal sexual conduct",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/minnesota-priest-pleads-guilty-to-criminal-sexual-conduct/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Resignations and Appointments",
+      "publishedAt": "2026-12-11T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/11/261211e.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "The Curious Case of the Nova Vulgata, Part 4: Eliminating Theological and Liturgical Tradition",
+      "publishedAt": "2026-12-11T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-4.html"
+    },
     {
       "source": "Ad Vaticanum",
       "lane": "vatican",
@@ -31,17 +63,17 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-10T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/10/261210c.html"
+      "title": "Audiences",
+      "publishedAt": "2026-12-11T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/11/261211d.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Holy House of Loreto",
-      "publishedAt": "2026-12-10T18:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-holy-house-of-loreto.html"
+      "title": "Etchmiadzin Cathedral in Armenia",
+      "publishedAt": "2026-12-11T12:30:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/etchmiadzin-cathedral-in-armenia.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -63,9 +95,17 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Audiences",
-      "publishedAt": "2026-12-10T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/10/261210b.html"
+      "title": "Audience with the Artists of the “Christmas Concert in the Vatican”",
+      "publishedAt": "2026-12-11T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/11/261211a.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "The Holy House of Loreto",
+      "publishedAt": "2026-12-10T18:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-holy-house-of-loreto.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -76,58 +116,18 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/a-carmelite-rorate-mass-in-troy-new.html"
     },
     {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Pope Leo XIV to visit Croatia and Slovenia in May 2027",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Founder of Fraternity of Saint Vincent Ferrer warns SSPX’s rupture with Rome is ‘definitive’",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/founder-of-fraternity-of-saint-vincent-ferrer-warns-sspxs-rupture-with-rome-is-definitive/"
-    },
-    {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
       "title": "The Curious Case of the Nova Vulgata, Part 3: A Three-Year Cycle of Something Nearly Inspired",
       "publishedAt": "2026-12-09T12:30:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-3.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Allegories of the Immaculate Conception",
-      "publishedAt": "2026-12-08T19:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/allegories-of-immaculate-conception.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "How Sacred Art Collapses Time",
-      "publishedAt": "2026-12-08T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/how-sacred-art-collapses-time.html"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Papal preacher warns against excessive idealisation of the Virgin Mary",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/papal-preacher-warns-against-excessive-idealisation-of-the-virgin-mary/"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-11T05:54:45Z",
-    "lastSucceeded": "2026-12-11T05:54:48Z",
+    "lastFetched": "2026-12-11T23:37:04Z",
+    "lastSucceeded": "2026-12-11T23:37:06Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,13 +151,13 @@
       }
     },
     "itemCounts": {
-      "vatican": 4,
+      "vatican": 3,
       "outside_walls": 3,
-      "official": 2,
+      "official": 3,
       "tradition": 5
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 3,
+    "duplicatesRemoved": 2,
     "policy": {
       "target": 14,
       "hardMax": 15,
