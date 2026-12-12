@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-11T23:37:12Z",
+  "generatedAt": "2026-12-12T14:51:29Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : Vendredi de la 2ème semaine de l’Avent",
-    "date": "2026-12-11",
-    "url": "https://opusdei.org/fr/meditation/meditation-vendredi-de-la-2eme-semaine-de-lavent/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : la docilité aux inspirations de Dieu ; voir la réalité sous la perspective de Dieu ; nous préparer pour aller à la rencontre du Seigneur."
+    "title": "Méditation : Samedi de la 2ème semaine de l’Avent",
+    "date": "2026-12-12",
+    "url": "https://opusdei.org/fr/meditation/meditation-samedi-de-la-2eme-semaine-de-lavent/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : nous voir comme Dieu nous voit ; esprit de pénitence ; purification intérieure."
   },
   "headlines": [
     {
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Le Pape prie pour les victimes des intempéries du Paraguay",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/le-pape-prie-pour-les-victimes-des-intemperies-au-paraguay.html"
+      "title": "Notre-Dame de Guadalupe: «Dieu nous appelle tous à participer à la mission»",
+      "publishedAt": "2026-12-12T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/notre-dame-de-guadalupe-homelie-pape-appel-a-tous-a-la-mission.html"
     },
     {
       "source": "Riposte Catholique",
@@ -31,17 +31,25 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Des «engagements communs» pour la prévention des abus dans la Vie consacrée",
+      "title": "Une trêve en Ukraine pour Noël, un signe positif, mais la situation reste dramatique",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/rencontre-abus-protection-vie-consacree-rome-pape-vatican.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/vatican-cardinal-parolin-ukraine-noel-treve.html"
     },
     {
       "source": "Paix Liturgique",
       "lane": "tradition",
       "language": "fr",
       "title": "CONCOURS SOS CALVAIRES : UNE JOLIE LEÇON ÉVANGÉLIQUE",
-      "publishedAt": null,
+      "publishedAt": "2026-12-11T12:00:00Z",
       "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4550"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "Léon XIV invite le clergé italien à «toujours rester dans la condition de disciples»",
+      "publishedAt": "2026-12-12T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-leon-xiv-clerge-italien-eveques-pretres-mission-foi.html"
     },
     {
       "source": "Riposte Catholique",
@@ -55,9 +63,17 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Employés du Vatican: le Pape réduit les délais d'obtention des échelons de mérite",
+      "title": "Des «engagements communs» pour la prévention des abus dans la Vie consacrée",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/employes-du-vatican-pape-moitie-les-delais-d-obtention.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/rencontre-abus-protection-vie-consacree-rome-pape-vatican.html"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "La paroisse romaine Santa Lucia se prépare à accueillir Léon XIV",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-paroisse-sainte-lucie-visite-charite.html"
     },
     {
       "source": "Riposte Catholique",
@@ -71,9 +87,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Pour l'archevêque de Lima, Saint Toribio est un exemple d’Église en marche",
+      "title": "Employés du Vatican: le Pape réduit les délais d'obtention des échelons de mérite",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/cardinal-castillo-saint-toribio-exemple-eglise-renouveau.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/employes-du-vatican-pape-moitie-les-delais-d-obtention.html"
     },
     {
       "source": "Riposte Catholique",
@@ -95,15 +111,23 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Décès de Mgr John Magee, secrétaire particulier de trois Papes",
+      "title": "Pour l'archevêque de Lima, Saint Toribio est un exemple d’Église en marche",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/deces-de-mgr-john-magee-secretaire-particulier-de-trois-papes.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/cardinal-castillo-saint-toribio-exemple-eglise-renouveau.html"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "Le Pape prie pour les victimes des intempéries du Paraguay",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/le-pape-prie-pour-les-victimes-des-intemperies-au-paraguay.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-11T23:37:06Z",
-    "lastSucceeded": "2026-12-11T23:37:12Z",
+    "lastFetched": "2026-12-12T14:51:25Z",
+    "lastSucceeded": "2026-12-12T14:51:29Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -127,7 +151,7 @@
       }
     },
     "itemCounts": {
-      "vatican": 1,
+      "vatican": 4,
       "outside_walls": 5,
       "official": 4,
       "tradition": 1
