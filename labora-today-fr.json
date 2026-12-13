@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T05:58:15Z",
+  "generatedAt": "2026-12-13T21:44:13Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -15,49 +15,49 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Notre-Dame de Guadalupe: «Dieu nous appelle tous à participer à la mission»",
-      "publishedAt": "2026-12-12T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/notre-dame-de-guadalupe-homelie-pape-appel-a-tous-a-la-mission.html"
+      "title": "Léon XIV à la paroisse Sainte-Lucie: «La vie est une belle aventure»",
+      "publishedAt": "2026-12-13T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-paroisse-sainte-lucie-rome-enfants-scouts-communaute.html"
     },
     {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Les évêques de Nuevo Laredo (Mexique) et de Laredo (Texas) se rencontrent près de la frontière américano-mexicaine",
-      "publishedAt": "2026-12-11T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219767"
+      "title": "Le pape a annoncé la création de 7 nouveaux cardinaux",
+      "publishedAt": "2026-12-13T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219796"
     },
     {
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Une trêve en Ukraine pour Noël, un signe positif, mais la situation reste dramatique",
+      "title": "L'archevêque de Paris Mgr Laurent Ulrich bientôt créé cardinal par le Pape Léon XIV",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/vatican-cardinal-parolin-ukraine-noel-treve.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/archeveque-paris-cardinal-eglise-france-concistoire.html"
     },
     {
       "source": "Paix Liturgique",
       "lane": "tradition",
       "language": "fr",
       "title": "CONCOURS SOS CALVAIRES : UNE JOLIE LEÇON ÉVANGÉLIQUE",
-      "publishedAt": null,
+      "publishedAt": "2026-12-11T12:00:00Z",
       "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4550"
     },
     {
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV invite le clergé italien à «toujours rester dans la condition de disciples»",
-      "publishedAt": "2026-12-12T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-leon-xiv-clerge-italien-eveques-pretres-mission-foi.html"
+      "title": "Léon XIV: que personne ne se sente invisible",
+      "publishedAt": "2026-12-13T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-visite-paroisse-romaine-sainte-lucie-jeunes-amour-demunis.html"
     },
     {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Fête de saint Damase, Pape et Confesseur",
-      "publishedAt": "2026-12-11T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219760"
+      "title": "Emmanuel Macron et les vitraux de Notre-Dame: entre travers du « présidentialisme culturel » et problèmes de synodalité",
+      "publishedAt": "2026-12-13T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219737"
     },
     {
       "source": "Vatican News",
@@ -71,17 +71,17 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV s’entretient au téléphone avec la présidente du Mexique",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/entretien-telephonique-pape-presidente-du-mexique.html"
+      "title": "Pour Léon XIV, le travail dans les champs est dur, mais indispensable à la société",
+      "publishedAt": "2026-12-13T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-travail-champs-angelus-appel-agriculteurs-amerique-latine.html"
     },
     {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Diocèse du Puy-en-Velay: une messe pour l’accueil d’un nouveau séminariste",
+      "title": "Les évêques de Nuevo Laredo (Mexique) et de Laredo (Texas) se rencontrent près de la frontière américano-mexicaine",
       "publishedAt": "2026-12-11T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219747"
+      "url": "https://riposte-catholique.fr/archives/219767"
     },
     {
       "source": "Vatican News",
@@ -95,39 +95,39 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Chine: une dizaine d’évêques consacrés clandestinement ?",
-      "publishedAt": "2026-12-10T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219740"
+      "title": "Fête de saint Damase, Pape et Confesseur",
+      "publishedAt": "2026-12-11T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219760"
     },
     {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Cameroun: un prêtre kidnappé nommé évêque quelques mois plus tard",
-      "publishedAt": "2026-12-09T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/214372"
+      "title": "Diocèse du Puy-en-Velay: une messe pour l’accueil d’un nouveau séminariste",
+      "publishedAt": "2026-12-11T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219747"
     },
     {
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Des «engagements communs» pour la prévention des abus dans la Vie consacrée",
+      "title": "Une trêve en Ukraine pour Noël, un signe positif, mais la situation reste dramatique",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/rencontre-abus-protection-vie-consacree-rome-pape-vatican.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/vatican-cardinal-parolin-ukraine-noel-treve.html"
     },
     {
       "source": "Vatican News",
-      "lane": "official",
+      "lane": "vatican",
       "language": "fr",
-      "title": "Employés du Vatican: le Pape réduit les délais d'obtention des échelons de mérite",
+      "title": "Angélus: que la joie de l’amour grandisse et se répande dans le monde",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/employes-du-vatican-pape-moitie-les-delais-d-obtention.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/angelus-joie-amour-avent-chretiens-jesus-evangile-lumieres-marie.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-13T05:58:10Z",
-    "lastSucceeded": "2026-12-13T05:58:15Z",
+    "lastFetched": "2026-12-13T21:44:06Z",
+    "lastSucceeded": "2026-12-13T21:44:13Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,9 +151,9 @@
       }
     },
     "itemCounts": {
-      "vatican": 3,
+      "vatican": 4,
       "outside_walls": 5,
-      "official": 5,
+      "official": 4,
       "tradition": 1
     },
     "discardedMalformed": 0,
