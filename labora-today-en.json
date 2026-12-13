@@ -1,16 +1,48 @@
 {
-  "generatedAt": "2026-12-12T14:51:25Z",
+  "generatedAt": "2026-12-13T05:58:10Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Saturday of the Second Week of Advent",
-    "date": "2026-12-12",
-    "url": "https://opusdei.org/en/meditation/meditations-saturday-of-the-second-week-of-advent/",
-    "subtitle": "Some reflections that can assist our prayer during this time of preparation for our Lord's imminent arrival at Christmas."
+    "title": "Meditations: Sunday of the Third Week in Advent (B)",
+    "date": "2026-12-13",
+    "url": "https://opusdei.org/en/meditation/meditations-sunday-of-the-third-week-in-advent-b/",
+    "subtitle": "Some reflections that can assist our prayer during the 3rd week of Advent."
   },
   "headlines": [
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Pope Leo XIV tightens rules on salary increases for Vatican employees",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-leo-xiv-tightens-rules-on-salary-increases-for-vatican-employees/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Interview with Bishop Maekawa on bringing the faith to the peripheries",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/interview-with-bishop-maekawa-on-bringing-the-faith-to-the-peripheries/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Resignations and Appointments",
+      "publishedAt": "2026-12-12T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/12/261212c.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "Two Icons for Today",
+      "publishedAt": "2026-12-12T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/two-icons-for-today.html"
+    },
     {
       "source": "Ad Vaticanum",
       "lane": "vatican",
@@ -31,9 +63,9 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Resignations and Appointments",
+      "title": "Audiences",
       "publishedAt": "2026-12-12T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/12/261212c.html"
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/12/261212b.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -63,9 +95,9 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Audiences",
+      "title": "Meeting with the Clergy of the Church in Italy",
       "publishedAt": "2026-12-12T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/12/261212b.html"
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/12/261212a.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -74,30 +106,6 @@
       "title": "The Curious Case of the Nova Vulgata, Part 4: Eliminating Theological and Liturgical Tradition",
       "publishedAt": "2026-12-11T20:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-4.html"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Pope Leo XIV’s schedule for Advent, Christmas and the New Year",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xivs-schedule-for-advent-christmas-and-the-new-year/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Apostolic Nuncio warns priests against sharing confessional information with AI",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/apostolic-nuncio-warns-priests-against-sharing-confessional-information-with-ai/"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Meeting with the Clergy of the Church in Italy",
-      "publishedAt": "2026-12-12T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/12/261212a.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -114,20 +122,12 @@
       "title": "The Holy House of Loreto",
       "publishedAt": "2026-12-10T18:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-holy-house-of-loreto.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "A Carmelite Rorate Mass in Troy, New York, This Saturday",
-      "publishedAt": "2026-12-10T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/a-carmelite-rorate-mass-in-troy-new.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-12T14:51:23Z",
-    "lastSucceeded": "2026-12-12T14:51:25Z",
+    "lastFetched": "2026-12-13T05:58:07Z",
+    "lastSucceeded": "2026-12-13T05:58:10Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

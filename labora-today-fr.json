@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12T14:51:29Z",
+  "generatedAt": "2026-12-13T05:58:15Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : Samedi de la 2ème semaine de l’Avent",
-    "date": "2026-12-12",
-    "url": "https://opusdei.org/fr/meditation/meditation-samedi-de-la-2eme-semaine-de-lavent/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : nous voir comme Dieu nous voit ; esprit de pénitence ; purification intérieure."
+    "title": "Méditation : 3ème dimanche de l’Avent (année B)",
+    "date": "2026-12-13",
+    "url": "https://opusdei.org/fr/meditation/meditation-dimanche-de-la-3eme-semaine-de-lavent-c/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : la joie du chrétien jaillit de la proximité du Seigneur ; les fruits de la joie dans l’âme ; précurseurs de la grâce de Dieu comme saint Jean Baptiste."
   },
   "headlines": [
     {
@@ -40,7 +40,7 @@
       "lane": "tradition",
       "language": "fr",
       "title": "CONCOURS SOS CALVAIRES : UNE JOLIE LEÇON ÉVANGÉLIQUE",
-      "publishedAt": "2026-12-11T12:00:00Z",
+      "publishedAt": null,
       "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4550"
     },
     {
@@ -63,17 +63,17 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Des «engagements communs» pour la prévention des abus dans la Vie consacrée",
+      "title": "En Ukraine, le nonce déplore les corps mutilés à Zaporijjia",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/rencontre-abus-protection-vie-consacree-rome-pape-vatican.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/ukraine-nonce-zaporijia-corps-mutiles.html"
     },
     {
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "La paroisse romaine Santa Lucia se prépare à accueillir Léon XIV",
+      "title": "Léon XIV s’entretient au téléphone avec la présidente du Mexique",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-paroisse-sainte-lucie-visite-charite.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/entretien-telephonique-pape-presidente-du-mexique.html"
     },
     {
       "source": "Riposte Catholique",
@@ -87,9 +87,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Employés du Vatican: le Pape réduit les délais d'obtention des échelons de mérite",
+      "title": "Le cardinal Tagle: «Le don de ma communion avec les trois derniers Successeurs de Pierre»",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/employes-du-vatican-pape-moitie-les-delais-d-obtention.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/cardinal-tagle-fides-reflexion-papes-benoit-francois-leon.html"
     },
     {
       "source": "Riposte Catholique",
@@ -111,23 +111,23 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Pour l'archevêque de Lima, Saint Toribio est un exemple d’Église en marche",
+      "title": "Des «engagements communs» pour la prévention des abus dans la Vie consacrée",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/cardinal-castillo-saint-toribio-exemple-eglise-renouveau.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/rencontre-abus-protection-vie-consacree-rome-pape-vatican.html"
     },
     {
       "source": "Vatican News",
-      "lane": "vatican",
+      "lane": "official",
       "language": "fr",
-      "title": "Le Pape prie pour les victimes des intempéries du Paraguay",
+      "title": "Employés du Vatican: le Pape réduit les délais d'obtention des échelons de mérite",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/le-pape-prie-pour-les-victimes-des-intemperies-au-paraguay.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/employes-du-vatican-pape-moitie-les-delais-d-obtention.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-12T14:51:25Z",
-    "lastSucceeded": "2026-12-12T14:51:29Z",
+    "lastFetched": "2026-12-13T05:58:10Z",
+    "lastSucceeded": "2026-12-13T05:58:15Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,9 +151,9 @@
       }
     },
     "itemCounts": {
-      "vatican": 4,
+      "vatican": 3,
       "outside_walls": 5,
-      "official": 4,
+      "official": 5,
       "tradition": 1
     },
     "discardedMalformed": 0,
