@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-13T21:44:06Z",
+  "generatedAt": "2026-12-14T14:15:29Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Sunday of the Third Week in Advent (B)",
-    "date": "2026-12-13",
-    "url": "https://opusdei.org/en/meditation/meditations-sunday-of-the-third-week-in-advent-b/",
-    "subtitle": "Some reflections that can assist our prayer during the 3rd week of Advent."
+    "title": "Meditations: Monday of the Third Week of Advent",
+    "date": "2026-12-14",
+    "url": "https://opusdei.org/en/meditation/meditations-monday-of-the-third-week-of-advent/",
+    "subtitle": "Some reflections that can assist our prayer as we begin the 3rd week in Advent."
   },
   "headlines": [
     {
@@ -23,25 +23,25 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Interview with Bishop Maekawa on bringing the faith to the peripheries",
+      "title": "Another American bishop bans kneelers for Holy Communion",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/interview-with-bishop-maekawa-on-bringing-the-faith-to-the-peripheries/"
+      "url": "https://advaticanum.com/article/another-american-bishop-bans-kneelers-for-holy-communion/"
     },
     {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-12T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/12/261212c.html"
+      "title": "Audiences",
+      "publishedAt": "2026-12-14T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/14/261214a.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Gaudete Sunday 2026",
-      "publishedAt": "2026-12-13T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/gaudete-sunday-2026.html"
+      "title": "The Curious Case of the Nova Vulgata, Part 5: Substituting the Words of Men for the Word of God",
+      "publishedAt": "2026-12-14T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-5.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -55,25 +55,25 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Minnesota priest pleads guilty to criminal sexual conduct",
+      "title": "Interview with Bishop Maekawa on bringing the faith to the peripheries",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/minnesota-priest-pleads-guilty-to-criminal-sexual-conduct/"
+      "url": "https://advaticanum.com/article/interview-with-bishop-maekawa-on-bringing-the-faith-to-the-peripheries/"
     },
     {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Audiences",
-      "publishedAt": "2026-12-12T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/12/261212b.html"
+      "title": "Audience with the participants in the Meeting of the “Artisans and Cultural Masters of Silence” organized by the Dicastery for Culture and Education",
+      "publishedAt": "2026-12-14T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/14/261214d.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Two Icons for Today",
-      "publishedAt": "2026-12-12T20:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/two-icons-for-today.html"
+      "title": "Gaudete Sunday 2026",
+      "publishedAt": "2026-12-13T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/gaudete-sunday-2026.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -87,17 +87,25 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Bishop Conley of Lincoln condemns Nebraska’s algorithm-driven Medicaid cuts for people with disabilities",
+      "title": "Minnesota priest pleads guilty to criminal sexual conduct",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/bishop-conley-of-lincoln-condemns-nebraskas-algorithm-driven-medicaid-cuts-for-people-with-disabilities/"
+      "url": "https://advaticanum.com/article/minnesota-priest-pleads-guilty-to-criminal-sexual-conduct/"
     },
     {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Meeting with the Clergy of the Church in Italy",
-      "publishedAt": "2026-12-12T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/12/261212a.html"
+      "title": "Resignations and Appointments",
+      "publishedAt": "2026-12-13T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/13/261213b.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "Two Icons for Today",
+      "publishedAt": "2026-12-12T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/two-icons-for-today.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -114,20 +122,12 @@
       "title": "The Curious Case of the Nova Vulgata, Part 4: Eliminating Theological and Liturgical Tradition",
       "publishedAt": "2026-12-11T20:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-4.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Etchmiadzin Cathedral in Armenia",
-      "publishedAt": "2026-12-11T12:30:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/etchmiadzin-cathedral-in-armenia.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-13T21:44:04Z",
-    "lastSucceeded": "2026-12-13T21:44:06Z",
+    "lastFetched": "2026-12-14T14:15:26Z",
+    "lastSucceeded": "2026-12-14T14:15:29Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
