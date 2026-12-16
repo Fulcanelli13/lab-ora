@@ -1,16 +1,48 @@
 {
-  "generatedAt": "2026-12-15T12:01:46Z",
+  "generatedAt": "2026-12-16T05:58:29Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : mardi de la 3ème semaine de l’Avent",
-    "date": "2026-12-15",
-    "url": "https://opusdei.org/fr/meditation/meditation-mardi-de-la-3eme-semaine-de-lavent/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : l’humilité et l’orgueil, l’amour se manifeste dans des œuvres concrètes, la parabole des deux fils."
+    "title": "Méditation : mercredi de la 3ème semaine de l’Avent",
+    "date": "2026-12-16",
+    "url": "https://opusdei.org/fr/meditation/meditation-mercredi-de-la-3eme-semaine-de-lavent/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : le chrétien vit du trésor de l’espérance ; laisser agir Dieu dans notre vie ; l’action merveilleuse de Dieu à travers nous."
   },
   "headlines": [
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "Concert de Noël, redécouvrir le silence pour entendre le chant de la paix",
+      "publishedAt": "2026-12-14T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/concert-de-noel-temps-de-l-avent-harmonie-silence.html"
+    },
+    {
+      "source": "Riposte Catholique",
+      "lane": "outside_walls",
+      "language": "fr",
+      "title": "Bagdad : le pape nomme un libanais issu des Carmes déchaux pour les catholiques de rite latin",
+      "publishedAt": "2026-12-15T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219808"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "official",
+      "language": "fr",
+      "title": "Journée de la Paix: la coopération, antidote à la logique de domination",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/message-journee-de-la-paix-presentation-salle-de-presse.html"
+    },
+    {
+      "source": "Paix Liturgique",
+      "lane": "tradition",
+      "language": "fr",
+      "title": "L’ÉTAU SE RESSERRE",
+      "publishedAt": "2026-12-16T12:00:00Z",
+      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4552"
+    },
     {
       "source": "Vatican News",
       "lane": "vatican",
@@ -36,20 +68,12 @@
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/entretien-telephonique-cardinal-parolin-president-iranien.html"
     },
     {
-      "source": "Paix Liturgique",
-      "lane": "tradition",
-      "language": "fr",
-      "title": "DES ÉVÊQUES POUR L’ÉGLISE .... MGR SCHNEIDER, MGR STRICKLAND, MGR FISHER, MGR ELEGANTI, MGR CORDILEONE, MGR REY, MGR HENDRIKS, MGR MUTSAERTS, et QUELQUES AUTRES",
-      "publishedAt": "2026-12-14T12:00:00Z",
-      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4551"
-    },
-    {
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Concert de Noël, redécouvrir le silence pour entendre le chant de la paix",
-      "publishedAt": "2026-12-14T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/concert-de-noel-temps-de-l-avent-harmonie-silence.html"
+      "title": "À l’église Santa Lucia, Léon XIV rappelle que «la vie est une belle aventure»",
+      "publishedAt": "2026-12-13T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-paroisse-sainte-lucie-rome-enfants-scouts-communaute.html"
     },
     {
       "source": "Riposte Catholique",
@@ -71,9 +95,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "À l’église Santa Lucia, Léon XIV rappelle que «la vie est une belle aventure»",
+      "title": "Messe à Santa Lucia: Léon XIV encourage à tourner le regard vers les autres",
       "publishedAt": "2026-12-13T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-paroisse-sainte-lucie-rome-enfants-scouts-communaute.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-visite-paroisse-romaine-sainte-lucie-jeunes-amour-demunis.html"
     },
     {
       "source": "Riposte Catholique",
@@ -84,22 +108,6 @@
       "url": "https://riposte-catholique.fr/archives/219737"
     },
     {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "En Ukraine, le nonce déplore les corps mutilés à Zaporijjia",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/ukraine-nonce-zaporijia-corps-mutiles.html"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "vatican",
-      "language": "fr",
-      "title": "Messe à Santa Lucia: Léon XIV encourage à tourner le regard vers les autres",
-      "publishedAt": "2026-12-13T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-visite-paroisse-romaine-sainte-lucie-jeunes-amour-demunis.html"
-    },
-    {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
@@ -108,26 +116,18 @@
       "url": "https://riposte-catholique.fr/archives/219767"
     },
     {
-      "source": "Riposte Catholique",
-      "lane": "outside_walls",
-      "language": "fr",
-      "title": "Fête de saint Damase, Pape et Confesseur",
-      "publishedAt": "2026-12-11T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219760"
-    },
-    {
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Le cardinal Tagle: «Le don de ma communion avec les trois derniers Successeurs de Pierre»",
+      "title": "En Ukraine, le nonce déplore les corps mutilés à Zaporijjia",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/cardinal-tagle-fides-reflexion-papes-benoit-francois-leon.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/ukraine-nonce-zaporijia-corps-mutiles.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-15T12:01:40Z",
-    "lastSucceeded": "2026-12-15T12:01:46Z",
+    "lastFetched": "2026-12-16T05:58:23Z",
+    "lastSucceeded": "2026-12-16T05:58:29Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

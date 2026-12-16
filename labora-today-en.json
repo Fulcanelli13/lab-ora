@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-15T12:01:40Z",
+  "generatedAt": "2026-12-16T05:58:23Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Tuesday of the Third Week of Advent",
-    "date": "2026-12-15",
-    "url": "https://opusdei.org/en/meditation/meditations-tuesday-of-the-third-week-of-advent/",
-    "subtitle": "Some reflections that can assist our prayer in this third week of Advent."
+    "title": "Meditations: Wednesday of the Third Week of Advent",
+    "date": "2026-12-16",
+    "url": "https://opusdei.org/en/meditation/wednesday-of-the-third-week-of-advent/",
+    "subtitle": "Some reflections that can assist our prayer on this Advent weekday."
   },
   "headlines": [
     {
@@ -23,9 +23,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "China sentences two Catholic nuns and a priest to prison for organising pilgrimage to Europe",
+      "title": "Cardinal Marx says Rome has ‘corrected itself’ on same-sex blessings",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/china-sentences-two-catholic-nuns-and-a-priest-to-prison-for-organising-pilgrimage-to-europe/"
+      "url": "https://advaticanum.com/article/cardinal-marx-says-rome-has-corrected-itself-on-same-sex-blessings/"
     },
     {
       "source": "Holy See Press Office",
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Traditional Italian Creche at the FSSP Parish in Rome",
-      "publishedAt": "2026-12-14T21:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-traditional-italian-creche-at-fssp.html"
+      "title": "The Station Churches of Advent",
+      "publishedAt": "2026-12-15T19:30:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-station-churches-of-advent.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -55,9 +55,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Swiss diocese expands Traditional Latin Mass provision as SSPX faithful return",
+      "title": "China sentences two Catholic nuns and a priest to prison for organising pilgrimage to Europe",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/swiss-diocese-expands-traditional-latin-mass-provision-as-sspx-faithful-return/"
+      "url": "https://advaticanum.com/article/china-sentences-two-catholic-nuns-and-a-priest-to-prison-for-organising-pilgrimage-to-europe/"
     },
     {
       "source": "Holy See Press Office",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Curious Case of the Nova Vulgata, Part 5: Substituting the Words of Men for the Word of God",
-      "publishedAt": "2026-12-14T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-5.html"
+      "title": "Sculpture by One of the Sisters of Santa Rosa",
+      "publishedAt": "2026-12-15T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/sculpture-by-one-of-sisters-of-santa.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -87,9 +87,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Another American bishop bans kneelers for Holy Communion",
+      "title": "Swiss diocese expands Traditional Latin Mass provision as SSPX faithful return",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/another-american-bishop-bans-kneelers-for-holy-communion/"
+      "url": "https://advaticanum.com/article/swiss-diocese-expands-traditional-latin-mass-provision-as-sspx-faithful-return/"
     },
     {
       "source": "Holy See Press Office",
@@ -103,9 +103,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Gaudete Sunday 2026",
-      "publishedAt": "2026-12-13T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/gaudete-sunday-2026.html"
+      "title": "The Traditional Italian Creche at the FSSP Parish in Rome",
+      "publishedAt": "2026-12-14T21:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-traditional-italian-creche-at-fssp.html"
     },
     {
       "source": "Holy See Press Office",
@@ -119,15 +119,15 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Two Icons for Today",
-      "publishedAt": "2026-12-12T20:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/two-icons-for-today.html"
+      "title": "The Curious Case of the Nova Vulgata, Part 5: Substituting the Words of Men for the Word of God",
+      "publishedAt": "2026-12-14T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-5.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-15T12:01:38Z",
-    "lastSucceeded": "2026-12-15T12:01:40Z",
+    "lastFetched": "2026-12-16T05:58:18Z",
+    "lastSucceeded": "2026-12-16T05:58:23Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
