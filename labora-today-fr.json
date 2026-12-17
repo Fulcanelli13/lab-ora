@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T17:18:09Z",
+  "generatedAt": "2026-12-17T00:09:40Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : mercredi de la 3ème semaine de l’Avent",
-    "date": "2026-12-16",
-    "url": "https://opusdei.org/fr/meditation/meditation-mercredi-de-la-3eme-semaine-de-lavent/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : le chrétien vit du trésor de l’espérance ; laisser agir Dieu dans notre vie ; l’action merveilleuse de Dieu à travers nous."
+    "title": "Méditation : 17 décembre",
+    "date": "2026-12-17",
+    "url": "https://opusdei.org/fr/meditation/avent-meditation-17-decembre/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : le Seigneur est de plus en plus proche ; Jésus commence à faire partie de la famille humaine ; le Christ nous enrichit."
   },
   "headlines": [
     {
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-16T17:17:54Z",
-    "lastSucceeded": "2026-12-16T17:18:09Z",
+    "lastFetched": "2026-12-17T00:09:34Z",
+    "lastSucceeded": "2026-12-17T00:09:40Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T17:17:54Z",
+  "generatedAt": "2026-12-17T00:09:34Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
     "title": "Meditations: Wednesday of the Third Week of Advent",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "url": "https://opusdei.org/en/meditation/wednesday-of-the-third-week-of-advent/",
     "subtitle": "Some reflections that can assist our prayer on this Advent weekday."
   },
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Curious Case of the Nova Vulgata, Part 6: Further Conundrums and Their Solutions",
-      "publishedAt": "2026-12-16T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-6.html"
+      "title": "The Ember Wednesday of Advent at Sarum",
+      "publishedAt": "2026-12-16T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/ember-wednesday-of-advent-at-sarum.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -55,7 +55,7 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Profile: Cardinal-designate Kutleša and his positions on same-sex blessings, gender ideology and synodality",
+      "title": "Cardinal-designate Kutleša on same-sex blessings, gender ideology and synodality",
       "publishedAt": null,
       "url": "https://advaticanum.com/article/profile-cardinal-designate-kutlesa-and-his-positions-on-same-sex-blessings-gender-ideology-and-synodality/"
     },
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Station Churches of Advent",
-      "publishedAt": "2026-12-15T19:30:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-station-churches-of-advent.html"
+      "title": "The Curious Case of the Nova Vulgata, Part 6: Further Conundrums and Their Solutions",
+      "publishedAt": "2026-12-16T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-6.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -103,9 +103,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Sculpture by One of the Sisters of Santa Rosa",
-      "publishedAt": "2026-12-15T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/sculpture-by-one-of-sisters-of-santa.html"
+      "title": "The Station Churches of Advent",
+      "publishedAt": "2026-12-15T19:30:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-station-churches-of-advent.html"
     },
     {
       "source": "Holy See Press Office",
@@ -119,15 +119,15 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Traditional Italian Creche at the FSSP Parish in Rome",
-      "publishedAt": "2026-12-14T21:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-traditional-italian-creche-at-fssp.html"
+      "title": "Sculpture by One of the Sisters of Santa Rosa",
+      "publishedAt": "2026-12-15T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/sculpture-by-one-of-sisters-of-santa.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-16T17:17:51Z",
-    "lastSucceeded": "2026-12-16T17:17:54Z",
+    "lastFetched": "2026-12-17T00:09:31Z",
+    "lastSucceeded": "2026-12-17T00:09:34Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
