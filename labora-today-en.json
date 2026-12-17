@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T00:09:34Z",
+  "generatedAt": "2026-12-17T05:57:09Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Wednesday of the Third Week of Advent",
+    "title": "Meditations: 17 December",
     "date": "2026-12-17",
-    "url": "https://opusdei.org/en/meditation/wednesday-of-the-third-week-of-advent/",
-    "subtitle": "Some reflections that can assist our prayer on this Advent weekday."
+    "url": "https://opusdei.org/en/meditation/meditations-december-17/",
+    "subtitle": "Some reflections that can assist our prayer as we await the Child Jesus’ arrival at Christmas."
   },
   "headlines": [
     {
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-17T00:09:31Z",
-    "lastSucceeded": "2026-12-17T00:09:34Z",
+    "lastFetched": "2026-12-17T05:57:06Z",
+    "lastSucceeded": "2026-12-17T05:57:09Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
