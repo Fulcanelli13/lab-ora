@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:57:14Z",
+  "generatedAt": "2026-12-17T13:13:28Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -15,9 +15,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Audience générale: Léon XIV exhorte à «préserver» et «redécouvrir l’Orient chrétien»",
-      "publishedAt": "2026-12-16T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/audience-generale-leon-xiv-exhorte-a-preserver-et-redecouvri.html"
+      "title": "Face aux dépendances, Léon XIV propose de remettre en question la culture du pouvoir",
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/dependance-culture-pouvoir-deshumanisation-humanite-jeune-profit.html"
     },
     {
       "source": "Riposte Catholique",
@@ -47,9 +47,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Prière du Pape pour les victimes du séisme de lundi en Chine",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/priere-du-pape-pour-les-victimes-du-seisme-de-lundi-en-chine.html"
+      "title": "Audience générale: Léon XIV exhorte à «préserver» et «redécouvrir l’Orient chrétien»",
+      "publishedAt": "2026-12-16T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/audience-generale-leon-xiv-exhorte-a-preserver-et-redecouvri.html"
     },
     {
       "source": "Riposte Catholique",
@@ -71,9 +71,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Prix ​​Ratzinger 2026: le Pape remettra la distinction au théologien Cavadini",
+      "title": "Prière du Pape pour les victimes du séisme de lundi en Chine",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-prix-ratzinger-2026-theologien-cavadini.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/priere-du-pape-pour-les-victimes-du-seisme-de-lundi-en-chine.html"
     },
     {
       "source": "Riposte Catholique",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-17T05:57:09Z",
-    "lastSucceeded": "2026-12-17T05:57:14Z",
+    "lastFetched": "2026-12-17T13:13:19Z",
+    "lastSucceeded": "2026-12-17T13:13:28Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

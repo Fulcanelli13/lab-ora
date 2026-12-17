@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:57:09Z",
+  "generatedAt": "2026-12-17T13:13:19Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -32,16 +32,16 @@
       "lane": "official",
       "language": "en",
       "title": "Audiences",
-      "publishedAt": "2026-12-16T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/16/261216b.html"
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/17/261217a.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Ember Wednesday of Advent at Sarum",
-      "publishedAt": "2026-12-16T20:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/ember-wednesday-of-advent-at-sarum.html"
+      "title": "Liturgical Objects from Etchmiadzin Cathedral in Armenia",
+      "publishedAt": "2026-12-17T13:00:46.184000Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/liturgical-objects-from-etchmiadzin.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -63,17 +63,17 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "General Audience",
-      "publishedAt": "2026-12-16T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/16/261216a.html"
+      "title": "Audience with professionals working in the prevention and treatment of drug and other addictions",
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/17/261217b.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Curious Case of the Nova Vulgata, Part 6: Further Conundrums and Their Solutions",
-      "publishedAt": "2026-12-16T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-6.html"
+      "title": "The Ember Wednesday of Advent at Sarum",
+      "publishedAt": "2026-12-16T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/ember-wednesday-of-advent-at-sarum.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -95,9 +95,17 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Holy See Press Office Press Release: Telephone conversation with the President of the State of Israel",
-      "publishedAt": "2026-12-16T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/16/261216c.html"
+      "title": "Resignations and Appointments",
+      "publishedAt": "2026-12-15T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/15/261215b.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "The Curious Case of the Nova Vulgata, Part 6: Further Conundrums and Their Solutions",
+      "publishedAt": "2026-12-16T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-6.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -106,14 +114,6 @@
       "title": "The Station Churches of Advent",
       "publishedAt": "2026-12-15T19:30:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-station-churches-of-advent.html"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-15T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/15/261215b.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-17T05:57:06Z",
-    "lastSucceeded": "2026-12-17T05:57:09Z",
+    "lastFetched": "2026-12-17T13:13:16Z",
+    "lastSucceeded": "2026-12-17T13:13:19Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,11 +153,11 @@
     "itemCounts": {
       "vatican": 3,
       "outside_walls": 3,
-      "official": 4,
-      "tradition": 4
+      "official": 3,
+      "tradition": 5
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 1,
+    "duplicatesRemoved": 2,
     "policy": {
       "target": 14,
       "hardMax": 15,
