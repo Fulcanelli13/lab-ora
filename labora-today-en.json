@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:13:19Z",
+  "generatedAt": "2026-12-17T19:45:35Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -15,17 +15,17 @@
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
-      "title": "Vatican’s highest tribunal warns religious superiors over mishandling abuse allegations",
+      "title": "Texas senator-elect James Talarico meets Pope Leo XIV at the Vatican",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/vaticans-highest-tribunal-warns-religious-superiors-over-mishandling-abuse-allegations/"
+      "url": "https://advaticanum.com/article/texas-senator-elect-james-talarico-meets-pope-leo-xiv-at-the-vatican/"
     },
     {
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Blood of St Januarius fails to liquefy at December morning celebrations",
+      "title": "Bishop Conley celebrates feast of Our Lady of Guadalupe with FSSP and diocesan seminarians",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/blood-of-st-januarius-fails-to-liquefy-at-december-morning-celebrations/"
+      "url": "https://advaticanum.com/article/bishop-conley-celebrates-feast-of-our-lady-of-guadalupe-with-fssp-and-diocesan-seminarians/"
     },
     {
       "source": "Holy See Press Office",
@@ -47,17 +47,17 @@
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
-      "title": "Senior Vatican theologian says question of female deacons is ‘far from over’",
+      "title": "Vatican intervenes in dispute over historic Catholic church in Washington",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/senior-vatican-theologian-says-question-of-female-deacons-is-far-from-over/"
+      "url": "https://advaticanum.com/article/vatican-intervenes-in-dispute-over-historic-catholic-church-in-washington/"
     },
     {
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Cardinal-designate Kutleša on same-sex blessings, gender ideology and synodality",
+      "title": "Cardinal-designate Richard Moth on the liturgy, synodality and pastoral leadership",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/profile-cardinal-designate-kutlesa-and-his-positions-on-same-sex-blessings-gender-ideology-and-synodality/"
+      "url": "https://advaticanum.com/article/cardinal-designate-richard-moth-on-the-liturgy-synodality-and-pastoral-leadership/"
     },
     {
       "source": "Holy See Press Office",
@@ -79,17 +79,17 @@
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
-      "title": "Pope Leo XIV names seven new cardinals in first appointments to College",
+      "title": "Vatican’s highest tribunal warns religious superiors over mishandling abuse allegations",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-names-seven-new-cardinals-in-first-appointments-to-college/"
+      "url": "https://advaticanum.com/article/vaticans-highest-tribunal-warns-religious-superiors-over-mishandling-abuse-allegations/"
     },
     {
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Bishop orders diocese-wide acts of reparation after tabernacle and Blessed Sacrament stolen",
+      "title": "Blood of St Januarius fails to liquefy at December morning celebrations",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/polish-bishop-orders-diocese-wide-acts-of-reparation-after-tabernacle-and-blessed-sacrament-stolen/"
+      "url": "https://advaticanum.com/article/blood-of-st-januarius-fails-to-liquefy-at-december-morning-celebrations/"
     },
     {
       "source": "Holy See Press Office",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-17T13:13:16Z",
-    "lastSucceeded": "2026-12-17T13:13:19Z",
+    "lastFetched": "2026-12-17T19:45:26Z",
+    "lastSucceeded": "2026-12-17T19:45:35Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
