@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:41:47Z",
+  "generatedAt": "2026-12-18T17:43:50Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -15,6 +15,38 @@
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
+      "title": "Pope Leo XIV raises violence in the West Bank in call with Israeli president",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-leo-xiv-raises-violence-in-the-west-bank-in-call-with-israeli-president/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Cardinal-designate Imbamba on same-sex blessings, synodality and family life",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/cardinal-designate-imbamba-on-same-sex-blessings-synodality-and-family-life/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Resignations and Appointments",
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/18/261218c.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "Our Lady of Solitude, and a Drink Suggestion",
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/our-lady-of-solitude-and-drink.html"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
       "title": "Texas senator-elect James Talarico meets Pope Leo XIV at the Vatican",
       "publishedAt": null,
       "url": "https://advaticanum.com/article/texas-senator-elect-james-talarico-meets-pope-leo-xiv-at-the-vatican/"
@@ -23,17 +55,17 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Bishop Conley celebrates feast of Our Lady of Guadalupe with FSSP and diocesan seminarians",
+      "title": "Word on Fire CEO set to speak alongside anti-Catholic pastors",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/bishop-conley-celebrates-feast-of-our-lady-of-guadalupe-with-fssp-and-diocesan-seminarians/"
+      "url": "https://advaticanum.com/article/word-on-fire-ceo-set-to-speak-alongside-anti-catholic-pastors/"
     },
     {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
       "title": "Audiences",
-      "publishedAt": "2026-12-17T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/17/261217a.html"
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/18/261218a.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -55,17 +87,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Cardinal-designate Richard Moth on the liturgy, synodality and pastoral leadership",
+      "title": "Bishop Conley celebrates feast of Our Lady of Guadalupe with FSSP and diocesan seminarians",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-designate-richard-moth-on-the-liturgy-synodality-and-pastoral-leadership/"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Audience with professionals working in the prevention and treatment of drug and other addictions",
-      "publishedAt": "2026-12-17T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/17/261217b.html"
+      "url": "https://advaticanum.com/article/bishop-conley-celebrates-feast-of-our-lady-of-guadalupe-with-fssp-and-diocesan-seminarians/"
     },
     {
       "source": "New Liturgical Movement",
@@ -74,30 +98,6 @@
       "title": "Liturgical Objects from Etchmiadzin Cathedral in Armenia",
       "publishedAt": "2026-12-17T13:00:46.184000Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/liturgical-objects-from-etchmiadzin.html"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Vatican’s highest tribunal warns religious superiors over mishandling abuse allegations",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/vaticans-highest-tribunal-warns-religious-superiors-over-mishandling-abuse-allegations/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Blood of St Januarius fails to liquefy at December morning celebrations",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/blood-of-st-januarius-fails-to-liquefy-at-december-morning-celebrations/"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "General Audience",
-      "publishedAt": "2026-12-16T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/16/261216a.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -116,18 +116,18 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-6.html"
     },
     {
-      "source": "Holy See Press Office",
-      "lane": "official",
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
       "language": "en",
-      "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-15T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/15/261215b.html"
+      "title": "Vatican’s highest tribunal warns religious superiors over mishandling abuse allegations",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/vaticans-highest-tribunal-warns-religious-superiors-over-mishandling-abuse-allegations/"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-18T09:41:43Z",
-    "lastSucceeded": "2026-12-18T09:41:47Z",
+    "lastFetched": "2026-12-18T17:43:41Z",
+    "lastSucceeded": "2026-12-18T17:43:50Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,13 +151,13 @@
       }
     },
     "itemCounts": {
-      "vatican": 3,
+      "vatican": 4,
       "outside_walls": 3,
-      "official": 4,
-      "tradition": 4
+      "official": 2,
+      "tradition": 5
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 1,
+    "duplicatesRemoved": 3,
     "policy": {
       "target": 14,
       "hardMax": 15,

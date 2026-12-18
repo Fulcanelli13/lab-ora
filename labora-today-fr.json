@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:41:56Z",
+  "generatedAt": "2026-12-18T17:44:01Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -15,9 +15,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Face aux dépendances, Léon XIV propose de remettre en question la culture du pouvoir",
-      "publishedAt": "2026-12-17T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/dependance-culture-pouvoir-deshumanisation-humanite-jeune-profit.html"
+      "title": "Léon XIV invite les jeunes italiens à dessiner un monde plus juste",
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/jeunes-action-catholique-italienne-avent-paix-fraternite-amitie.html"
     },
     {
       "source": "Riposte Catholique",
@@ -31,9 +31,17 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Synode: le groupe d’étude 7 appelle à une formation continue des évêques",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/synode-groupe-d-etude-n-7-formation-continue-des-eveques.html"
+      "title": "Dernière méditation de l’Avent, le courage d’Esther et Marie face à la peur",
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/predication-avent-esther-marie-courage-bible-engagement.html"
+    },
+    {
+      "source": "Paix Liturgique",
+      "lane": "tradition",
+      "language": "fr",
+      "title": "UN CHOC TITANESQUE ENTRE DEUX VISIONS DU MONDE : GRILLO CONTRE RATZINGER... MAIS QUI DONC DIRIGE L'ÉGLISE ?",
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4555"
     },
     {
       "source": "Vatican News",
@@ -55,17 +63,17 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "À l’ONU, le Saint-Siège plaide pour une gouvernance inclusive et humaine de l'IA",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/a-l-onu-le-saint-siege-plaide-pour-une-gouvernance-inclusive-et.html"
+      "title": "Archevêque de Belgrade: la Serbie vit actuellement une période d’espérance",
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/leon-xiv-archeveque-de-belgrade-audience.html"
     },
     {
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Prix ​​Ratzinger 2026: le Pape remettra la distinction au théologien Cavadini",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-prix-ratzinger-2026-theologien-cavadini.html"
+      "title": "Face aux dépendances, Léon XIV propose de remettre en question la culture du pouvoir",
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/dependance-culture-pouvoir-deshumanisation-humanite-jeune-profit.html"
     },
     {
       "source": "Riposte Catholique",
@@ -79,9 +87,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Journée de la Paix: la coopération, antidote à la logique de domination",
+      "title": "Synode: le groupe d’étude 7 appelle à une formation continue des évêques",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/message-journee-de-la-paix-presentation-salle-de-presse.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/synode-groupe-d-etude-n-7-formation-continue-des-eveques.html"
     },
     {
       "source": "Riposte Catholique",
@@ -103,31 +111,23 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Le cardinal Parolin s’entretient au téléphone avec le président iranien",
+      "title": "À l’ONU, le Saint-Siège plaide pour une gouvernance inclusive et humaine de l'IA",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/entretien-telephonique-cardinal-parolin-president-iranien.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/a-l-onu-le-saint-siege-plaide-pour-une-gouvernance-inclusive-et.html"
     },
     {
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "L'archevêque de Paris Mgr Laurent Ulrich bientôt créé cardinal par le Pape Léon XIV",
+      "title": "Journée de la Paix: la coopération, antidote à la logique de domination",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/archeveque-paris-cardinal-eglise-france-concistoire.html"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "vatican",
-      "language": "fr",
-      "title": "Prière du Pape pour les victimes du séisme de lundi en Chine",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/priere-du-pape-pour-les-victimes-du-seisme-de-lundi-en-chine.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/message-journee-de-la-paix-presentation-salle-de-presse.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-18T09:41:47Z",
-    "lastSucceeded": "2026-12-18T09:41:56Z",
+    "lastFetched": "2026-12-18T17:43:50Z",
+    "lastSucceeded": "2026-12-18T17:44:01Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,10 +151,10 @@
       }
     },
     "itemCounts": {
-      "vatican": 4,
+      "vatican": 3,
       "outside_walls": 5,
       "official": 5,
-      "tradition": 0
+      "tradition": 1
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,
