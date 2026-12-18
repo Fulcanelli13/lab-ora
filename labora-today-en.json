@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T19:45:35Z",
+  "generatedAt": "2026-12-18T00:39:16Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: 17 December",
-    "date": "2026-12-17",
-    "url": "https://opusdei.org/en/meditation/meditations-december-17/",
+    "title": "Meditations: 18 December",
+    "date": "2026-12-18",
+    "url": "https://opusdei.org/en/meditation/meditations-18-december/",
     "subtitle": "Some reflections that can assist our prayer as we await the Child Jesus’ arrival at Christmas."
   },
   "headlines": [
@@ -36,14 +36,6 @@
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/17/261217a.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Liturgical Objects from Etchmiadzin Cathedral in Armenia",
-      "publishedAt": "2026-12-17T13:00:46.184000Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/liturgical-objects-from-etchmiadzin.html"
-    },
-    {
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
@@ -68,14 +60,6 @@
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/17/261217b.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The Ember Wednesday of Advent at Sarum",
-      "publishedAt": "2026-12-16T20:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/ember-wednesday-of-advent-at-sarum.html"
-    },
-    {
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
@@ -95,39 +79,55 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
+      "title": "General Audience",
+      "publishedAt": "2026-12-16T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/16/261216a.html"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
       "title": "Resignations and Appointments",
       "publishedAt": "2026-12-15T12:00:00Z",
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/15/261215b.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
       "language": "en",
-      "title": "The Curious Case of the Nova Vulgata, Part 6: Further Conundrums and Their Solutions",
-      "publishedAt": "2026-12-16T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-6.html"
+      "title": "Senior Vatican theologian says question of female deacons is ‘far from over’",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/senior-vatican-theologian-says-question-of-female-deacons-is-far-from-over/"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
       "language": "en",
-      "title": "The Station Churches of Advent",
-      "publishedAt": "2026-12-15T19:30:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-station-churches-of-advent.html"
+      "title": "Pope Leo XIV names seven new cardinals in first appointments to College",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-leo-xiv-names-seven-new-cardinals-in-first-appointments-to-college/"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
       "language": "en",
-      "title": "Sculpture by One of the Sisters of Santa Rosa",
-      "publishedAt": "2026-12-15T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/sculpture-by-one-of-sisters-of-santa.html"
+      "title": "Cardinal-designate Kutleša on same-sex blessings, gender ideology and synodality",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/profile-cardinal-designate-kutlesa-and-his-positions-on-same-sex-blessings-gender-ideology-and-synodality/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Bishop orders diocese-wide acts of reparation after tabernacle and Blessed Sacrament stolen",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/polish-bishop-orders-diocese-wide-acts-of-reparation-after-tabernacle-and-blessed-sacrament-stolen/"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-17T19:45:26Z",
-    "lastSucceeded": "2026-12-17T19:45:35Z",
+    "lastFetched": "2026-12-18T00:39:13Z",
+    "lastSucceeded": "2026-12-18T00:39:16Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -142,8 +142,9 @@
         "count": 5
       },
       "nlm_atom": {
-        "ok": true,
-        "count": 5
+        "ok": false,
+        "count": 0,
+        "error": "HTTPError: HTTP Error 429: Too Many Requests"
       },
       "holy_see_en": {
         "ok": true,
@@ -151,13 +152,13 @@
       }
     },
     "itemCounts": {
-      "vatican": 3,
-      "outside_walls": 3,
-      "official": 3,
-      "tradition": 5
+      "vatican": 5,
+      "outside_walls": 5,
+      "official": 4,
+      "tradition": 0
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 2,
+    "duplicatesRemoved": 1,
     "policy": {
       "target": 14,
       "hardMax": 15,
