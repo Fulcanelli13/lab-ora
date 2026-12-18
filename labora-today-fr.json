@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:44:01Z",
+  "generatedAt": "2026-12-18T22:03:08Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -40,7 +40,7 @@
       "lane": "tradition",
       "language": "fr",
       "title": "UN CHOC TITANESQUE ENTRE DEUX VISIONS DU MONDE : GRILLO CONTRE RATZINGER... MAIS QUI DONC DIRIGE L'ÉGLISE ?",
-      "publishedAt": "2026-12-18T12:00:00Z",
+      "publishedAt": "2026-12-14T12:00:00Z",
       "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4555"
     },
     {
@@ -63,9 +63,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Archevêque de Belgrade: la Serbie vit actuellement une période d’espérance",
-      "publishedAt": "2026-12-18T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/leon-xiv-archeveque-de-belgrade-audience.html"
+      "title": "Synode: le groupe d’étude 7 appelle à une formation continue des évêques",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/synode-groupe-d-etude-n-7-formation-continue-des-eveques.html"
     },
     {
       "source": "Vatican News",
@@ -87,9 +87,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Synode: le groupe d’étude 7 appelle à une formation continue des évêques",
+      "title": "À l’ONU, le Saint-Siège plaide pour une gouvernance inclusive et humaine de l'IA",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/synode-groupe-d-etude-n-7-formation-continue-des-eveques.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/a-l-onu-le-saint-siege-plaide-pour-une-gouvernance-inclusive-et.html"
     },
     {
       "source": "Riposte Catholique",
@@ -111,23 +111,23 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "À l’ONU, le Saint-Siège plaide pour une gouvernance inclusive et humaine de l'IA",
+      "title": "Journée de la Paix: la coopération, antidote à la logique de domination",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/a-l-onu-le-saint-siege-plaide-pour-une-gouvernance-inclusive-et.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/message-journee-de-la-paix-presentation-salle-de-presse.html"
     },
     {
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Journée de la Paix: la coopération, antidote à la logique de domination",
+      "title": "Le cardinal Parolin s’entretient au téléphone avec le président iranien",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/message-journee-de-la-paix-presentation-salle-de-presse.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/entretien-telephonique-cardinal-parolin-president-iranien.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-18T17:43:50Z",
-    "lastSucceeded": "2026-12-18T17:44:01Z",
+    "lastFetched": "2026-12-18T22:03:03Z",
+    "lastSucceeded": "2026-12-18T22:03:08Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

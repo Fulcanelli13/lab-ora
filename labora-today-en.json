@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:43:50Z",
+  "generatedAt": "2026-12-18T22:03:03Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Our Lady of Solitude, and a Drink Suggestion",
-      "publishedAt": "2026-12-18T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/our-lady-of-solitude-and-drink.html"
+      "title": "The Curious Case of the Nova Vulgata, Part 7 – Conclusion: Toward an Equitable Eclecticism in Service of Sacra Doctrina",
+      "publishedAt": "2026-12-18T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Durandus on the O Antiphons",
-      "publishedAt": "2026-12-17T22:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/durandus-on-o-antiphons.html"
+      "title": "Our Lady of Solitude, and a Drink Suggestion",
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/our-lady-of-solitude-and-drink.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -95,6 +95,14 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
+      "title": "Durandus on the O Antiphons",
+      "publishedAt": "2026-12-17T22:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/durandus-on-o-antiphons.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
       "title": "Liturgical Objects from Etchmiadzin Cathedral in Armenia",
       "publishedAt": "2026-12-17T13:00:46.184000Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/liturgical-objects-from-etchmiadzin.html"
@@ -108,14 +116,6 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/ember-wednesday-of-advent-at-sarum.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The Curious Case of the Nova Vulgata, Part 6: Further Conundrums and Their Solutions",
-      "publishedAt": "2026-12-16T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-6.html"
-    },
-    {
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-18T17:43:41Z",
-    "lastSucceeded": "2026-12-18T17:43:50Z",
+    "lastFetched": "2026-12-18T22:03:00Z",
+    "lastSucceeded": "2026-12-18T22:03:03Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
