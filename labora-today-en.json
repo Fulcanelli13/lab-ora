@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:39:16Z",
+  "generatedAt": "2026-12-18T09:41:47Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -36,6 +36,14 @@
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/17/261217a.html"
     },
     {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "Durandus on the O Antiphons",
+      "publishedAt": "2026-12-17T22:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/durandus-on-o-antiphons.html"
+    },
+    {
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
@@ -58,6 +66,14 @@
       "title": "Audience with professionals working in the prevention and treatment of drug and other addictions",
       "publishedAt": "2026-12-17T12:00:00Z",
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/17/261217b.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "Liturgical Objects from Etchmiadzin Cathedral in Armenia",
+      "publishedAt": "2026-12-17T13:00:46.184000Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/liturgical-objects-from-etchmiadzin.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -84,50 +100,34 @@
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/16/261216a.html"
     },
     {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "The Ember Wednesday of Advent at Sarum",
+      "publishedAt": "2026-12-16T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/ember-wednesday-of-advent-at-sarum.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "The Curious Case of the Nova Vulgata, Part 6: Further Conundrums and Their Solutions",
+      "publishedAt": "2026-12-16T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-6.html"
+    },
+    {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
       "title": "Resignations and Appointments",
       "publishedAt": "2026-12-15T12:00:00Z",
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/15/261215b.html"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Senior Vatican theologian says question of female deacons is ‘far from over’",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/senior-vatican-theologian-says-question-of-female-deacons-is-far-from-over/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Pope Leo XIV names seven new cardinals in first appointments to College",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-names-seven-new-cardinals-in-first-appointments-to-college/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Cardinal-designate Kutleša on same-sex blessings, gender ideology and synodality",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/profile-cardinal-designate-kutlesa-and-his-positions-on-same-sex-blessings-gender-ideology-and-synodality/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Bishop orders diocese-wide acts of reparation after tabernacle and Blessed Sacrament stolen",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/polish-bishop-orders-diocese-wide-acts-of-reparation-after-tabernacle-and-blessed-sacrament-stolen/"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-18T00:39:13Z",
-    "lastSucceeded": "2026-12-18T00:39:16Z",
+    "lastFetched": "2026-12-18T09:41:43Z",
+    "lastSucceeded": "2026-12-18T09:41:47Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -142,9 +142,8 @@
         "count": 5
       },
       "nlm_atom": {
-        "ok": false,
-        "count": 0,
-        "error": "HTTPError: HTTP Error 429: Too Many Requests"
+        "ok": true,
+        "count": 5
       },
       "holy_see_en": {
         "ok": true,
@@ -152,10 +151,10 @@
       }
     },
     "itemCounts": {
-      "vatican": 5,
-      "outside_walls": 5,
+      "vatican": 3,
+      "outside_walls": 3,
       "official": 4,
-      "tradition": 0
+      "tradition": 4
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 1,

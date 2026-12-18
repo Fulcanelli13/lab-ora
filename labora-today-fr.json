@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:39:21Z",
+  "generatedAt": "2026-12-18T09:41:56Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -34,14 +34,6 @@
       "title": "Synode: le groupe d’étude 7 appelle à une formation continue des évêques",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/synode-groupe-d-etude-n-7-formation-continue-des-eveques.html"
-    },
-    {
-      "source": "Paix Liturgique",
-      "lane": "tradition",
-      "language": "fr",
-      "title": "L’ÉTAU SE RESSERRE",
-      "publishedAt": "2026-12-16T12:00:00Z",
-      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4552"
     },
     {
       "source": "Vatican News",
@@ -122,12 +114,20 @@
       "title": "L'archevêque de Paris Mgr Laurent Ulrich bientôt créé cardinal par le Pape Léon XIV",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/archeveque-paris-cardinal-eglise-france-concistoire.html"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "Prière du Pape pour les victimes du séisme de lundi en Chine",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/priere-du-pape-pour-les-victimes-du-seisme-de-lundi-en-chine.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-18T00:39:16Z",
-    "lastSucceeded": "2026-12-18T00:39:21Z",
+    "lastFetched": "2026-12-18T09:41:47Z",
+    "lastSucceeded": "2026-12-18T09:41:56Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,10 +151,10 @@
       }
     },
     "itemCounts": {
-      "vatican": 3,
+      "vatican": 4,
       "outside_walls": 5,
       "official": 5,
-      "tradition": 1
+      "tradition": 0
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,
