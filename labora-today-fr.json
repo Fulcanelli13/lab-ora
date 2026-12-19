@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T22:03:08Z",
+  "generatedAt": "2026-12-19T05:18:25Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : 18 décembre",
-    "date": "2026-12-18",
-    "url": "https://opusdei.org/fr/meditation/avent-meditation-18-decembre/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : Saint Joseph, le ciel sur la terre ; sa mission auprès de sainte Marie et du Messie ; avec Marie et Jésus, nous surmontons les difficultés."
+    "title": "Méditation : 19 décembre",
+    "date": "2026-12-19",
+    "url": "https://opusdei.org/fr/meditation/meditation-19-decembre/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : confiance et crainte chez Zacharie ; les leçons du silence ; se fier à Dieu"
   },
   "headlines": [
     {
@@ -40,7 +40,7 @@
       "lane": "tradition",
       "language": "fr",
       "title": "UN CHOC TITANESQUE ENTRE DEUX VISIONS DU MONDE : GRILLO CONTRE RATZINGER... MAIS QUI DONC DIRIGE L'ÉGLISE ?",
-      "publishedAt": "2026-12-14T12:00:00Z",
+      "publishedAt": "2026-12-18T12:00:00Z",
       "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4555"
     },
     {
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-18T22:03:03Z",
-    "lastSucceeded": "2026-12-18T22:03:08Z",
+    "lastFetched": "2026-12-19T05:18:20Z",
+    "lastSucceeded": "2026-12-19T05:18:25Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

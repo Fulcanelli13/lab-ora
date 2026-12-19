@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T22:03:03Z",
+  "generatedAt": "2026-12-19T05:18:19Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: 18 December",
-    "date": "2026-12-18",
-    "url": "https://opusdei.org/en/meditation/meditations-18-december/",
+    "title": "Meditations: 19 December",
+    "date": "2026-12-19",
+    "url": "https://opusdei.org/en/meditation/meditations-19-december/",
     "subtitle": "Some reflections that can assist our prayer as we await the Child Jesus’ arrival at Christmas."
   },
   "headlines": [
@@ -92,6 +92,14 @@
       "url": "https://advaticanum.com/article/bishop-conley-celebrates-feast-of-our-lady-of-guadalupe-with-fssp-and-diocesan-seminarians/"
     },
     {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Third Sermon of Advent",
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/18/261218b.html"
+    },
+    {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
@@ -114,20 +122,12 @@
       "title": "The Ember Wednesday of Advent at Sarum",
       "publishedAt": "2026-12-16T20:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/ember-wednesday-of-advent-at-sarum.html"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Vatican’s highest tribunal warns religious superiors over mishandling abuse allegations",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/vaticans-highest-tribunal-warns-religious-superiors-over-mishandling-abuse-allegations/"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-18T22:03:00Z",
-    "lastSucceeded": "2026-12-18T22:03:03Z",
+    "lastFetched": "2026-12-19T05:18:16Z",
+    "lastSucceeded": "2026-12-19T05:18:19Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,13 +151,13 @@
       }
     },
     "itemCounts": {
-      "vatican": 4,
+      "vatican": 3,
       "outside_walls": 3,
-      "official": 2,
+      "official": 3,
       "tradition": 5
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 3,
+    "duplicatesRemoved": 2,
     "policy": {
       "target": 14,
       "hardMax": 15,
