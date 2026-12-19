@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:18:25Z",
+  "generatedAt": "2026-12-19T12:17:56Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -15,9 +15,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV invite les jeunes italiens à dessiner un monde plus juste",
-      "publishedAt": "2026-12-18T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/jeunes-action-catholique-italienne-avent-paix-fraternite-amitie.html"
+      "title": "Prix Ratzinger 2026: Léon XIV invite les théologiens à «regarder le monde avec les yeux du Seigneur»",
+      "publishedAt": "2026-12-19T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-remet-le-prix-ratzinger-au-theologien-john-cavadini.html"
     },
     {
       "source": "Riposte Catholique",
@@ -47,9 +47,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV accueille au Vatican les évêques polonais",
-      "publishedAt": "2026-12-17T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-rencontre-eveques-polonais-unite.html"
+      "title": "Léon XIV invite les jeunes italiens à dessiner un monde plus juste",
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/jeunes-action-catholique-italienne-avent-paix-fraternite-amitie.html"
     },
     {
       "source": "Riposte Catholique",
@@ -71,9 +71,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Face aux dépendances, Léon XIV propose de remettre en question la culture du pouvoir",
+      "title": "Léon XIV accueille au Vatican les évêques polonais",
       "publishedAt": "2026-12-17T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/dependance-culture-pouvoir-deshumanisation-humanite-jeune-profit.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-rencontre-eveques-polonais-unite.html"
     },
     {
       "source": "Riposte Catholique",
@@ -90,6 +90,14 @@
       "title": "À l’ONU, le Saint-Siège plaide pour une gouvernance inclusive et humaine de l'IA",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/a-l-onu-le-saint-siege-plaide-pour-une-gouvernance-inclusive-et.html"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "Face aux dépendances, Léon XIV propose de remettre en question la culture du pouvoir",
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/dependance-culture-pouvoir-deshumanisation-humanite-jeune-profit.html"
     },
     {
       "source": "Riposte Catholique",
@@ -114,20 +122,12 @@
       "title": "Journée de la Paix: la coopération, antidote à la logique de domination",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/message-journee-de-la-paix-presentation-salle-de-presse.html"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "Le cardinal Parolin s’entretient au téléphone avec le président iranien",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/entretien-telephonique-cardinal-parolin-president-iranien.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-19T05:18:20Z",
-    "lastSucceeded": "2026-12-19T05:18:25Z",
+    "lastFetched": "2026-12-19T12:17:51Z",
+    "lastSucceeded": "2026-12-19T12:17:56Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,9 +151,9 @@
       }
     },
     "itemCounts": {
-      "vatican": 3,
+      "vatican": 4,
       "outside_walls": 5,
-      "official": 5,
+      "official": 4,
       "tradition": 1
     },
     "discardedMalformed": 0,

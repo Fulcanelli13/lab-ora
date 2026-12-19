@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:18:19Z",
+  "generatedAt": "2026-12-19T12:17:51Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -32,8 +32,8 @@
       "lane": "official",
       "language": "en",
       "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-18T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/18/261218c.html"
+      "publishedAt": "2026-12-19T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/19/261219b.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -63,9 +63,9 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Audiences",
-      "publishedAt": "2026-12-18T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/18/261218a.html"
+      "title": "Promulgation of Decrees of the Dicastery for the Causes of Saints",
+      "publishedAt": "2026-12-19T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/19/261219c.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -95,9 +95,9 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Third Sermon of Advent",
-      "publishedAt": "2026-12-18T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/18/261218b.html"
+      "title": "Audiences",
+      "publishedAt": "2026-12-19T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/19/261219a.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-19T05:18:16Z",
-    "lastSucceeded": "2026-12-19T05:18:19Z",
+    "lastFetched": "2026-12-19T12:17:50Z",
+    "lastSucceeded": "2026-12-19T12:17:51Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
