@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:07:55Z",
+  "generatedAt": "2026-12-19T23:53:42Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -23,9 +23,9 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Procès de l’attentat de Nice: « pas de pardon sans justice » pour le cardinal Jean-Marc Aveline",
+      "title": "Le président du Gabon a adressé un message à Mgr Wach",
       "publishedAt": "2026-12-19T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219839"
+      "url": "https://riposte-catholique.fr/archives/219853"
     },
     {
       "source": "Vatican News",
@@ -55,9 +55,9 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Le père Antonio Spadaro quitte la Curie romaine avant l’expiration de son mandat",
+      "title": "Procès de l’attentat de Nice: « pas de pardon sans justice » pour le cardinal Jean-Marc Aveline",
       "publishedAt": "2026-12-19T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219836"
+      "url": "https://riposte-catholique.fr/archives/219839"
     },
     {
       "source": "Vatican News",
@@ -79,9 +79,9 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "États-Unis : l’évêque de Lincoln se rend au séminaire de la Fraternité Saint-Pierre",
-      "publishedAt": "2026-12-16T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219826"
+      "title": "Le père Antonio Spadaro quitte la Curie romaine avant l’expiration de son mandat",
+      "publishedAt": "2026-12-19T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219836"
     },
     {
       "source": "Vatican News",
@@ -103,17 +103,17 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Bagdad : le pape nomme un libanais issu des Carmes déchaux pour les catholiques de rite latin",
-      "publishedAt": "2026-12-15T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219808"
+      "title": "États-Unis : l’évêque de Lincoln se rend au séminaire de la Fraternité Saint-Pierre",
+      "publishedAt": "2026-12-16T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219826"
     },
     {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Le patriarche syriaque catholique a finalement accepté sa destitution",
-      "publishedAt": "2026-12-14T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219798"
+      "title": "Bagdad : le pape nomme un libanais issu des Carmes déchaux pour les catholiques de rite latin",
+      "publishedAt": "2026-12-15T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219808"
     },
     {
       "source": "Vatican News",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-19T19:07:49Z",
-    "lastSucceeded": "2026-12-19T19:07:55Z",
+    "lastFetched": "2026-12-19T23:53:37Z",
+    "lastSucceeded": "2026-12-19T23:53:42Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
