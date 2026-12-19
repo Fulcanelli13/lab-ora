@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:17:51Z",
+  "generatedAt": "2026-12-19T19:07:49Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -23,9 +23,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Cardinal-designate Imbamba on same-sex blessings, synodality and family life",
+      "title": "‘Influencer priest’ with more than 100,000 followers leaves priestly ministry to pursue marriage",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-designate-imbamba-on-same-sex-blessings-synodality-and-family-life/"
+      "url": "https://advaticanum.com/article/influencer-priest-with-more-than-100000-followers-leaves-priestly-ministry-to-pursue-marriage/"
     },
     {
       "source": "Holy See Press Office",
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Curious Case of the Nova Vulgata, Part 7 – Conclusion: Toward an Equitable Eclecticism in Service of Sacra Doctrina",
-      "publishedAt": "2026-12-18T20:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part.html"
+      "title": "Behold Your God!",
+      "publishedAt": "2026-12-19T14:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/behold-your-god.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -55,9 +55,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Word on Fire CEO set to speak alongside anti-Catholic pastors",
+      "title": "Cardinal-designate Imbamba on same-sex blessings, synodality and family life",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/word-on-fire-ceo-set-to-speak-alongside-anti-catholic-pastors/"
+      "url": "https://advaticanum.com/article/cardinal-designate-imbamba-on-same-sex-blessings-synodality-and-family-life/"
     },
     {
       "source": "Holy See Press Office",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Our Lady of Solitude, and a Drink Suggestion",
-      "publishedAt": "2026-12-18T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/our-lady-of-solitude-and-drink.html"
+      "title": "The Curious Case of the Nova Vulgata, Part 7 – Conclusion: Toward an Equitable Eclecticism in Service of Sacra Doctrina",
+      "publishedAt": "2026-12-18T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -87,9 +87,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Bishop Conley celebrates feast of Our Lady of Guadalupe with FSSP and diocesan seminarians",
+      "title": "Word on Fire CEO set to speak alongside anti-Catholic pastors",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/bishop-conley-celebrates-feast-of-our-lady-of-guadalupe-with-fssp-and-diocesan-seminarians/"
+      "url": "https://advaticanum.com/article/word-on-fire-ceo-set-to-speak-alongside-anti-catholic-pastors/"
     },
     {
       "source": "Holy See Press Office",
@@ -98,6 +98,14 @@
       "title": "Audiences",
       "publishedAt": "2026-12-19T12:00:00Z",
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/19/261219a.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "Our Lady of Solitude, and a Drink Suggestion",
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/our-lady-of-solitude-and-drink.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -114,20 +122,12 @@
       "title": "Liturgical Objects from Etchmiadzin Cathedral in Armenia",
       "publishedAt": "2026-12-17T13:00:46.184000Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/liturgical-objects-from-etchmiadzin.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The Ember Wednesday of Advent at Sarum",
-      "publishedAt": "2026-12-16T20:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/ember-wednesday-of-advent-at-sarum.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-19T12:17:50Z",
-    "lastSucceeded": "2026-12-19T12:17:51Z",
+    "lastFetched": "2026-12-19T19:07:47Z",
+    "lastSucceeded": "2026-12-19T19:07:49Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

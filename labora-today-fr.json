@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:17:56Z",
+  "generatedAt": "2026-12-19T19:07:55Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -23,9 +23,9 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "États-Unis : l’évêque de Lincoln se rend au séminaire de la Fraternité Saint-Pierre",
-      "publishedAt": "2026-12-16T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219826"
+      "title": "Procès de l’attentat de Nice: « pas de pardon sans justice » pour le cardinal Jean-Marc Aveline",
+      "publishedAt": "2026-12-19T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219839"
     },
     {
       "source": "Vatican News",
@@ -55,9 +55,33 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Bagdad : le pape nomme un libanais issu des Carmes déchaux pour les catholiques de rite latin",
-      "publishedAt": "2026-12-15T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219808"
+      "title": "Le père Antonio Spadaro quitte la Curie romaine avant l’expiration de son mandat",
+      "publishedAt": "2026-12-19T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219836"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "official",
+      "language": "fr",
+      "title": "John Cavadini: savoir que l'on est aimé guérit l’humanité",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/john-cavadini-savoir-que-l-on-est-aime-guerit-l-humanite.html"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "Léon XIV accueille au Vatican les évêques polonais",
+      "publishedAt": "2026-12-17T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-rencontre-eveques-polonais-unite.html"
+    },
+    {
+      "source": "Riposte Catholique",
+      "lane": "outside_walls",
+      "language": "fr",
+      "title": "États-Unis : l’évêque de Lincoln se rend au séminaire de la Fraternité Saint-Pierre",
+      "publishedAt": "2026-12-16T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219826"
     },
     {
       "source": "Vatican News",
@@ -71,9 +95,17 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV accueille au Vatican les évêques polonais",
+      "title": "Face aux dépendances, Léon XIV propose de remettre en question la culture du pouvoir",
       "publishedAt": "2026-12-17T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-rencontre-eveques-polonais-unite.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/dependance-culture-pouvoir-deshumanisation-humanite-jeune-profit.html"
+    },
+    {
+      "source": "Riposte Catholique",
+      "lane": "outside_walls",
+      "language": "fr",
+      "title": "Bagdad : le pape nomme un libanais issu des Carmes déchaux pour les catholiques de rite latin",
+      "publishedAt": "2026-12-15T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219808"
     },
     {
       "source": "Riposte Catholique",
@@ -90,44 +122,12 @@
       "title": "À l’ONU, le Saint-Siège plaide pour une gouvernance inclusive et humaine de l'IA",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/a-l-onu-le-saint-siege-plaide-pour-une-gouvernance-inclusive-et.html"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "vatican",
-      "language": "fr",
-      "title": "Face aux dépendances, Léon XIV propose de remettre en question la culture du pouvoir",
-      "publishedAt": "2026-12-17T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/dependance-culture-pouvoir-deshumanisation-humanite-jeune-profit.html"
-    },
-    {
-      "source": "Riposte Catholique",
-      "lane": "outside_walls",
-      "language": "fr",
-      "title": "Le pape a annoncé la création de 7 nouveaux cardinaux",
-      "publishedAt": "2026-12-13T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219796"
-    },
-    {
-      "source": "Riposte Catholique",
-      "lane": "outside_walls",
-      "language": "fr",
-      "title": "Emmanuel Macron et les vitraux de Notre-Dame: entre travers du « présidentialisme culturel » et problèmes de synodalité",
-      "publishedAt": "2026-12-13T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219737"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "Journée de la Paix: la coopération, antidote à la logique de domination",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/message-journee-de-la-paix-presentation-salle-de-presse.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-19T12:17:51Z",
-    "lastSucceeded": "2026-12-19T12:17:56Z",
+    "lastFetched": "2026-12-19T19:07:49Z",
+    "lastSucceeded": "2026-12-19T19:07:55Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
