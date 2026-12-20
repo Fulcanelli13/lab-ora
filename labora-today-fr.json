@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-19T23:53:42Z",
+  "generatedAt": "2026-12-20T05:08:39Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : 19 décembre",
-    "date": "2026-12-19",
-    "url": "https://opusdei.org/fr/meditation/meditation-19-decembre/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : confiance et crainte chez Zacharie ; les leçons du silence ; se fier à Dieu"
+    "title": "Méditation : 4ème dimanche de l’Avent (année B)",
+    "date": "2026-12-20",
+    "url": "https://opusdei.org/fr/meditation/meditation-dimanche-de-la-4eme-semaine-de-lavent-annee-c/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : l’Avent de Marie ; le fiat de Notre-Dame ; une fidélité traduite en œuvres de service."
   },
   "headlines": [
     {
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-19T23:53:37Z",
-    "lastSucceeded": "2026-12-19T23:53:42Z",
+    "lastFetched": "2026-12-20T05:08:31Z",
+    "lastSucceeded": "2026-12-20T05:08:39Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
