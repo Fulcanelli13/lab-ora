@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:08:31Z",
+  "generatedAt": "2026-12-20T12:25:39Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -23,9 +23,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "‘Influencer priest’ with more than 100,000 followers leaves priestly ministry to pursue marriage",
+      "title": "Cuban bishops call for political reform and free elections in Christmas message",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/influencer-priest-with-more-than-100000-followers-leaves-priestly-ministry-to-pursue-marriage/"
+      "url": "https://advaticanum.com/article/cuban-bishops-call-for-political-reform-and-free-elections-in-christmas-message/"
     },
     {
       "source": "Holy See Press Office",
@@ -55,9 +55,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Cardinal-designate Imbamba on same-sex blessings, synodality and family life",
+      "title": "‘Influencer priest’ with more than 100,000 followers leaves priestly ministry to pursue marriage",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-designate-imbamba-on-same-sex-blessings-synodality-and-family-life/"
+      "url": "https://advaticanum.com/article/influencer-priest-with-more-than-100000-followers-leaves-priestly-ministry-to-pursue-marriage/"
     },
     {
       "source": "Holy See Press Office",
@@ -87,9 +87,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Word on Fire CEO set to speak alongside anti-Catholic pastors",
+      "title": "Cardinal-designate Imbamba on same-sex blessings, synodality and family life",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/word-on-fire-ceo-set-to-speak-alongside-anti-catholic-pastors/"
+      "url": "https://advaticanum.com/article/cardinal-designate-imbamba-on-same-sex-blessings-synodality-and-family-life/"
     },
     {
       "source": "Holy See Press Office",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-20T05:08:28Z",
-    "lastSucceeded": "2026-12-20T05:08:31Z",
+    "lastFetched": "2026-12-20T12:25:34Z",
+    "lastSucceeded": "2026-12-20T12:25:39Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
