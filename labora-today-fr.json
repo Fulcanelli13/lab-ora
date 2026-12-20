@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:25:47Z",
+  "generatedAt": "2026-12-20T19:21:24Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -15,9 +15,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Angélus: «Écoutons la voix de l’ange : il vient, le Messie, le Fils du Très-Haut»",
+      "title": "Léon XIV exhorte une paroisse romaine à venir en aide aux plus pauvres",
       "publishedAt": "2026-12-20T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/angelus-pape-leon-annonciation-noel.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-leon-visite-apostolique-paroisse-rome-avent.html"
     },
     {
       "source": "Riposte Catholique",
@@ -47,9 +47,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV invite les théologiens à «regarder le monde avec les yeux du Seigneur»",
-      "publishedAt": "2026-12-19T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-remet-le-prix-ratzinger-au-theologien-john-cavadini.html"
+      "title": "Angélus: «Écoutons la voix de l’ange. Il vient, le Messie, le Fils du Très-Haut»",
+      "publishedAt": "2026-12-20T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/angelus-pape-leon-annonciation-noel.html"
     },
     {
       "source": "Riposte Catholique",
@@ -71,9 +71,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV invite les jeunes italiens à dessiner un monde plus juste",
-      "publishedAt": "2026-12-18T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/jeunes-action-catholique-italienne-avent-paix-fraternite-amitie.html"
+      "title": "Léon XIV invite les théologiens à «regarder le monde avec les yeux du Seigneur»",
+      "publishedAt": "2026-12-19T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-remet-le-prix-ratzinger-au-theologien-john-cavadini.html"
     },
     {
       "source": "Riposte Catholique",
@@ -90,6 +90,14 @@
       "title": "Synode: le groupe d’étude 7 appelle à une formation continue des évêques",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/synode-groupe-d-etude-n-7-formation-continue-des-eveques.html"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "Léon XIV invite les jeunes italiens à dessiner un monde plus juste",
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/jeunes-action-catholique-italienne-avent-paix-fraternite-amitie.html"
     },
     {
       "source": "Riposte Catholique",
@@ -114,20 +122,12 @@
       "title": "À l’ONU, le Saint-Siège plaide pour une gouvernance inclusive et humaine de l'IA",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/a-l-onu-le-saint-siege-plaide-pour-une-gouvernance-inclusive-et.html"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "Journée de la Paix: la coopération, antidote à la logique de domination",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/message-journee-de-la-paix-presentation-salle-de-presse.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-20T12:25:39Z",
-    "lastSucceeded": "2026-12-20T12:25:47Z",
+    "lastFetched": "2026-12-20T19:21:15Z",
+    "lastSucceeded": "2026-12-20T19:21:24Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,9 +151,9 @@
       }
     },
     "itemCounts": {
-      "vatican": 3,
+      "vatican": 4,
       "outside_walls": 5,
-      "official": 5,
+      "official": 4,
       "tradition": 1
     },
     "discardedMalformed": 0,

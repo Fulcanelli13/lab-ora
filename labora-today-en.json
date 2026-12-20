@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:25:39Z",
+  "generatedAt": "2026-12-20T19:21:15Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Behold Your God!",
-      "publishedAt": "2026-12-19T14:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/behold-your-god.html"
+      "title": "Music for the Sixth Sunday of Ambrosian Advent",
+      "publishedAt": "2026-12-20T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/music-for-sixth-sunday-of-ambrosian.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Curious Case of the Nova Vulgata, Part 7 – Conclusion: Toward an Equitable Eclecticism in Service of Sacra Doctrina",
-      "publishedAt": "2026-12-18T20:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part.html"
+      "title": "Behold Your God!",
+      "publishedAt": "2026-12-19T14:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/behold-your-god.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -103,6 +103,14 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
+      "title": "The Curious Case of the Nova Vulgata, Part 7 – Conclusion: Toward an Equitable Eclecticism in Service of Sacra Doctrina",
+      "publishedAt": "2026-12-18T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
       "title": "Our Lady of Solitude, and a Drink Suggestion",
       "publishedAt": "2026-12-18T12:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/our-lady-of-solitude-and-drink.html"
@@ -114,20 +122,12 @@
       "title": "Durandus on the O Antiphons",
       "publishedAt": "2026-12-17T22:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/durandus-on-o-antiphons.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Liturgical Objects from Etchmiadzin Cathedral in Armenia",
-      "publishedAt": "2026-12-17T13:00:46.184000Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/liturgical-objects-from-etchmiadzin.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-20T12:25:34Z",
-    "lastSucceeded": "2026-12-20T12:25:39Z",
+    "lastFetched": "2026-12-20T19:21:12Z",
+    "lastSucceeded": "2026-12-20T19:21:15Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
