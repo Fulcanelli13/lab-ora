@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:24:59Z",
+  "generatedAt": "2026-12-21T10:42:04Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -15,9 +15,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV exhorte une paroisse romaine à venir en aide aux plus pauvres",
-      "publishedAt": "2026-12-20T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-leon-visite-apostolique-paroisse-rome-avent.html"
+      "title": "Léon XIV appelle la Curie romaine à l’unité pour servir l’humanité",
+      "publishedAt": "2026-12-21T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-appelle-la-curie-romaine-a-l-unite-pour-servir-l-humanite.html"
     },
     {
       "source": "Riposte Catholique",
@@ -40,16 +40,16 @@
       "lane": "tradition",
       "language": "fr",
       "title": "UN CHOC TITANESQUE ENTRE DEUX VISIONS DU MONDE : GRILLO CONTRE RATZINGER... MAIS QUI DONC DIRIGE L'ÉGLISE ?",
-      "publishedAt": "2026-12-18T12:00:00Z",
+      "publishedAt": "2026-12-14T12:00:00Z",
       "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4555"
     },
     {
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Angélus: «Écoutons la voix de l’ange. Il vient, le Messie, le Fils du Très-Haut»",
+      "title": "Léon XIV exhorte une paroisse romaine à venir en aide aux plus pauvres",
       "publishedAt": "2026-12-20T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/angelus-pape-leon-annonciation-noel.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-leon-visite-apostolique-paroisse-rome-avent.html"
     },
     {
       "source": "Riposte Catholique",
@@ -71,9 +71,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV invite les théologiens à «regarder le monde avec les yeux du Seigneur»",
-      "publishedAt": "2026-12-19T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-remet-le-prix-ratzinger-au-theologien-john-cavadini.html"
+      "title": "Angélus: «Écoutons la voix de l’ange. Il vient, le Messie, le Fils du Très-Haut»",
+      "publishedAt": "2026-12-20T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/angelus-pape-leon-annonciation-noel.html"
     },
     {
       "source": "Riposte Catholique",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-21T00:24:52Z",
-    "lastSucceeded": "2026-12-21T00:24:59Z",
+    "lastFetched": "2026-12-21T10:41:53Z",
+    "lastSucceeded": "2026-12-21T10:42:04Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T00:24:52Z",
+  "generatedAt": "2026-12-21T10:41:51Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Sunday of the Fourth Week of Advent (Year B)",
+    "title": "Meditations: 21 December",
     "date": "2026-12-21",
-    "url": "https://opusdei.org/en/meditation/meditations-4th-sunday-of-advent/",
+    "url": "https://opusdei.org/en/meditation/meditations-21-december/",
     "subtitle": "Some reflections that can assist our prayer as we await the Child Jesus’ arrival at Christmas."
   },
   "headlines": [
@@ -31,9 +31,9 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-19T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/19/261219b.html"
+      "title": "Audience of the Holy Father with the Roman Curia for the exchange of Christmas wishes",
+      "publishedAt": "2026-12-21T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/21/261221a.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -63,9 +63,9 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Promulgation of Decrees of the Dicastery for the Causes of Saints",
+      "title": "Resignations and Appointments",
       "publishedAt": "2026-12-19T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/19/261219c.html"
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/19/261219b.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -95,9 +95,9 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Audiences",
+      "title": "Promulgation of Decrees of the Dicastery for the Causes of Saints",
       "publishedAt": "2026-12-19T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/19/261219a.html"
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/19/261219c.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -108,26 +108,26 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part.html"
     },
     {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Audiences",
+      "publishedAt": "2026-12-19T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/19/261219a.html"
+    },
+    {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
       "title": "Our Lady of Solitude, and a Drink Suggestion",
       "publishedAt": "2026-12-18T12:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/our-lady-of-solitude-and-drink.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Durandus on the O Antiphons",
-      "publishedAt": "2026-12-17T22:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/durandus-on-o-antiphons.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-21T00:24:50Z",
-    "lastSucceeded": "2026-12-21T00:24:52Z",
+    "lastFetched": "2026-12-21T10:41:47Z",
+    "lastSucceeded": "2026-12-21T10:41:51Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,11 +153,11 @@
     "itemCounts": {
       "vatican": 3,
       "outside_walls": 3,
-      "official": 3,
-      "tradition": 5
+      "official": 4,
+      "tradition": 4
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 2,
+    "duplicatesRemoved": 1,
     "policy": {
       "target": 14,
       "hardMax": 15,
