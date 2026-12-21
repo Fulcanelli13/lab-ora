@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:42:04Z",
+  "generatedAt": "2026-12-21T21:05:57Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -31,16 +31,16 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Dernière méditation de l’Avent, le courage d’Esther et Marie face à la peur",
-      "publishedAt": "2026-12-18T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/predication-avent-esther-marie-courage-bible-engagement.html"
+      "title": "La Curie romaine, un lieu de communion dans un monde divisé",
+      "publishedAt": "2026-12-21T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/tagle-doyen-cardinaux-salut-curie-romaine-pape.html"
     },
     {
       "source": "Paix Liturgique",
       "lane": "tradition",
       "language": "fr",
       "title": "UN CHOC TITANESQUE ENTRE DEUX VISIONS DU MONDE : GRILLO CONTRE RATZINGER... MAIS QUI DONC DIRIGE L'ÉGLISE ?",
-      "publishedAt": "2026-12-14T12:00:00Z",
+      "publishedAt": "2026-12-18T12:00:00Z",
       "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4555"
     },
     {
@@ -63,9 +63,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "John Cavadini: savoir que l'on est aimé guérit l’humanité",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/john-cavadini-savoir-que-l-on-est-aime-guerit-l-humanite.html"
+      "title": "Dernière méditation de l’Avent, le courage d’Esther et Marie face à la peur",
+      "publishedAt": "2026-12-18T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/predication-avent-esther-marie-courage-bible-engagement.html"
     },
     {
       "source": "Vatican News",
@@ -87,9 +87,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Synode: le groupe d’étude 7 appelle à une formation continue des évêques",
+      "title": "John Cavadini: savoir que l'on est aimé guérit l’humanité",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/synode-groupe-d-etude-n-7-formation-continue-des-eveques.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/john-cavadini-savoir-que-l-on-est-aime-guerit-l-humanite.html"
     },
     {
       "source": "Riposte Catholique",
@@ -119,15 +119,15 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "À l’ONU, le Saint-Siège plaide pour une gouvernance inclusive et humaine de l'IA",
+      "title": "Synode: le groupe d’étude 7 appelle à une formation continue des évêques",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/a-l-onu-le-saint-siege-plaide-pour-une-gouvernance-inclusive-et.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/synode-groupe-d-etude-n-7-formation-continue-des-eveques.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-21T10:41:53Z",
-    "lastSucceeded": "2026-12-21T10:42:04Z",
+    "lastFetched": "2026-12-21T21:05:48Z",
+    "lastSucceeded": "2026-12-21T21:05:57Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
