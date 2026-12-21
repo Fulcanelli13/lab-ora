@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T19:21:24Z",
+  "generatedAt": "2026-12-21T00:24:59Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : 4ème dimanche de l’Avent (année B)",
-    "date": "2026-12-20",
-    "url": "https://opusdei.org/fr/meditation/meditation-dimanche-de-la-4eme-semaine-de-lavent-annee-c/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : l’Avent de Marie ; le fiat de Notre-Dame ; une fidélité traduite en œuvres de service."
+    "title": "Méditation : 21 décembre",
+    "date": "2026-12-21",
+    "url": "https://opusdei.org/fr/meditation/meditation-21-decembre/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : Marie se hâte vers la montagne ; reconnaissance pour la bonté de Dieu ; la joie de celui qui croit."
   },
   "headlines": [
     {
@@ -23,9 +23,9 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Le président du Gabon a adressé un message à Mgr Wach",
-      "publishedAt": "2026-12-19T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219853"
+      "title": "Diocèse de Soissons: consécration épiscopale de Mgr Martial Bernard",
+      "publishedAt": "2026-12-20T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219864"
     },
     {
       "source": "Vatican News",
@@ -55,9 +55,9 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Procès de l’attentat de Nice: « pas de pardon sans justice » pour le cardinal Jean-Marc Aveline",
+      "title": "Le président du Gabon a adressé un message à Mgr Wach",
       "publishedAt": "2026-12-19T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219839"
+      "url": "https://riposte-catholique.fr/archives/219853"
     },
     {
       "source": "Vatican News",
@@ -79,9 +79,9 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Le père Antonio Spadaro quitte la Curie romaine avant l’expiration de son mandat",
+      "title": "Procès de l’attentat de Nice: « pas de pardon sans justice » pour le cardinal Jean-Marc Aveline",
       "publishedAt": "2026-12-19T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219836"
+      "url": "https://riposte-catholique.fr/archives/219839"
     },
     {
       "source": "Vatican News",
@@ -90,6 +90,14 @@
       "title": "Synode: le groupe d’étude 7 appelle à une formation continue des évêques",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/synode-groupe-d-etude-n-7-formation-continue-des-eveques.html"
+    },
+    {
+      "source": "Riposte Catholique",
+      "lane": "outside_walls",
+      "language": "fr",
+      "title": "Le père Antonio Spadaro quitte la Curie romaine avant l’expiration de son mandat",
+      "publishedAt": "2026-12-19T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219836"
     },
     {
       "source": "Vatican News",
@@ -108,14 +116,6 @@
       "url": "https://riposte-catholique.fr/archives/219826"
     },
     {
-      "source": "Riposte Catholique",
-      "lane": "outside_walls",
-      "language": "fr",
-      "title": "Bagdad : le pape nomme un libanais issu des Carmes déchaux pour les catholiques de rite latin",
-      "publishedAt": "2026-12-15T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219808"
-    },
-    {
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-20T19:21:15Z",
-    "lastSucceeded": "2026-12-20T19:21:24Z",
+    "lastFetched": "2026-12-21T00:24:52Z",
+    "lastSucceeded": "2026-12-21T00:24:59Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
