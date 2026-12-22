@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:20:15Z",
+  "generatedAt": "2026-12-22T19:22:42Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -23,9 +23,9 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Diocèse de Soissons: consécration épiscopale de Mgr Martial Bernard",
-      "publishedAt": "2026-12-20T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219864"
+      "title": "Mgr Micas communique sur « L’Alliance des Coeurs Unis »",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219897"
     },
     {
       "source": "Vatican News",
@@ -55,9 +55,9 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Le président du Gabon a adressé un message à Mgr Wach",
-      "publishedAt": "2026-12-19T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219853"
+      "title": "Le pape a accepté la démission du cardinal Scherer du siège de São Paolo",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219886"
     },
     {
       "source": "Vatican News",
@@ -79,25 +79,25 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Angélus: «Écoutons la voix de l’ange. Il vient, le Messie, le Fils du Très-Haut»",
-      "publishedAt": "2026-12-20T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/angelus-pape-leon-annonciation-noel.html"
+      "title": "Le Pape fusionne l’Académie pontificale des sciences et celle des sciences sociales",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-academie-pontificale-sciences-sociales-nouveaux-statuts.html"
     },
     {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Procès de l’attentat de Nice: « pas de pardon sans justice » pour le cardinal Jean-Marc Aveline",
-      "publishedAt": "2026-12-19T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219839"
+      "title": "Diocèse de Soissons: consécration épiscopale de Mgr Martial Bernard",
+      "publishedAt": "2026-12-20T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219864"
     },
     {
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "John Cavadini: savoir que l'on est aimé guérit l’humanité",
+      "title": "Noël et l’histoire",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/john-cavadini-savoir-que-l-on-est-aime-guerit-l-humanite.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/noel-histoire-pape-eglise-humanite-litterature-religieuse-jesus.html"
     },
     {
       "source": "Paix Liturgique",
@@ -119,15 +119,15 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Le père Antonio Spadaro quitte la Curie romaine avant l’expiration de son mandat",
+      "title": "Le président du Gabon a adressé un message à Mgr Wach",
       "publishedAt": "2026-12-19T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219836"
+      "url": "https://riposte-catholique.fr/archives/219853"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-22T10:19:59Z",
-    "lastSucceeded": "2026-12-22T10:20:15Z",
+    "lastFetched": "2026-12-22T19:22:36Z",
+    "lastSucceeded": "2026-12-22T19:22:42Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
