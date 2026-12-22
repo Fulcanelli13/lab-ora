@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:41:51Z",
+  "generatedAt": "2026-12-22T10:20:15Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -40,7 +40,7 @@
       "lane": "tradition",
       "language": "fr",
       "title": "VOUS AVEZ DIT BIFORMALISME ? MONTREZ-NOUS DONC L’EXEMPLE, MESSIEURS DU NOUVEL ORDO !",
-      "publishedAt": null,
+      "publishedAt": "2026-12-22T12:00:00Z",
       "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4553"
     },
     {
@@ -72,7 +72,7 @@
       "lane": "tradition",
       "language": "fr",
       "title": "https://www.paixliturgique.com/",
-      "publishedAt": null,
+      "publishedAt": "2026-12-22T12:00:00Z",
       "url": "https://www.paixliturgique.org/aff_lettre.asp?LET_N_ID=4552"
     },
     {
@@ -104,8 +104,16 @@
       "lane": "tradition",
       "language": "fr",
       "title": "Lettre 1448",
-      "publishedAt": null,
+      "publishedAt": "2026-12-22T12:00:00Z",
       "url": "https://www.paixliturgique.org/aff_lettre.asp?LET_N_ID=4555"
+    },
+    {
+      "source": "Paix Liturgique",
+      "lane": "tradition",
+      "language": "fr",
+      "title": "https://www.paixliturgique.com/aff_lettre.asp?LET_N_ID=4555",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "url": "https://www.paixliturgique.com/aff_lettre.asp?LET_N_ID=4555"
     },
     {
       "source": "Riposte Catholique",
@@ -114,20 +122,12 @@
       "title": "Le père Antonio Spadaro quitte la Curie romaine avant l’expiration de son mandat",
       "publishedAt": "2026-12-19T12:00:00Z",
       "url": "https://riposte-catholique.fr/archives/219836"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "vatican",
-      "language": "fr",
-      "title": "Léon XIV invite les jeunes italiens à dessiner un monde plus juste",
-      "publishedAt": "2026-12-18T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/jeunes-action-catholique-italienne-avent-paix-fraternite-amitie.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-22T02:41:40Z",
-    "lastSucceeded": "2026-12-22T02:41:51Z",
+    "lastFetched": "2026-12-22T10:19:59Z",
+    "lastSucceeded": "2026-12-22T10:20:15Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,10 +151,10 @@
       }
     },
     "itemCounts": {
-      "vatican": 4,
+      "vatican": 3,
       "outside_walls": 4,
       "official": 3,
-      "tradition": 3
+      "tradition": 4
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,

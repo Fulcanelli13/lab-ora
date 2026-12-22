@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:41:40Z",
+  "generatedAt": "2026-12-22T10:19:59Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -23,9 +23,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Bishop of Porto denies granting FSSP permission to celebrate the Traditional Latin Mass",
+      "title": "Cardinal-designate Filippo Iannone on synodality, episcopal authority and the liturgy",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/bishop-of-porto-denies-granting-fssp-permission-to-celebrate-the-traditional-latin-mass/"
+      "url": "https://advaticanum.com/article/cardinal-designate-filippo-iannone-on-synodality-episcopal-authority-and-the-liturgy/"
     },
     {
       "source": "Holy See Press Office",
@@ -55,9 +55,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Cardinal-designate Laurent Ulrich on the liturgy, synodality and same-sex blessings",
+      "title": "Bishop of Porto denies granting FSSP permission to celebrate the Traditional Latin Mass",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-designate-laurent-ulrich-on-the-liturgy-synodality-and-same-sex-blessings/"
+      "url": "https://advaticanum.com/article/bishop-of-porto-denies-granting-fssp-permission-to-celebrate-the-traditional-latin-mass/"
     },
     {
       "source": "Holy See Press Office",
@@ -87,9 +87,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Cuban bishops call for political reform and free elections in Christmas message",
+      "title": "Cardinal-designate Laurent Ulrich on the liturgy, synodality and same-sex blessings",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/cuban-bishops-call-for-political-reform-and-free-elections-in-christmas-message/"
+      "url": "https://advaticanum.com/article/cardinal-designate-laurent-ulrich-on-the-liturgy-synodality-and-same-sex-blessings/"
     },
     {
       "source": "Holy See Press Office",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-22T02:41:38Z",
-    "lastSucceeded": "2026-12-22T02:41:40Z",
+    "lastFetched": "2026-12-22T10:19:54Z",
+    "lastSucceeded": "2026-12-22T10:19:59Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
