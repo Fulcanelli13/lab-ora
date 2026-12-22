@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T21:05:57Z",
+  "generatedAt": "2026-12-22T02:41:51Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : 21 décembre",
-    "date": "2026-12-21",
-    "url": "https://opusdei.org/fr/meditation/meditation-21-decembre/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : Marie se hâte vers la montagne ; reconnaissance pour la bonté de Dieu ; la joie de celui qui croit."
+    "title": "Méditation : 22 décembre",
+    "date": "2026-12-22",
+    "url": "https://opusdei.org/fr/meditation/meditation-22-decembre/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : la reconnaissance de Marie ; Dieu vient en aide à notre désir de Lui ; de la gratitude à la générosité."
   },
   "headlines": [
     {
@@ -39,9 +39,9 @@
       "source": "Paix Liturgique",
       "lane": "tradition",
       "language": "fr",
-      "title": "UN CHOC TITANESQUE ENTRE DEUX VISIONS DU MONDE : GRILLO CONTRE RATZINGER... MAIS QUI DONC DIRIGE L'ÉGLISE ?",
-      "publishedAt": "2026-12-18T12:00:00Z",
-      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4555"
+      "title": "VOUS AVEZ DIT BIFORMALISME ? MONTREZ-NOUS DONC L’EXEMPLE, MESSIEURS DU NOUVEL ORDO !",
+      "publishedAt": null,
+      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4553"
     },
     {
       "source": "Vatican News",
@@ -68,6 +68,14 @@
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/predication-avent-esther-marie-courage-bible-engagement.html"
     },
     {
+      "source": "Paix Liturgique",
+      "lane": "tradition",
+      "language": "fr",
+      "title": "https://www.paixliturgique.com/",
+      "publishedAt": null,
+      "url": "https://www.paixliturgique.org/aff_lettre.asp?LET_N_ID=4552"
+    },
+    {
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
@@ -92,6 +100,14 @@
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/john-cavadini-savoir-que-l-on-est-aime-guerit-l-humanite.html"
     },
     {
+      "source": "Paix Liturgique",
+      "lane": "tradition",
+      "language": "fr",
+      "title": "Lettre 1448",
+      "publishedAt": null,
+      "url": "https://www.paixliturgique.org/aff_lettre.asp?LET_N_ID=4555"
+    },
+    {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
@@ -106,28 +122,12 @@
       "title": "Léon XIV invite les jeunes italiens à dessiner un monde plus juste",
       "publishedAt": "2026-12-18T12:00:00Z",
       "url": "https://www.vaticannews.va/fr/pape/news/2026-12/jeunes-action-catholique-italienne-avent-paix-fraternite-amitie.html"
-    },
-    {
-      "source": "Riposte Catholique",
-      "lane": "outside_walls",
-      "language": "fr",
-      "title": "États-Unis : l’évêque de Lincoln se rend au séminaire de la Fraternité Saint-Pierre",
-      "publishedAt": "2026-12-16T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219826"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "Synode: le groupe d’étude 7 appelle à une formation continue des évêques",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/synode-groupe-d-etude-n-7-formation-continue-des-eveques.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-21T21:05:48Z",
-    "lastSucceeded": "2026-12-21T21:05:57Z",
+    "lastFetched": "2026-12-22T02:41:40Z",
+    "lastSucceeded": "2026-12-22T02:41:51Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -147,14 +147,14 @@
       },
       "paix_liturgique_fr": {
         "ok": true,
-        "count": 1
+        "count": 4
       }
     },
     "itemCounts": {
       "vatican": 4,
-      "outside_walls": 5,
-      "official": 4,
-      "tradition": 1
+      "outside_walls": 4,
+      "official": 3,
+      "tradition": 3
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,

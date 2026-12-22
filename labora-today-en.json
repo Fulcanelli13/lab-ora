@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T21:05:48Z",
+  "generatedAt": "2026-12-22T02:41:40Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: 21 December",
-    "date": "2026-12-21",
-    "url": "https://opusdei.org/en/meditation/meditations-21-december/",
+    "title": "Meditations: 22 December",
+    "date": "2026-12-22",
+    "url": "https://opusdei.org/en/meditation/meditations-22-december/",
     "subtitle": "Some reflections that can assist our prayer as we await the Child Jesus’ arrival at Christmas."
   },
   "headlines": [
@@ -23,9 +23,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Cardinal-designate Laurent Ulrich on the liturgy, synodality and same-sex blessings",
+      "title": "Bishop of Porto denies granting FSSP permission to celebrate the Traditional Latin Mass",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-designate-laurent-ulrich-on-the-liturgy-synodality-and-same-sex-blessings/"
+      "url": "https://advaticanum.com/article/bishop-of-porto-denies-granting-fssp-permission-to-celebrate-the-traditional-latin-mass/"
     },
     {
       "source": "Holy See Press Office",
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Feast of St Thomas the Apostle",
-      "publishedAt": "2026-12-21T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-feast-of-st-thomas-apostle.html"
+      "title": "Noravank Monastery in Armenia",
+      "publishedAt": "2026-12-21T21:30:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/noravank-monastery-in-armenia.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -55,9 +55,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Cuban bishops call for political reform and free elections in Christmas message",
+      "title": "Cardinal-designate Laurent Ulrich on the liturgy, synodality and same-sex blessings",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/cuban-bishops-call-for-political-reform-and-free-elections-in-christmas-message/"
+      "url": "https://advaticanum.com/article/cardinal-designate-laurent-ulrich-on-the-liturgy-synodality-and-same-sex-blessings/"
     },
     {
       "source": "Holy See Press Office",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Music for the Sixth Sunday of Ambrosian Advent",
-      "publishedAt": "2026-12-20T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/music-for-sixth-sunday-of-ambrosian.html"
+      "title": "The Feast of St Thomas the Apostle",
+      "publishedAt": "2026-12-21T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-feast-of-st-thomas-apostle.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -87,9 +87,25 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "‘Influencer priest’ with more than 100,000 followers leaves priestly ministry to pursue marriage",
+      "title": "Cuban bishops call for political reform and free elections in Christmas message",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/influencer-priest-with-more-than-100000-followers-leaves-priestly-ministry-to-pursue-marriage/"
+      "url": "https://advaticanum.com/article/cuban-bishops-call-for-political-reform-and-free-elections-in-christmas-message/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Audiences",
+      "publishedAt": "2026-12-21T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/21/261221c.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "Music for the Sixth Sunday of Ambrosian Advent",
+      "publishedAt": "2026-12-20T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/music-for-sixth-sunday-of-ambrosian.html"
     },
     {
       "source": "Holy See Press Office",
@@ -106,28 +122,12 @@
       "title": "Behold Your God!",
       "publishedAt": "2026-12-19T14:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/behold-your-god.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The Curious Case of the Nova Vulgata, Part 7 – Conclusion: Toward an Equitable Eclecticism in Service of Sacra Doctrina",
-      "publishedAt": "2026-12-18T20:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Our Lady of Solitude, and a Drink Suggestion",
-      "publishedAt": "2026-12-18T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/our-lady-of-solitude-and-drink.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-21T21:05:44Z",
-    "lastSucceeded": "2026-12-21T21:05:48Z",
+    "lastFetched": "2026-12-22T02:41:38Z",
+    "lastSucceeded": "2026-12-22T02:41:40Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,11 +153,11 @@
     "itemCounts": {
       "vatican": 3,
       "outside_walls": 3,
-      "official": 3,
-      "tradition": 5
+      "official": 4,
+      "tradition": 4
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 2,
+    "duplicatesRemoved": 1,
     "policy": {
       "target": 14,
       "hardMax": 15,
