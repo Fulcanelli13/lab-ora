@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T19:22:36Z",
+  "generatedAt": "2026-12-23T01:26:16Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: 22 December",
-    "date": "2026-12-22",
-    "url": "https://opusdei.org/en/meditation/meditations-22-december/",
+    "title": "Meditations: 23 December",
+    "date": "2026-12-23",
+    "url": "https://opusdei.org/en/meditation/meditations-23-december/",
     "subtitle": "Some reflections that can assist our prayer as we await the Child Jesus’ arrival at Christmas."
   },
   "headlines": [
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Making Modern Science Beautiful With Ancient Mathematics",
-      "publishedAt": "2026-12-22T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/making-modern-science-beautiful-with.html"
+      "title": "The Anniversary of the Founding of the Dominicans",
+      "publishedAt": "2026-12-22T22:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-anniversary-of-founding-of.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -63,17 +63,17 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Audience of the Holy Father with the Roman Curia for the exchange of Christmas wishes",
-      "publishedAt": "2026-12-21T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/21/261221a.html"
+      "title": "Chirograph of the Supreme Pontiff Leo XIV for the new Statutes and the Relaunch of the Pontifical Academy of Sciences and Social Sciences",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/22/261222a.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Noravank Monastery in Armenia",
-      "publishedAt": "2026-12-21T21:30:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/noravank-monastery-in-armenia.html"
+      "title": "Making Modern Science Beautiful With Ancient Mathematics",
+      "publishedAt": "2026-12-22T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/making-modern-science-beautiful-with.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -95,9 +95,25 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Promulgation of Decrees of the Dicastery for the Causes of Saints",
-      "publishedAt": "2026-12-19T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/19/261219c.html"
+      "title": "Audience of the Holy Father with the Roman Curia for the exchange of Christmas wishes",
+      "publishedAt": "2026-12-21T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/21/261221a.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "Noravank Monastery in Armenia",
+      "publishedAt": "2026-12-21T21:30:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/noravank-monastery-in-armenia.html"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Audiences",
+      "publishedAt": "2026-12-21T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/21/261221c.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -106,28 +122,12 @@
       "title": "The Feast of St Thomas the Apostle",
       "publishedAt": "2026-12-21T12:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-feast-of-st-thomas-apostle.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Music for the Sixth Sunday of Ambrosian Advent",
-      "publishedAt": "2026-12-20T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/music-for-sixth-sunday-of-ambrosian.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Behold Your God!",
-      "publishedAt": "2026-12-19T14:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/behold-your-god.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-22T19:22:34Z",
-    "lastSucceeded": "2026-12-22T19:22:36Z",
+    "lastFetched": "2026-12-23T01:26:13Z",
+    "lastSucceeded": "2026-12-23T01:26:16Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,11 +153,11 @@
     "itemCounts": {
       "vatican": 3,
       "outside_walls": 3,
-      "official": 3,
-      "tradition": 5
+      "official": 4,
+      "tradition": 4
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 2,
+    "duplicatesRemoved": 1,
     "policy": {
       "target": 14,
       "hardMax": 15,
