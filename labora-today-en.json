@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:11:56Z",
+  "generatedAt": "2026-12-23T19:02:18Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -11,6 +11,70 @@
     "subtitle": "Some reflections that can assist our prayer as we await the Child Jesus’ arrival at Christmas."
   },
   "headlines": [
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Catechesis of the Holy Father on the Nativity of the Lord",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/catechesis-of-the-holy-father-on-the-nativity-of-the-lord/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "1,500-page report on seven decades of abuse allegations in Detroit archdiocese released",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/1500-page-report-on-seven-decades-of-abuse-allegations-in-detroit-archdiocese-released/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Resignations and Appointments",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/23/261223b.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "Pre-Lenten Retreat for Men with the ICRSP at the Sacred Heart Retreat Center in Wisconsin",
+      "publishedAt": "2026-12-23T15:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/pre-lenten-retreat-for-men-with-icrsp.html"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Cardinal Gambetti takes Vatican investigative website to court for ‘defamatory’ allegations",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/cardinal-gambetti-takes-vatican-investigative-website-to-court-for-defamatory-allegations/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Daughter from famous evangelist lineage next religious freedom ambassador for US",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/daughter-from-famous-evangelist-lineage-next-international-religious-freedom-ambassador-for-us/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Audience of the Holy Father with the Roman Curia for the exchange of Christmas wishes",
+      "publishedAt": "2026-12-21T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/21/261221a.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "The Anniversary of the Founding of the Dominicans",
+      "publishedAt": "2026-12-22T22:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-anniversary-of-founding-of.html"
+    },
     {
       "source": "Ad Vaticanum",
       "lane": "vatican",
@@ -31,41 +95,9 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-22T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/22/261222b.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The Anniversary of the Founding of the Dominicans",
-      "publishedAt": "2026-12-22T22:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-anniversary-of-founding-of.html"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Pope Leo XIV raises violence in the West Bank in call with Israeli president",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-raises-violence-in-the-west-bank-in-call-with-israeli-president/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Abuse victims urge Pope Leo not to make Paris archbishop a cardinal",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/abuse-victims-urge-pope-leo-not-to-make-paris-archbishop-a-cardinal/"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Chirograph of the Supreme Pontiff Leo XIV for the new Statutes and the Relaunch of the Pontifical Academy of Sciences and Social Sciences",
-      "publishedAt": "2026-12-22T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/22/261222a.html"
+      "title": "Audiences",
+      "publishedAt": "2026-12-21T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/21/261221c.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -76,44 +108,12 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/making-modern-science-beautiful-with.html"
     },
     {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Texas senator-elect James Talarico meets Pope Leo XIV at the Vatican",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/texas-senator-elect-james-talarico-meets-pope-leo-xiv-at-the-vatican/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Cardinal Pizzaballa makes sixth visit to Gaza’s Christians",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-pizzaballa-describes-displacement-camp-conditions-as-catastrophe-after-sixth-visit-to-christians-in-gaza/"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Audience of the Holy Father with the Roman Curia for the exchange of Christmas wishes",
-      "publishedAt": "2026-12-21T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/21/261221a.html"
-    },
-    {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
       "title": "Noravank Monastery in Armenia",
       "publishedAt": "2026-12-21T21:30:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/noravank-monastery-in-armenia.html"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Audiences",
-      "publishedAt": "2026-12-21T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/21/261221c.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-23T10:11:54Z",
-    "lastSucceeded": "2026-12-23T10:11:56Z",
+    "lastFetched": "2026-12-23T19:02:15Z",
+    "lastSucceeded": "2026-12-23T19:02:18Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,11 +153,11 @@
     "itemCounts": {
       "vatican": 3,
       "outside_walls": 3,
-      "official": 4,
-      "tradition": 4
+      "official": 3,
+      "tradition": 5
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 1,
+    "duplicatesRemoved": 2,
     "policy": {
       "target": 14,
       "hardMax": 15,
