@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:26:16Z",
+  "generatedAt": "2026-12-23T10:11:56Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -23,9 +23,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Abuse victims urge Pope Leo not to make Paris archbishop a cardinal",
+      "title": "Cardinal-designate Tesfaye Tadesse Gebresilasie on synodality, young Catholics and the Ethiopian Church",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/abuse-victims-urge-pope-leo-not-to-make-paris-archbishop-a-cardinal/"
+      "url": "https://advaticanum.com/article/cardinal-designate-tesfaye-tadesse-gebresilasie-on-synodality-young-catholics-and-the-ethiopian-church/"
     },
     {
       "source": "Holy See Press Office",
@@ -55,9 +55,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Cardinal Pizzaballa makes sixth visit to Gaza’s Christians",
+      "title": "Abuse victims urge Pope Leo not to make Paris archbishop a cardinal",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-pizzaballa-describes-displacement-camp-conditions-as-catastrophe-after-sixth-visit-to-christians-in-gaza/"
+      "url": "https://advaticanum.com/article/abuse-victims-urge-pope-leo-not-to-make-paris-archbishop-a-cardinal/"
     },
     {
       "source": "Holy See Press Office",
@@ -87,9 +87,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Cardinal Fernández issues personal letter on Purgatory after questions from non-Catholics",
+      "title": "Cardinal Pizzaballa makes sixth visit to Gaza’s Christians",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-fernandez-issues-personal-letter-on-purgatory-after-questions-from-non-catholics/"
+      "url": "https://advaticanum.com/article/cardinal-pizzaballa-describes-displacement-camp-conditions-as-catastrophe-after-sixth-visit-to-christians-in-gaza/"
     },
     {
       "source": "Holy See Press Office",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-23T01:26:13Z",
-    "lastSucceeded": "2026-12-23T01:26:16Z",
+    "lastFetched": "2026-12-23T10:11:54Z",
+    "lastSucceeded": "2026-12-23T10:11:56Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
