@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:28:19Z",
+  "generatedAt": "2026-12-24T18:48:13Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -32,16 +32,16 @@
       "lane": "official",
       "language": "en",
       "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-23T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/23/261223b.html"
+      "publishedAt": "2026-12-24T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/24/261224a.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The De-Wreckovation of St Joseph’s Cathedral in Manchester, New Hampshire",
-      "publishedAt": "2026-12-23T21:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-de-wreckovation-of-st-josephs.html"
+      "title": "Durandus on the Vigil of Christmas",
+      "publishedAt": "2026-12-24T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/durandus-on-vigil-of-christmas.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Pre-Lenten Retreat for Men with the ICRSP at the Sacred Heart Retreat Center in Wisconsin",
-      "publishedAt": "2026-12-23T15:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/pre-lenten-retreat-for-men-with-icrsp.html"
+      "title": "The De-Wreckovation of St Joseph’s Cathedral in Manchester, New Hampshire",
+      "publishedAt": "2026-12-23T21:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-de-wreckovation-of-st-josephs.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -92,12 +92,12 @@
       "url": "https://advaticanum.com/article/daughter-from-famous-evangelist-lineage-next-international-religious-freedom-ambassador-for-us/"
     },
     {
-      "source": "Holy See Press Office",
-      "lane": "official",
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
       "language": "en",
-      "title": "Audiences",
-      "publishedAt": "2026-12-21T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/21/261221c.html"
+      "title": "Pre-Lenten Retreat for Men with the ICRSP at the Sacred Heart Retreat Center in Wisconsin",
+      "publishedAt": "2026-12-23T15:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/pre-lenten-retreat-for-men-with-icrsp.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -116,18 +116,18 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/making-modern-science-beautiful-with.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
       "language": "en",
-      "title": "Noravank Monastery in Armenia",
-      "publishedAt": "2026-12-21T21:30:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/noravank-monastery-in-armenia.html"
+      "title": "Pope Leo XIV raises violence in the West Bank in call with Israeli president",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-leo-xiv-raises-violence-in-the-west-bank-in-call-with-israeli-president/"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-24T10:28:17Z",
-    "lastSucceeded": "2026-12-24T10:28:19Z",
+    "lastFetched": "2026-12-24T18:48:10Z",
+    "lastSucceeded": "2026-12-24T18:48:13Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,13 +151,13 @@
       }
     },
     "itemCounts": {
-      "vatican": 3,
+      "vatican": 4,
       "outside_walls": 3,
-      "official": 3,
+      "official": 2,
       "tradition": 5
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 2,
+    "duplicatesRemoved": 3,
     "policy": {
       "target": 14,
       "hardMax": 15,
