@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:30:14Z",
+  "generatedAt": "2026-12-24T10:28:19Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -23,9 +23,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "1,500-page report on seven decades of abuse allegations in Detroit archdiocese released",
+      "title": "Cardinal-designate Archbishop Ronald Hicks on synodality, TLM and evangelisation",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/1500-page-report-on-seven-decades-of-abuse-allegations-in-detroit-archdiocese-released/"
+      "url": "https://advaticanum.com/article/cardinal-designate-archbishop-ronald-hicks-on-synodality-tlm-and-evangelisation/"
     },
     {
       "source": "Holy See Press Office",
@@ -55,9 +55,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Daughter from famous evangelist lineage next religious freedom ambassador for US",
+      "title": "1,500-page report on seven decades of abuse allegations in Detroit archdiocese released",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/daughter-from-famous-evangelist-lineage-next-international-religious-freedom-ambassador-for-us/"
+      "url": "https://advaticanum.com/article/1500-page-report-on-seven-decades-of-abuse-allegations-in-detroit-archdiocese-released/"
     },
     {
       "source": "Holy See Press Office",
@@ -87,9 +87,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Cardinal-designate Tesfaye Tadesse Gebresilasie on synodality, young Catholics and the Ethiopian Church",
+      "title": "Daughter from famous evangelist lineage next religious freedom ambassador for US",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-designate-tesfaye-tadesse-gebresilasie-on-synodality-young-catholics-and-the-ethiopian-church/"
+      "url": "https://advaticanum.com/article/daughter-from-famous-evangelist-lineage-next-international-religious-freedom-ambassador-for-us/"
     },
     {
       "source": "Holy See Press Office",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-24T01:30:09Z",
-    "lastSucceeded": "2026-12-24T01:30:14Z",
+    "lastFetched": "2026-12-24T10:28:17Z",
+    "lastSucceeded": "2026-12-24T10:28:19Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
