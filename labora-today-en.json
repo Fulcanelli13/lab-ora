@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T19:02:18Z",
+  "generatedAt": "2026-12-24T01:30:14Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: 23 December",
-    "date": "2026-12-23",
-    "url": "https://opusdei.org/en/meditation/meditations-23-december/",
+    "title": "Meditations: 24 December",
+    "date": "2026-12-24",
+    "url": "https://opusdei.org/en/meditation/meditations-24-december-2/",
     "subtitle": "Some reflections that can assist our prayer as we await the Child Jesus’ arrival at Christmas."
   },
   "headlines": [
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Pre-Lenten Retreat for Men with the ICRSP at the Sacred Heart Retreat Center in Wisconsin",
-      "publishedAt": "2026-12-23T15:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/pre-lenten-retreat-for-men-with-icrsp.html"
+      "title": "The De-Wreckovation of St Joseph’s Cathedral in Manchester, New Hampshire",
+      "publishedAt": "2026-12-23T21:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-de-wreckovation-of-st-josephs.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Anniversary of the Founding of the Dominicans",
-      "publishedAt": "2026-12-22T22:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-anniversary-of-founding-of.html"
+      "title": "Pre-Lenten Retreat for Men with the ICRSP at the Sacred Heart Retreat Center in Wisconsin",
+      "publishedAt": "2026-12-23T15:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/pre-lenten-retreat-for-men-with-icrsp.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -103,6 +103,14 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
+      "title": "The Anniversary of the Founding of the Dominicans",
+      "publishedAt": "2026-12-22T22:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-anniversary-of-founding-of.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
       "title": "Making Modern Science Beautiful With Ancient Mathematics",
       "publishedAt": "2026-12-22T13:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/making-modern-science-beautiful-with.html"
@@ -114,20 +122,12 @@
       "title": "Noravank Monastery in Armenia",
       "publishedAt": "2026-12-21T21:30:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/noravank-monastery-in-armenia.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The Feast of St Thomas the Apostle",
-      "publishedAt": "2026-12-21T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-feast-of-st-thomas-apostle.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-23T19:02:15Z",
-    "lastSucceeded": "2026-12-23T19:02:18Z",
+    "lastFetched": "2026-12-24T01:30:09Z",
+    "lastSucceeded": "2026-12-24T01:30:14Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

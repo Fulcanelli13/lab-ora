@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23T19:02:28Z",
+  "generatedAt": "2026-12-24T01:30:21Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : 23 décembre",
-    "date": "2026-12-23",
-    "url": "https://opusdei.org/fr/meditation/meditation-23-decembre/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : la mission de Jean ; se cacher et disparaître ; la manière silencieuse d’agir de Dieu."
+    "title": "Méditation : 24 décembre",
+    "date": "2026-12-24",
+    "url": "https://opusdei.org/fr/meditation/meditation-24-decembre/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : rendre grâces pour la venue de Jésus ; la grâce de Dieu s’est manifestée ; l’attente prend fin."
   },
   "headlines": [
     {
@@ -40,7 +40,7 @@
       "lane": "tradition",
       "language": "fr",
       "title": "VOUS AVEZ DIT BIFORMALISME ? MONTREZ-NOUS DONC L’EXEMPLE, MESSIEURS DU NOUVEL ORDO !",
-      "publishedAt": null,
+      "publishedAt": "2026-12-22T12:00:00Z",
       "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4553"
     },
     {
@@ -72,7 +72,7 @@
       "lane": "tradition",
       "language": "fr",
       "title": "https://www.paixliturgique.com/",
-      "publishedAt": null,
+      "publishedAt": "2026-12-22T12:00:00Z",
       "url": "https://www.paixliturgique.org/aff_lettre.asp?LET_N_ID=4552"
     },
     {
@@ -104,8 +104,16 @@
       "lane": "tradition",
       "language": "fr",
       "title": "Lettre 1448",
-      "publishedAt": null,
+      "publishedAt": "2026-12-22T12:00:00Z",
       "url": "https://www.paixliturgique.org/aff_lettre.asp?LET_N_ID=4555"
+    },
+    {
+      "source": "Paix Liturgique",
+      "lane": "tradition",
+      "language": "fr",
+      "title": "https://www.paixliturgique.com/aff_lettre.asp?LET_N_ID=4555",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "url": "https://www.paixliturgique.com/aff_lettre.asp?LET_N_ID=4555"
     },
     {
       "source": "Riposte Catholique",
@@ -114,20 +122,12 @@
       "title": "Le président du Gabon a adressé un message à Mgr Wach",
       "publishedAt": "2026-12-19T12:00:00Z",
       "url": "https://riposte-catholique.fr/archives/219853"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "Noël et l’histoire",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/noel-histoire-pape-eglise-humanite-litterature-religieuse-jesus.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-23T19:02:18Z",
-    "lastSucceeded": "2026-12-23T19:02:28Z",
+    "lastFetched": "2026-12-24T01:30:14Z",
+    "lastSucceeded": "2026-12-24T01:30:21Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,8 +153,8 @@
     "itemCounts": {
       "vatican": 3,
       "outside_walls": 4,
-      "official": 4,
-      "tradition": 3
+      "official": 3,
+      "tradition": 4
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,
