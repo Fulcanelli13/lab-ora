@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:22:25Z",
+  "generatedAt": "2026-12-25T10:40:09Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -15,9 +15,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Nuit de Noël: «Le chemin de la vie réside dans la charité, l'humilité, et le don»",
-      "publishedAt": "2026-12-24T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-a-la-veillee-de-noel-le-chemin-de-la-vie-reside-dans.html"
+      "title": "À Noël, le Fils de Dieu choisit pour demeure notre humanité; chacun est aimé en Lui",
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/a-noel-fils-de-dieu-choisit-demeure-humanite-chacun-aime-en-lui.html"
     },
     {
       "source": "Riposte Catholique",
@@ -47,9 +47,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV rappelle qu’à Noël, Dieu se fait proche de l’humanité en Jésus-Christ",
-      "publishedAt": "2026-12-23T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-rappelle-noel-dieu-fait-proche-de-humanite-jesus-christ.html"
+      "title": "Nuit de Noël: «Le chemin de la vie réside dans la charité, l'humilité, et le don»",
+      "publishedAt": "2026-12-24T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-a-la-veillee-de-noel-le-chemin-de-la-vie-reside-dans.html"
     },
     {
       "source": "Riposte Catholique",
@@ -79,9 +79,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV nomme le cardinal Rocha nouveau métropolite de São Paulo",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-nomination-cardinal-rocha-bresil-amerique-latine.html"
+      "title": "Léon XIV rappelle qu’à Noël, Dieu se fait proche de l’humanité en Jésus-Christ",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-rappelle-noel-dieu-fait-proche-de-humanite-jesus-christ.html"
     },
     {
       "source": "Riposte Catholique",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-25T01:22:20Z",
-    "lastSucceeded": "2026-12-25T01:22:25Z",
+    "lastFetched": "2026-12-25T10:39:59Z",
+    "lastSucceeded": "2026-12-25T10:40:09Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
