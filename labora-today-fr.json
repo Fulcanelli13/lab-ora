@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:40:09Z",
+  "generatedAt": "2026-12-25T18:44:53Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -15,9 +15,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "À Noël, le Fils de Dieu choisit pour demeure notre humanité; chacun est aimé en Lui",
+      "title": "Urbi et Orbi: Léon XIV invite à un réveil des consciences pour la paix dans le monde",
       "publishedAt": "2026-12-25T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/a-noel-fils-de-dieu-choisit-demeure-humanite-chacun-aime-en-lui.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/urbi-et-orbi-leon-xiv-reveil-consciences-pour-paix-dans-le-monde.html"
     },
     {
       "source": "Riposte Catholique",
@@ -47,9 +47,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Nuit de Noël: «Le chemin de la vie réside dans la charité, l'humilité, et le don»",
-      "publishedAt": "2026-12-24T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-a-la-veillee-de-noel-le-chemin-de-la-vie-reside-dans.html"
+      "title": "À Noël, le Fils de Dieu choisit pour demeure notre humanité et vient nous aimer",
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/a-noel-fils-de-dieu-choisit-demeure-humanite-chacun-aime-en-lui.html"
     },
     {
       "source": "Riposte Catholique",
@@ -79,9 +79,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV rappelle qu’à Noël, Dieu se fait proche de l’humanité en Jésus-Christ",
-      "publishedAt": "2026-12-23T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-rappelle-noel-dieu-fait-proche-de-humanite-jesus-christ.html"
+      "title": "Nuit de Noël: «Le chemin de la vie réside dans la charité, l'humilité, et le don»",
+      "publishedAt": "2026-12-24T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-a-la-veillee-de-noel-le-chemin-de-la-vie-reside-dans.html"
     },
     {
       "source": "Riposte Catholique",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-25T10:39:59Z",
-    "lastSucceeded": "2026-12-25T10:40:09Z",
+    "lastFetched": "2026-12-25T18:44:48Z",
+    "lastSucceeded": "2026-12-25T18:44:53Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

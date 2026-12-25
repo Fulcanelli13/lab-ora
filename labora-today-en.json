@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:39:58Z",
+  "generatedAt": "2026-12-25T18:44:48Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Music for First Vespers of Christmas",
-      "publishedAt": "2026-12-24T21:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/music-for-first-vespers-of-christmas.html"
+      "title": "Merry Christmas!",
+      "publishedAt": "2026-12-25T15:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/merry-christmas.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Durandus on the Vigil of Christmas",
-      "publishedAt": "2026-12-24T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/durandus-on-vigil-of-christmas.html"
+      "title": "Three Unusual Christmas Ornaments",
+      "publishedAt": "2026-12-25T13:15:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/three-unusual-christmas-ornaments.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -103,31 +103,31 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
+      "title": "Music for First Vespers of Christmas",
+      "publishedAt": "2026-12-24T21:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/music-for-first-vespers-of-christmas.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "Durandus on the Vigil of Christmas",
+      "publishedAt": "2026-12-24T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/durandus-on-vigil-of-christmas.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
       "title": "The De-Wreckovation of St Joseph’s Cathedral in Manchester, New Hampshire",
       "publishedAt": "2026-12-23T21:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-de-wreckovation-of-st-josephs.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Pre-Lenten Retreat for Men with the ICRSP at the Sacred Heart Retreat Center in Wisconsin",
-      "publishedAt": "2026-12-23T15:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/pre-lenten-retreat-for-men-with-icrsp.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The Anniversary of the Founding of the Dominicans",
-      "publishedAt": "2026-12-22T22:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-anniversary-of-founding-of.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-25T10:39:54Z",
-    "lastSucceeded": "2026-12-25T10:39:58Z",
+    "lastFetched": "2026-12-25T18:44:45Z",
+    "lastSucceeded": "2026-12-25T18:44:48Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
