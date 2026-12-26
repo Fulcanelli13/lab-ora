@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:14:19Z",
+  "generatedAt": "2026-12-26T10:07:39Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -40,7 +40,7 @@
       "lane": "tradition",
       "language": "fr",
       "title": "VOUS AVEZ DIT BIFORMALISME ? MONTREZ-NOUS DONC L’EXEMPLE, MESSIEURS DU NOUVEL ORDO !",
-      "publishedAt": "2026-12-22T12:00:00Z",
+      "publishedAt": null,
       "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4553"
     },
     {
@@ -72,7 +72,7 @@
       "lane": "tradition",
       "language": "fr",
       "title": "https://www.paixliturgique.com/",
-      "publishedAt": "2026-12-22T12:00:00Z",
+      "publishedAt": null,
       "url": "https://www.paixliturgique.org/aff_lettre.asp?LET_N_ID=4552"
     },
     {
@@ -104,16 +104,8 @@
       "lane": "tradition",
       "language": "fr",
       "title": "Lettre 1448",
-      "publishedAt": "2026-12-22T12:00:00Z",
+      "publishedAt": null,
       "url": "https://www.paixliturgique.org/aff_lettre.asp?LET_N_ID=4555"
-    },
-    {
-      "source": "Paix Liturgique",
-      "lane": "tradition",
-      "language": "fr",
-      "title": "https://www.paixliturgique.com/aff_lettre.asp?LET_N_ID=4555",
-      "publishedAt": "2026-12-22T12:00:00Z",
-      "url": "https://www.paixliturgique.com/aff_lettre.asp?LET_N_ID=4555"
     },
     {
       "source": "Riposte Catholique",
@@ -122,12 +114,20 @@
       "title": "Le pape a accepté la démission du cardinal Scherer du siège de São Paolo",
       "publishedAt": "2026-12-22T12:00:00Z",
       "url": "https://riposte-catholique.fr/archives/219886"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "official",
+      "language": "fr",
+      "title": "Noël et l’histoire",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/noel-histoire-pape-eglise-humanite-litterature-religieuse-jesus.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-26T01:14:14Z",
-    "lastSucceeded": "2026-12-26T01:14:19Z",
+    "lastFetched": "2026-12-26T10:07:23Z",
+    "lastSucceeded": "2026-12-26T10:07:39Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,8 +153,8 @@
     "itemCounts": {
       "vatican": 3,
       "outside_walls": 4,
-      "official": 3,
-      "tradition": 4
+      "official": 4,
+      "tradition": 3
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,
