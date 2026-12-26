@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-25T18:44:48Z",
+  "generatedAt": "2026-12-26T01:14:14Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: 25 December",
-    "date": "2026-12-25",
-    "url": "https://opusdei.org/en/meditation/meditations-25-december/",
-    "subtitle": "Some reflections that can help us welcome the Child Jesus’ arrival this Christmas."
+    "title": "Meditations: 26 December, Saint Stephen",
+    "date": "2026-12-26",
+    "url": "https://opusdei.org/en/meditation/meditations-26-december-saint-stephen/",
+    "subtitle": "Some reflections that can assist our prayer during these days of the Christmas season. The topics are: the martyrdom of St. Stephen and our mission; the Christian message will never grow old; sowers of peace and joy through charity."
   },
   "headlines": [
     {
@@ -92,14 +92,6 @@
       "url": "https://advaticanum.com/article/daughter-from-famous-evangelist-lineage-next-international-religious-freedom-ambassador-for-us/"
     },
     {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Chirograph of the Supreme Pontiff Leo XIV for the new Statutes and the Relaunch of the Pontifical Academy of Sciences and Social Sciences",
-      "publishedAt": "2026-12-22T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/22/261222a.html"
-    },
-    {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
@@ -122,12 +114,20 @@
       "title": "The De-Wreckovation of St Joseph’s Cathedral in Manchester, New Hampshire",
       "publishedAt": "2026-12-23T21:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-de-wreckovation-of-st-josephs.html"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Pope Leo XIV raises violence in the West Bank in call with Israeli president",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-leo-xiv-raises-violence-in-the-west-bank-in-call-with-israeli-president/"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-25T18:44:45Z",
-    "lastSucceeded": "2026-12-25T18:44:48Z",
+    "lastFetched": "2026-12-26T01:14:11Z",
+    "lastSucceeded": "2026-12-26T01:14:14Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -147,17 +147,17 @@
       },
       "holy_see_en": {
         "ok": true,
-        "count": 5
+        "count": 3
       }
     },
     "itemCounts": {
-      "vatican": 3,
+      "vatican": 4,
       "outside_walls": 3,
-      "official": 3,
+      "official": 2,
       "tradition": 5
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 2,
+    "duplicatesRemoved": 1,
     "policy": {
       "target": 14,
       "hardMax": 15,
