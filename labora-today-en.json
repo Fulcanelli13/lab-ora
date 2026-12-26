@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:07:23Z",
+  "generatedAt": "2026-12-26T17:41:55Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -15,6 +15,38 @@
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
+      "title": "Message from the Holy Father on the Solemnity of Christmas",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/message-from-the-holy-father-and-the-urbi-et-orbi-blessing-on-the-solemnity-of-christmas/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Bishop Barron’s Christmas message reflects on TS Eliot’s ‘Journey of the Magi’",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/bishop-barrons-christmas-message-reflects-on-ts-eliots-journey-of-the-magi/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Holy Mass on the day of the Solemnity of the Nativity of the Lord",
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225a.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "A Proper Hymn for St Stephen",
+      "publishedAt": "2026-12-26T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/a-proper-hymn-for-st-stephen.html"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
       "title": "Catechesis of the Holy Father on the Nativity of the Lord",
       "publishedAt": null,
       "url": "https://advaticanum.com/article/catechesis-of-the-holy-father-on-the-nativity-of-the-lord/"
@@ -23,17 +55,17 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Cardinal-designate Archbishop Ronald Hicks on synodality, TLM and evangelisation",
+      "title": "Exclusive interview: Archbishop Cordileone says Novus Ordo is ‘susceptible to more frequent and worse abuses’",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-designate-archbishop-ronald-hicks-on-synodality-tlm-and-evangelisation/"
+      "url": "https://advaticanum.com/article/exclusive-interview-archbishop-cordileone-says-the-novus-ordo-is-susceptible-to-more-frequent-and-worse-abuses/"
     },
     {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-24T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/24/261224a.html"
+      "title": "Message of the Holy Father and “Urbi et Orbi” Blessing on the Solemnity of the Nativity of the Lord",
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225b.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -55,17 +87,17 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "1,500-page report on seven decades of abuse allegations in Detroit archdiocese released",
+      "title": "Cardinal-designate Archbishop Ronald Hicks on synodality, TLM and evangelisation",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/1500-page-report-on-seven-decades-of-abuse-allegations-in-detroit-archdiocese-released/"
+      "url": "https://advaticanum.com/article/cardinal-designate-archbishop-ronald-hicks-on-synodality-tlm-and-evangelisation/"
     },
     {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "General Audience",
-      "publishedAt": "2026-12-23T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/23/261223a.html"
+      "title": "Wishes of the Holy Father to the Peoples and Nations on the occasion of the Nativity of the Lord",
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225c.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -76,22 +108,6 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/three-unusual-christmas-ornaments.html"
     },
     {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Pope Leo XIV reaffirms Curial reforms by Francis",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-reaffirms-curial-reforms-by-francis/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Daughter from famous evangelist lineage next religious freedom ambassador for US",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/daughter-from-famous-evangelist-lineage-next-international-religious-freedom-ambassador-for-us/"
-    },
-    {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
@@ -100,34 +116,18 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/music-for-first-vespers-of-christmas.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
+      "source": "Holy See Press Office",
+      "lane": "official",
       "language": "en",
-      "title": "Durandus on the Vigil of Christmas",
-      "publishedAt": "2026-12-24T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/durandus-on-vigil-of-christmas.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The De-Wreckovation of St Joseph’s Cathedral in Manchester, New Hampshire",
-      "publishedAt": "2026-12-23T21:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-de-wreckovation-of-st-josephs.html"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Pope Leo XIV raises violence in the West Bank in call with Israeli president",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-raises-violence-in-the-west-bank-in-call-with-israeli-president/"
+      "title": "Resignations and Appointments",
+      "publishedAt": "2026-12-24T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/24/261224a.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-26T10:07:18Z",
-    "lastSucceeded": "2026-12-26T10:07:23Z",
+    "lastFetched": "2026-12-26T17:41:47Z",
+    "lastSucceeded": "2026-12-26T17:41:55Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -147,14 +147,14 @@
       },
       "holy_see_en": {
         "ok": true,
-        "count": 3
+        "count": 5
       }
     },
     "itemCounts": {
-      "vatican": 4,
+      "vatican": 3,
       "outside_walls": 3,
-      "official": 2,
-      "tradition": 5
+      "official": 4,
+      "tradition": 4
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 1,
