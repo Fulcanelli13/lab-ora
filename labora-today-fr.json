@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:42:06Z",
+  "generatedAt": "2026-12-26T21:55:05Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-26T17:41:55Z",
-    "lastSucceeded": "2026-12-26T17:42:06Z",
+    "lastFetched": "2026-12-26T21:54:56Z",
+    "lastSucceeded": "2026-12-26T21:55:05Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

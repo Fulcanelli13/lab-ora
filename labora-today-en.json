@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:41:55Z",
+  "generatedAt": "2026-12-26T21:54:56Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -108,26 +108,26 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/three-unusual-christmas-ornaments.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Music for First Vespers of Christmas",
-      "publishedAt": "2026-12-24T21:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/music-for-first-vespers-of-christmas.html"
-    },
-    {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
       "title": "Resignations and Appointments",
       "publishedAt": "2026-12-24T12:00:00Z",
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/24/261224a.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "Music for First Vespers of Christmas",
+      "publishedAt": "2026-12-24T21:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/music-for-first-vespers-of-christmas.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-26T17:41:47Z",
-    "lastSucceeded": "2026-12-26T17:41:55Z",
+    "lastFetched": "2026-12-26T21:54:51Z",
+    "lastSucceeded": "2026-12-26T21:54:56Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
