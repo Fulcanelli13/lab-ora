@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-26T21:55:05Z",
+  "generatedAt": "2026-12-27T05:51:27Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : 26 décembre, saint Étienne",
-    "date": "2026-12-26",
-    "url": "https://opusdei.org/fr/meditation/meditation-26-decembre/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : le martyre de saint Étienne et notre mission ; la proposition chrétienne est toujours nouvelle ; semeurs de paix et de joie."
+    "title": "Méditation : la Sainte Famille",
+    "date": "2026-12-27",
+    "url": "https://opusdei.org/fr/meditation/meditation-dimanche-sainte-famille/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : la famille dans le plan de Dieu ; berceau de tous les dons ; notre premier apostolat"
   },
   "headlines": [
     {
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-26T21:54:56Z",
-    "lastSucceeded": "2026-12-26T21:55:05Z",
+    "lastFetched": "2026-12-27T05:51:23Z",
+    "lastSucceeded": "2026-12-27T05:51:27Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-26T21:54:56Z",
+  "generatedAt": "2026-12-27T05:51:22Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: 26 December, Saint Stephen",
-    "date": "2026-12-26",
-    "url": "https://opusdei.org/en/meditation/meditations-26-december-saint-stephen/",
-    "subtitle": "Some reflections that can assist our prayer during these days of the Christmas season. The topics are: the martyrdom of St. Stephen and our mission; the Christian message will never grow old; sowers of peace and joy through charity."
+    "title": "Meditations: Feast of the Holy Family",
+    "date": "2026-12-27",
+    "url": "https://opusdei.org/en/meditation/meditations-feast-of-the-holy-family/",
+    "subtitle": "Some reflections that can assist our prayer during these days of the Christmas season. The topics are: God's plan for the family; cradle of all gifts; our first apostolate."
   },
   "headlines": [
     {
@@ -116,18 +116,18 @@
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/24/261224a.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
+      "source": "Holy See Press Office",
+      "lane": "official",
       "language": "en",
-      "title": "Music for First Vespers of Christmas",
-      "publishedAt": "2026-12-24T21:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/music-for-first-vespers-of-christmas.html"
+      "title": "Holy Mass on the Night of the Solemnity of the Nativity of the Lord",
+      "publishedAt": "2026-12-24T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/24/261224b.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-26T21:54:51Z",
-    "lastSucceeded": "2026-12-26T21:54:56Z",
+    "lastFetched": "2026-12-27T05:51:19Z",
+    "lastSucceeded": "2026-12-27T05:51:22Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,11 +153,11 @@
     "itemCounts": {
       "vatican": 3,
       "outside_walls": 3,
-      "official": 4,
-      "tradition": 4
+      "official": 5,
+      "tradition": 3
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 1,
+    "duplicatesRemoved": 0,
     "policy": {
       "target": 14,
       "hardMax": 15,
