@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:51:27Z",
+  "generatedAt": "2026-12-27T13:25:43Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -15,9 +15,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Angélus: saint Étienne, l’exemple de la «persévérance dans la foi»",
-      "publishedAt": "2026-12-26T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/angelus-saint-etienne-martyr-foi.html"
+      "title": "Angelus de la Sainte Famille: le Pape rappelle la responsabilité intergénérationnelle",
+      "publishedAt": "2026-12-27T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/angelus-fete-sainte-famille-pape-leonxiv-inter-generation-jeunes.html"
     },
     {
       "source": "Riposte Catholique",
@@ -47,9 +47,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Urbi et Orbi: Léon XIV invite à un réveil des consciences pour la paix dans le monde",
-      "publishedAt": "2026-12-25T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/urbi-et-orbi-leon-xiv-reveil-consciences-pour-paix-dans-le-monde.html"
+      "title": "Angélus: saint Étienne, l’exemple de la «persévérance dans la foi»",
+      "publishedAt": "2026-12-26T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/angelus-saint-etienne-martyr-foi.html"
     },
     {
       "source": "Riposte Catholique",
@@ -79,9 +79,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "À Noël, le Fils de Dieu choisit pour demeure notre humanité et vient nous aimer",
-      "publishedAt": "2026-12-25T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/a-noel-fils-de-dieu-choisit-demeure-humanite-chacun-aime-en-lui.html"
+      "title": "Le Pape aux jeunes de Taizé: que leur rencontre à Łódź soit source de paix et de fraternité",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-leonxiv-angelus-appel-taize-jeunesse-paix-foi.html"
     },
     {
       "source": "Riposte Catholique",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-27T05:51:23Z",
-    "lastSucceeded": "2026-12-27T05:51:27Z",
+    "lastFetched": "2026-12-27T13:25:35Z",
+    "lastSucceeded": "2026-12-27T13:25:43Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

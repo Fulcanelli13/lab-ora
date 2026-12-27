@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:51:22Z",
+  "generatedAt": "2026-12-27T13:25:35Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -15,6 +15,38 @@
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
+      "title": "Pope Leo XIV: ‘Our homes are privileged places of God’s presence’",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-leo-xiv-our-homes-are-privileged-places-of-gods-presence/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Fears that Democrat Congress could pass national abortion law without limits",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/fears-that-democrat-congress-could-pass-national-abortion-law-without-limits/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "The Pope’s words at the Angelus prayer",
+      "publishedAt": "2026-12-26T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/26/261226a.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "The Blessing of Wine on the Feast of St John the Evangelist",
+      "publishedAt": "2026-12-27T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-blessing-of-wine-on-feast-of-st.html"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
       "title": "Message from the Holy Father on the Solemnity of Christmas",
       "publishedAt": null,
       "url": "https://advaticanum.com/article/message-from-the-holy-father-and-the-urbi-et-orbi-blessing-on-the-solemnity-of-christmas/"
@@ -23,17 +55,17 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Bishop Barron’s Christmas message reflects on TS Eliot’s ‘Journey of the Magi’",
+      "title": "The bells ring out for England’s second Our Lady of Christendom pilgrimage",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/bishop-barrons-christmas-message-reflects-on-ts-eliots-journey-of-the-magi/"
+      "url": "https://advaticanum.com/article/the-bells-ring-out-for-englands-second-our-lady-of-christendom-pilgrimage/"
     },
     {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Holy Mass on the day of the Solemnity of the Nativity of the Lord",
-      "publishedAt": "2026-12-25T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225a.html"
+      "title": "Telegram of the Holy Father on the death of His Eminence Cardinal Justin Rigali",
+      "publishedAt": "2026-12-26T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/26/261226b.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -55,9 +87,25 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Exclusive interview: Archbishop Cordileone says Novus Ordo is ‘susceptible to more frequent and worse abuses’",
+      "title": "Bishop Barron: finding Christ is ‘always difficult’",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/exclusive-interview-archbishop-cordileone-says-the-novus-ordo-is-susceptible-to-more-frequent-and-worse-abuses/"
+      "url": "https://advaticanum.com/article/bishop-barrons-christmas-message-reflects-on-ts-eliots-journey-of-the-magi/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Holy Mass on the day of the Solemnity of the Nativity of the Lord",
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225a.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "Merry Christmas!",
+      "publishedAt": "2026-12-25T15:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/merry-christmas.html"
     },
     {
       "source": "Holy See Press Office",
@@ -71,63 +119,15 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Merry Christmas!",
-      "publishedAt": "2026-12-25T15:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/merry-christmas.html"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Cardinal Gambetti takes Vatican investigative website to court for ‘defamatory’ allegations",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-gambetti-takes-vatican-investigative-website-to-court-for-defamatory-allegations/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Cardinal-designate Archbishop Ronald Hicks on synodality, TLM and evangelisation",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-designate-archbishop-ronald-hicks-on-synodality-tlm-and-evangelisation/"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Wishes of the Holy Father to the Peoples and Nations on the occasion of the Nativity of the Lord",
-      "publishedAt": "2026-12-25T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225c.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
       "title": "Three Unusual Christmas Ornaments",
       "publishedAt": "2026-12-25T13:15:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/three-unusual-christmas-ornaments.html"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-24T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/24/261224a.html"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Holy Mass on the Night of the Solemnity of the Nativity of the Lord",
-      "publishedAt": "2026-12-24T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/24/261224b.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-27T05:51:19Z",
-    "lastSucceeded": "2026-12-27T05:51:22Z",
+    "lastFetched": "2026-12-27T13:25:32Z",
+    "lastSucceeded": "2026-12-27T13:25:35Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,8 +153,8 @@
     "itemCounts": {
       "vatican": 3,
       "outside_walls": 3,
-      "official": 5,
-      "tradition": 3
+      "official": 4,
+      "tradition": 4
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,
