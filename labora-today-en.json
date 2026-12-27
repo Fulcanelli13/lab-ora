@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:25:35Z",
+  "generatedAt": "2026-12-27T19:50:06Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -23,7 +23,7 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Fears that Democrat Congress could pass national abortion law without limits",
+      "title": "Fears mount that Democrat Congress could pass national abortion law without limits",
       "publishedAt": null,
       "url": "https://advaticanum.com/article/fears-that-democrat-congress-could-pass-national-abortion-law-without-limits/"
     },
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-27T13:25:32Z",
-    "lastSucceeded": "2026-12-27T13:25:35Z",
+    "lastFetched": "2026-12-27T19:50:03Z",
+    "lastSucceeded": "2026-12-27T19:50:06Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

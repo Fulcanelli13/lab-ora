@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:25:43Z",
+  "generatedAt": "2026-12-27T19:50:14Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -23,9 +23,9 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Fête de saint Étienne, protomartyr",
-      "publishedAt": "2026-12-26T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219921"
+      "title": "Décès du cardinal Justin Rigali",
+      "publishedAt": "2026-12-27T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219934"
     },
     {
       "source": "Vatican News",
@@ -55,9 +55,9 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Le film du pèlerinage de Chartres 2026 est en ligne",
-      "publishedAt": "2026-12-25T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219914"
+      "title": "« Les voleurs n’hésitent pas à se cacher dans le confessionnal le soir, puis à agir la nuit »",
+      "publishedAt": "2026-12-27T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219927"
     },
     {
       "source": "Vatican News",
@@ -87,9 +87,9 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Bonne fête de la Nativité à tous nos lecteurs !",
-      "publishedAt": "2026-12-24T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219907"
+      "title": "Fête de saint Étienne, protomartyr",
+      "publishedAt": "2026-12-26T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219921"
     },
     {
       "source": "Vatican News",
@@ -108,26 +108,26 @@
       "url": "https://www.paixliturgique.org/aff_lettre.asp?LET_N_ID=4555"
     },
     {
-      "source": "Paix Liturgique",
-      "lane": "tradition",
+      "source": "Riposte Catholique",
+      "lane": "outside_walls",
       "language": "fr",
-      "title": "https://www.paixliturgique.com/aff_lettre.asp?LET_N_ID=4555",
-      "publishedAt": "2026-12-22T12:00:00Z",
-      "url": "https://www.paixliturgique.com/aff_lettre.asp?LET_N_ID=4555"
+      "title": "Le film du pèlerinage de Chartres 2026 est en ligne",
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219914"
     },
     {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Mgr Micas communique sur « L’Alliance des Coeurs Unis »",
-      "publishedAt": "2026-12-22T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219897"
+      "title": "Bonne fête de la Nativité à tous nos lecteurs !",
+      "publishedAt": "2026-12-24T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219907"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-27T13:25:35Z",
-    "lastSucceeded": "2026-12-27T13:25:43Z",
+    "lastFetched": "2026-12-27T19:50:07Z",
+    "lastSucceeded": "2026-12-27T19:50:14Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -152,9 +152,9 @@
     },
     "itemCounts": {
       "vatican": 3,
-      "outside_walls": 4,
+      "outside_walls": 5,
       "official": 3,
-      "tradition": 4
+      "tradition": 3
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,
