@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:38:55Z",
+  "generatedAt": "2026-12-28T22:32:21Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -15,17 +15,17 @@
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
-      "title": "Pope Leo XIV makes intergenerational appeal for Holy Family feast",
+      "title": "Pope Leo XIV could make state visit to UK in 2027",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-our-homes-are-privileged-places-of-gods-presence/"
+      "url": "https://advaticanum.com/article/pope-leo-xiv-could-make-state-visit-to-uk-in-2027/"
     },
     {
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Cardinal Justin Rigali, former Archbishop of Philadelphia, dies aged 91",
+      "title": "Irish bishop challenges Bishop Barron’s criticism of Ireland’s Christmas address",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/cardinal-justin-rigali-former-archbishop-of-philadelphia-dies-aged-91/"
+      "url": "https://advaticanum.com/article/irish-bishop-challenges-bishop-barron-on-criticism-of-irelands-christmas-address/"
     },
     {
       "source": "Holy See Press Office",
@@ -39,25 +39,25 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Blessing of Wine on the Feast of St John the Evangelist",
-      "publishedAt": "2026-12-27T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-blessing-of-wine-on-feast-of-st.html"
+      "title": "The Khor Virap Monastery in Armenia",
+      "publishedAt": "2026-12-28T21:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-khor-virap-monastery-in-armenia.html"
     },
     {
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
-      "title": "Message from the Holy Father on the Solemnity of Christmas",
+      "title": "Pope Leo XIV makes intergenerational appeal for Holy Family feast day",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/message-from-the-holy-father-and-the-urbi-et-orbi-blessing-on-the-solemnity-of-christmas/"
+      "url": "https://advaticanum.com/article/pope-leo-xiv-our-homes-are-privileged-places-of-gods-presence/"
     },
     {
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Pope Leo XIV could make state visit to UK in 2027",
+      "title": "Californian priest criticised for AI-generated Christmas ‘video’ homily",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-could-make-state-visit-to-uk-in-2027/"
+      "url": "https://advaticanum.com/article/californian-priest-criticised-for-ai-generated-christmas-video-homily/"
     },
     {
       "source": "Holy See Press Office",
@@ -71,25 +71,25 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "A Proper Hymn for St Stephen",
-      "publishedAt": "2026-12-26T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/a-proper-hymn-for-st-stephen.html"
+      "title": "The Feast of the Holy Innocents 2026",
+      "publishedAt": "2026-12-28T13:30:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-feast-of-holy-innocents-2026.html"
     },
     {
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
-      "title": "Catechesis of the Holy Father on the Nativity of the Lord",
+      "title": "Message from the Holy Father on the Solemnity of Christmas",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/catechesis-of-the-holy-father-on-the-nativity-of-the-lord/"
+      "url": "https://advaticanum.com/article/message-from-the-holy-father-and-the-urbi-et-orbi-blessing-on-the-solemnity-of-christmas/"
     },
     {
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Fears mount that Democrat Congress could pass national abortion law without limits",
+      "title": "Former Vatican priest claims several Catholic bishops are Freemasons",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/fears-that-democrat-congress-could-pass-national-abortion-law-without-limits/"
+      "url": "https://advaticanum.com/article/austrian-priest-claims-several-catholic-bishops-belong-to-freemasonry/"
     },
     {
       "source": "Holy See Press Office",
@@ -103,9 +103,17 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Merry Christmas!",
-      "publishedAt": "2026-12-25T15:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/merry-christmas.html"
+      "title": "The Blessing of Wine on the Feast of St John the Evangelist",
+      "publishedAt": "2026-12-27T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-blessing-of-wine-on-feast-of-st.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "A Proper Hymn for St Stephen",
+      "publishedAt": "2026-12-26T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/a-proper-hymn-for-st-stephen.html"
     },
     {
       "source": "Holy See Press Office",
@@ -114,20 +122,12 @@
       "title": "Message of the Holy Father and “Urbi et Orbi” Blessing on the Solemnity of the Nativity of the Lord",
       "publishedAt": "2026-12-25T12:00:00Z",
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225b.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Three Unusual Christmas Ornaments",
-      "publishedAt": "2026-12-25T13:15:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/three-unusual-christmas-ornaments.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-28T11:38:52Z",
-    "lastSucceeded": "2026-12-28T11:38:55Z",
+    "lastFetched": "2026-12-28T22:32:18Z",
+    "lastSucceeded": "2026-12-28T22:32:21Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

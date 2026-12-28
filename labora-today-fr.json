@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:39:11Z",
+  "generatedAt": "2026-12-28T22:32:27Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -31,9 +31,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "La Curie romaine, un lieu de communion dans un monde divisé",
-      "publishedAt": "2026-12-21T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/tagle-doyen-cardinaux-salut-curie-romaine-pape.html"
+      "title": "Un Noël sous les bombes pour le nonce en Ukraine",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/nonce-apostolique-guerre-ukraine-russie-treve-paix.html"
     },
     {
       "source": "Paix Liturgique",
@@ -63,9 +63,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Un Noël sous les bombes pour le nonce en Ukraine",
+      "title": "Le cardinal Parolin au Bambino Gesù apporte la bénédiction du Pape",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/nonce-apostolique-guerre-ukraine-russie-treve-paix.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/je-vous-apporte-la-benediction-du-pape-parolin-bambino-gesu.html"
     },
     {
       "source": "Paix Liturgique",
@@ -95,9 +95,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Le cardinal Parolin au Bambino Gesù apporte la bénédiction du Pape",
+      "title": "Aumônier du Pape: Noël change le regard envers les personnes vulnérables",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/je-vous-apporte-la-benediction-du-pape-parolin-bambino-gesu.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/aumonier-du-pape-noel-personnes-vulnerables.html"
     },
     {
       "source": "Paix Liturgique",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-28T11:38:55Z",
-    "lastSucceeded": "2026-12-28T11:39:11Z",
+    "lastFetched": "2026-12-28T22:32:22Z",
+    "lastSucceeded": "2026-12-28T22:32:27Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
