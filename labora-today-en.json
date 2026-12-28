@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-27T19:50:06Z",
+  "generatedAt": "2026-12-28T01:12:44Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: Feast of the Holy Family",
-    "date": "2026-12-27",
-    "url": "https://opusdei.org/en/meditation/meditations-feast-of-the-holy-family/",
-    "subtitle": "Some reflections that can assist our prayer during these days of the Christmas season. The topics are: God's plan for the family; cradle of all gifts; our first apostolate."
+    "title": "Meditations: 28 December, The Holy Innocents",
+    "date": "2026-12-28",
+    "url": "https://opusdei.org/en/meditation/meditations-28-december-the-holy-innocents/",
+    "subtitle": "Some reflections that can assist our prayer during these days of the Christmas season. The topics are: the Child Jesus is born amid suffering; Saint Joseph acts with faith and realism; the Holy Innocents and their mothers' pain."
   },
   "headlines": [
     {
@@ -116,18 +116,18 @@
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225b.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
+      "source": "Holy See Press Office",
+      "lane": "official",
       "language": "en",
-      "title": "Three Unusual Christmas Ornaments",
-      "publishedAt": "2026-12-25T13:15:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/three-unusual-christmas-ornaments.html"
+      "title": "Wishes of the Holy Father to the Peoples and Nations on the occasion of the Nativity of the Lord",
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225c.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-27T19:50:03Z",
-    "lastSucceeded": "2026-12-27T19:50:06Z",
+    "lastFetched": "2026-12-28T01:12:40Z",
+    "lastSucceeded": "2026-12-28T01:12:44Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -153,8 +153,8 @@
     "itemCounts": {
       "vatican": 3,
       "outside_walls": 3,
-      "official": 4,
-      "tradition": 4
+      "official": 5,
+      "tradition": 3
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,

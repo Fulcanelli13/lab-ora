@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-27T19:50:14Z",
+  "generatedAt": "2026-12-28T01:12:53Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : la Sainte Famille",
-    "date": "2026-12-27",
-    "url": "https://opusdei.org/fr/meditation/meditation-dimanche-sainte-famille/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : la famille dans le plan de Dieu ; berceau de tous les dons ; notre premier apostolat"
+    "title": "Méditation : 28 décembre, les saints innocents",
+    "date": "2026-12-28",
+    "url": "https://opusdei.org/fr/meditation/meditation-28-decembre-saints-innocents/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : les circonstances de la naissance de Jésus ; Saint Joseph agit avec foi et réalisme ; les Innocents et la douleur des mères."
   },
   "headlines": [
     {
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Angelus de la Sainte Famille: le Pape rappelle la responsabilité intergénérationnelle",
+      "title": "Angélus de la Sainte Famille: le Pape rappelle la responsabilité intergénérationnelle",
       "publishedAt": "2026-12-27T12:00:00Z",
       "url": "https://www.vaticannews.va/fr/pape/news/2026-12/angelus-fete-sainte-famille-pape-leonxiv-inter-generation-jeunes.html"
     },
@@ -63,9 +63,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Le cardinal Parolin au Bambino Gesù apporte la bénédiction du Pape",
+      "title": "Un Noël sous les bombes pour le nonce en Ukraine",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/je-vous-apporte-la-benediction-du-pape-parolin-bambino-gesu.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/nonce-apostolique-guerre-ukraine-russie-treve-paix.html"
     },
     {
       "source": "Paix Liturgique",
@@ -95,9 +95,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Aumônier du Pape: Noël change le regard envers les personnes vulnérables",
+      "title": "Le cardinal Parolin au Bambino Gesù apporte la bénédiction du Pape",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/aumonier-du-pape-noel-personnes-vulnerables.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/je-vous-apporte-la-benediction-du-pape-parolin-bambino-gesu.html"
     },
     {
       "source": "Paix Liturgique",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-27T19:50:07Z",
-    "lastSucceeded": "2026-12-27T19:50:14Z",
+    "lastFetched": "2026-12-28T01:12:44Z",
+    "lastSucceeded": "2026-12-28T01:12:53Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
