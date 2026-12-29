@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T22:32:21Z",
+  "generatedAt": "2026-12-29T07:14:42Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: 28 December, The Holy Innocents",
-    "date": "2026-12-28",
-    "url": "https://opusdei.org/en/meditation/meditations-28-december-the-holy-innocents/",
-    "subtitle": "Some reflections that can assist our prayer during these days of the Christmas season. The topics are: the Child Jesus is born amid suffering; Saint Joseph acts with faith and realism; the Holy Innocents and their mothers' pain."
+    "title": "Meditations: 29 December",
+    "date": "2026-12-29",
+    "url": "https://opusdei.org/en/meditation/meditations-29-december/",
+    "subtitle": "Some reflections that can assist our prayer during these days of the Christmas season. The topics are: Simeon's vocation to hope; finding Jesus in the Eucharist; a sword will pierce your heart."
   },
   "headlines": [
     {
@@ -92,14 +92,6 @@
       "url": "https://advaticanum.com/article/austrian-priest-claims-several-catholic-bishops-belong-to-freemasonry/"
     },
     {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Holy Mass on the day of the Solemnity of the Nativity of the Lord",
-      "publishedAt": "2026-12-25T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225a.html"
-    },
-    {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
@@ -116,18 +108,26 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/a-proper-hymn-for-st-stephen.html"
     },
     {
-      "source": "Holy See Press Office",
-      "lane": "official",
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
       "language": "en",
-      "title": "Message of the Holy Father and “Urbi et Orbi” Blessing on the Solemnity of the Nativity of the Lord",
-      "publishedAt": "2026-12-25T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225b.html"
+      "title": "Merry Christmas!",
+      "publishedAt": "2026-12-25T15:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/merry-christmas.html"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Catechesis of the Holy Father on the Nativity of the Lord",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/catechesis-of-the-holy-father-on-the-nativity-of-the-lord/"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-28T22:32:18Z",
-    "lastSucceeded": "2026-12-28T22:32:21Z",
+    "lastFetched": "2026-12-29T07:14:40Z",
+    "lastSucceeded": "2026-12-29T07:14:42Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -147,14 +147,14 @@
       },
       "holy_see_en": {
         "ok": true,
-        "count": 5
+        "count": 3
       }
     },
     "itemCounts": {
-      "vatican": 3,
+      "vatican": 4,
       "outside_walls": 3,
-      "official": 4,
-      "tradition": 4
+      "official": 2,
+      "tradition": 5
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 1,
