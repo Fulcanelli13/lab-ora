@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:14:45Z",
+  "generatedAt": "2026-12-29T17:18:36Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -23,6 +23,38 @@
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
+      "title": "Retour sur un évêque méconnu qui autorisa largement le rite tridentin dans son diocèse",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219943"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "official",
+      "language": "fr",
+      "title": "L'engagement du Saint-Siège en faveur du dialogue entre Cuba et les États-Unis",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/le-saint-siege-en-faveur-du-dialogue-entre-cuba-et-etats-unis.html"
+    },
+    {
+      "source": "Paix Liturgique",
+      "lane": "tradition",
+      "language": "fr",
+      "title": "UN ÉVÊQUE AMÉRICAIN EXEMPLAIRE, QUI AVAIT ÉTABLI LA PAIX LITURGIQUE DANS SON DIOCÈSE",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4556"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "Max, un chiot au sein de la famille pontificale",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/max-un-chiot-au-sein-de-la-famille-pontificale.html"
+    },
+    {
+      "source": "Riposte Catholique",
+      "lane": "outside_walls",
+      "language": "fr",
       "title": "Nomination du cardinal Christophe Pierre comme envoyé spécial du pape en Russie",
       "publishedAt": "2026-12-28T12:00:00Z",
       "url": "https://riposte-catholique.fr/archives/219912"
@@ -39,9 +71,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Angélus: saint Étienne, l’exemple de la «persévérance dans la foi»",
-      "publishedAt": "2026-12-26T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/angelus-saint-etienne-martyr-foi.html"
+      "title": "Condoléances du Pape après le décès du cardinal Julián Herranz",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/condoleances-du-pape-apres-le-deces-du-cardinal-julian-herranz.html"
     },
     {
       "source": "Riposte Catholique",
@@ -60,28 +92,12 @@
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/je-vous-apporte-la-benediction-du-pape-parolin-bambino-gesu.html"
     },
     {
-      "source": "Vatican News",
-      "lane": "vatican",
-      "language": "fr",
-      "title": "Le Pape aux jeunes de Taizé: que leur rencontre à Łódź soit source de paix et de fraternité",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-leonxiv-angelus-appel-taize-jeunesse-paix-foi.html"
-    },
-    {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
       "title": "« Les voleurs n’hésitent pas à se cacher dans le confessionnal le soir, puis à agir la nuit »",
       "publishedAt": "2026-12-27T12:00:00Z",
       "url": "https://riposte-catholique.fr/archives/219927"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "Aumônier du Pape: Noël change le regard envers les personnes vulnérables",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/aumonier-du-pape-noel-personnes-vulnerables.html"
     },
     {
       "source": "Riposte Catholique",
@@ -92,12 +108,12 @@
       "url": "https://riposte-catholique.fr/archives/219921"
     },
     {
-      "source": "Riposte Catholique",
-      "lane": "outside_walls",
+      "source": "Vatican News",
+      "lane": "official",
       "language": "fr",
-      "title": "Le film du pèlerinage de Chartres 2026 est en ligne",
-      "publishedAt": "2026-12-25T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219914"
+      "title": "Aumônier du Pape: Noël change le regard envers les personnes vulnérables",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/aumonier-du-pape-noel-personnes-vulnerables.html"
     },
     {
       "source": "Vatican News",
@@ -106,28 +122,12 @@
       "title": "Noël et l’histoire",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/noel-histoire-pape-eglise-humanite-litterature-religieuse-jesus.html"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "vatican",
-      "language": "fr",
-      "title": "Condoléances du Pape suite au décès du cardinal Justin Rigali",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/pape-deces-cardinal-justin.html"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "vatican",
-      "language": "fr",
-      "title": "Léon XIV exhorte à être artisans de paix même face aux persécutions",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/angelus-saint-etienne-martyr-de-l-eglise-persecutions.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-29T07:14:42Z",
-    "lastSucceeded": "2026-12-29T07:14:45Z",
+    "lastFetched": "2026-12-29T17:18:30Z",
+    "lastSucceeded": "2026-12-29T17:18:36Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,10 +151,10 @@
       }
     },
     "itemCounts": {
-      "vatican": 5,
+      "vatican": 3,
       "outside_walls": 5,
-      "official": 4,
-      "tradition": 0
+      "official": 5,
+      "tradition": 1
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,
