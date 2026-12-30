@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:36:41Z",
+  "generatedAt": "2026-12-30T17:02:57Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -11,6 +11,70 @@
     "subtitle": "Some reflections that can guide our prayer during this Octave of Christmas."
   },
   "headlines": [
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Pope Leo XIV accepts resignation of Cardinal López Romero following sexual misconduct allegations",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-leo-xiv-accepts-resignation-of-cardinal-lopez-romero-following-sexual-misconduct-allegations/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Vietnam imposes restrictions on online worship whilst negotiations continue over papal visit",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/vietnam-imposes-restrictions-on-online-worship-whilst-negotiations-continue-over-papal-visit/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "Resignations and Appointments",
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/30/261230a.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "Durandus on the Sunday within the Octave of Christmas",
+      "publishedAt": "2026-12-30T12:30:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/durandus-on-sunday-within-octave-of.html"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Pope Leo XIV monitoring situation in Cuba following US airstrike",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-leo-xiv-monitoring-situation-in-cuba-following-us-airstrike/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Minneapolis basilica uncovers sacred artwork concealed during post-Vatican II renovations",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/minneapolis-basilica-uncovers-sacred-artwork-concealed-during-post-vatican-ii-renovations/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "General Audience",
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/30/261230b.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "The Sarum Sequence for St Thomas of Canterbury",
+      "publishedAt": "2026-12-29T15:45:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-sarum-sequence-for-st-thomas-of.html"
+    },
     {
       "source": "Ad Vaticanum",
       "lane": "vatican",
@@ -31,41 +95,9 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Notice from the Office of Liturgical Celebrations",
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/29/261229a.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The Sarum Sequence for St Thomas of Canterbury",
-      "publishedAt": "2026-12-29T15:45:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-sarum-sequence-for-st-thomas-of.html"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Pope Leo XIV could make state visit to UK in 2027",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-could-make-state-visit-to-uk-in-2027/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Californian priest criticised for AI-generated Christmas ‘video’ homily",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/californian-priest-criticised-for-ai-generated-christmas-video-homily/"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/28/261228a.html"
+      "title": "Telegram of the Holy Father on the death of His Eminence Cardinal Felipe Arizmendi Esquivel",
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/30/261230c.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -76,28 +108,12 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/the-khor-virap-monastery-in-armenia.html"
     },
     {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "Pope Leo XIV makes intergenerational appeal for Holy Family feast day",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-our-homes-are-privileged-places-of-gods-presence/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Former Vatican priest claims several Catholic bishops are Freemasons",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/austrian-priest-claims-several-catholic-bishops-belong-to-freemasonry/"
-    },
-    {
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "Message of the Holy Father, signed by Cardinal Secretary of State Pietro Parolin, for the 49th European Meeting of young people organized by the Taizé Community in Łódź",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/28/261228b.html"
+      "title": "Notice from the Office of Liturgical Celebrations",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/29/261229a.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -106,28 +122,12 @@
       "title": "The Feast of the Holy Innocents 2026",
       "publishedAt": "2026-12-28T13:30:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-feast-of-holy-innocents-2026.html"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "The Pope’s words at the Angelus prayer",
-      "publishedAt": "2026-12-27T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/27/261227a.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "The Blessing of Wine on the Feast of St John the Evangelist",
-      "publishedAt": "2026-12-27T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-blessing-of-wine-on-feast-of-st.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-30T06:36:38Z",
-    "lastSucceeded": "2026-12-30T06:36:41Z",
+    "lastFetched": "2026-12-30T17:02:53Z",
+    "lastSucceeded": "2026-12-30T17:02:57Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -147,7 +147,7 @@
       },
       "holy_see_en": {
         "ok": true,
-        "count": 4
+        "count": 5
       }
     },
     "itemCounts": {
@@ -157,7 +157,7 @@
       "tradition": 4
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 0,
+    "duplicatesRemoved": 1,
     "policy": {
       "target": 14,
       "hardMax": 15,
