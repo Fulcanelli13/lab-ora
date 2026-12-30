@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:02:57Z",
+  "generatedAt": "2026-12-30T23:39:54Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Durandus on the Sunday within the Octave of Christmas",
-      "publishedAt": "2026-12-30T12:30:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/durandus-on-sunday-within-octave-of.html"
+      "title": "Advent Fulfilled: The Christmas Sequences of the Use of Paris - Guest Article by Fr Jean-Pierre Herman",
+      "publishedAt": "2026-12-30T21:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/advent-fulfilled-christmas-sequences-of.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Sarum Sequence for St Thomas of Canterbury",
-      "publishedAt": "2026-12-29T15:45:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-sarum-sequence-for-st-thomas-of.html"
+      "title": "Durandus on the Sunday within the Octave of Christmas",
+      "publishedAt": "2026-12-30T12:30:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/durandus-on-sunday-within-octave-of.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -103,9 +103,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Khor Virap Monastery in Armenia",
-      "publishedAt": "2026-12-28T21:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-khor-virap-monastery-in-armenia.html"
+      "title": "The Sarum Sequence for St Thomas of Canterbury",
+      "publishedAt": "2026-12-29T15:45:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-sarum-sequence-for-st-thomas-of.html"
     },
     {
       "source": "Holy See Press Office",
@@ -119,15 +119,15 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Feast of the Holy Innocents 2026",
-      "publishedAt": "2026-12-28T13:30:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-feast-of-holy-innocents-2026.html"
+      "title": "The Khor Virap Monastery in Armenia",
+      "publishedAt": "2026-12-28T21:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-khor-virap-monastery-in-armenia.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-30T17:02:53Z",
-    "lastSucceeded": "2026-12-30T17:02:57Z",
+    "lastFetched": "2026-12-30T23:39:50Z",
+    "lastSucceeded": "2026-12-30T23:39:54Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
