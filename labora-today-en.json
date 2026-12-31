@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:30:45Z",
+  "generatedAt": "2026-12-31T17:15:43Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -15,17 +15,17 @@
       "source": "Ad Vaticanum",
       "lane": "vatican",
       "language": "en",
-      "title": "Pope Leo XIV accepts resignation of Cardinal López Romero following sexual misconduct allegations",
+      "title": "President of Vatican foundation referred to prosecutors over suspected perjury",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/pope-leo-xiv-accepts-resignation-of-cardinal-lopez-romero-following-sexual-misconduct-allegations/"
+      "url": "https://advaticanum.com/article/president-of-vatican-foundation-referred-to-prosecutors-over-suspected-perjury/"
     },
     {
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Vietnam imposes restrictions on online worship whilst negotiations continue over papal visit",
+      "title": "Pope Leo XIV defends priestly celibacy in final general audience of 2026",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/vietnam-imposes-restrictions-on-online-worship-whilst-negotiations-continue-over-papal-visit/"
+      "url": "https://advaticanum.com/article/pope-leo-xiv-defends-priestly-celibacy-in-final-general-audience-of-2026/"
     },
     {
       "source": "Holy See Press Office",
@@ -34,6 +34,38 @@
       "title": "Resignations and Appointments",
       "publishedAt": "2026-12-30T12:00:00Z",
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/30/261230a.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
+      "title": "The Legend of Pope St Silvester I",
+      "publishedAt": "2026-12-31T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-legend-of-pope-st-silvester-i.html"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
+      "language": "en",
+      "title": "Pope Leo XIV accepts resignation of Cardinal López Romero following sexual misconduct allegations",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-leo-xiv-accepts-resignation-of-cardinal-lopez-romero-following-sexual-misconduct-allegations/"
+    },
+    {
+      "source": "Ad Vaticanum",
+      "lane": "outside_walls",
+      "language": "en",
+      "title": "Pope Leo XIV pays tribute to cardinal who secured Vatican approval for indigenous liturgical adaptations",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/pope-leo-xiv-pays-tribute-to-cardinal-who-secured-vatican-approval-for-indigenous-liturgical-adaptations/"
+    },
+    {
+      "source": "Holy See Press Office",
+      "lane": "official",
+      "language": "en",
+      "title": "General Audience",
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/30/261230b.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -55,41 +87,9 @@
       "source": "Ad Vaticanum",
       "lane": "outside_walls",
       "language": "en",
-      "title": "Minneapolis basilica uncovers sacred artwork concealed during post-Vatican II renovations",
+      "title": "Vietnam imposes restrictions on online worship whilst negotiations continue over papal visit",
       "publishedAt": null,
-      "url": "https://advaticanum.com/article/minneapolis-basilica-uncovers-sacred-artwork-concealed-during-post-vatican-ii-renovations/"
-    },
-    {
-      "source": "Holy See Press Office",
-      "lane": "official",
-      "language": "en",
-      "title": "General Audience",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/30/261230b.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Durandus on the Sunday within the Octave of Christmas",
-      "publishedAt": "2026-12-30T12:30:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/durandus-on-sunday-within-octave-of.html"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "vatican",
-      "language": "en",
-      "title": "‘Papal puppy’ not the Pope’s Pet",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/papal-puppy-not-the-popes-pet/"
-    },
-    {
-      "source": "Ad Vaticanum",
-      "lane": "outside_walls",
-      "language": "en",
-      "title": "Irish bishop challenges Bishop Barron’s criticism of Ireland’s Christmas address",
-      "publishedAt": null,
-      "url": "https://advaticanum.com/article/irish-bishop-challenges-bishop-barron-on-criticism-of-irelands-christmas-address/"
+      "url": "https://advaticanum.com/article/vietnam-imposes-restrictions-on-online-worship-whilst-negotiations-continue-over-papal-visit/"
     },
     {
       "source": "Holy See Press Office",
@@ -103,9 +103,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Sarum Sequence for St Thomas of Canterbury",
-      "publishedAt": "2026-12-29T15:45:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-sarum-sequence-for-st-thomas-of.html"
+      "title": "Durandus on the Sunday within the Octave of Christmas",
+      "publishedAt": "2026-12-30T12:30:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/durandus-on-sunday-within-octave-of.html"
     },
     {
       "source": "Holy See Press Office",
@@ -119,15 +119,15 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Khor Virap Monastery in Armenia",
-      "publishedAt": "2026-12-28T21:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-khor-virap-monastery-in-armenia.html"
+      "title": "The Sarum Sequence for St Thomas of Canterbury",
+      "publishedAt": "2026-12-29T15:45:00Z",
+      "url": "https://www.newliturgicalmovement.org/2026/12/the-sarum-sequence-for-st-thomas-of.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-31T06:30:41Z",
-    "lastSucceeded": "2026-12-31T06:30:45Z",
+    "lastFetched": "2026-12-31T17:15:39Z",
+    "lastSucceeded": "2026-12-31T17:15:43Z",
     "adapters": {
       "opus_dei": {
         "ok": true,

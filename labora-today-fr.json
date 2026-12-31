@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:30:55Z",
+  "generatedAt": "2026-12-31T17:15:52Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -15,9 +15,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Obsèques du cardinal Julián: Léon XIV salue un serviteur discret et dévoué de l’Église",
+      "title": "Sous le signe de l’unité, l’année 2026 de Léon XIV: une voix de paix dans un monde meurtri",
       "publishedAt": "2026-12-30T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/obseques-cardinal-julian-leon-xiv-salue-serviteur-discret-devoue.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/sous-le-signe-de-l-unite-l-annee-2026-de-leon-xiv-une-voix-de.html"
     },
     {
       "source": "Riposte Catholique",
@@ -36,20 +36,12 @@
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/le-saint-siege-en-faveur-du-dialogue-entre-cuba-et-etats-unis.html"
     },
     {
-      "source": "Paix Liturgique",
-      "lane": "tradition",
-      "language": "fr",
-      "title": "LETTRE DE L'ABBE PELLABEUF DU 9 SEPTEMBRE 2021 AU SOUVERAIN PONTIFE POUR L'ABROGATION DE TRADITIONIS CUSTODES",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4557"
-    },
-    {
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Audience générale: «le prêtre doit servir, nourrir et édifier la communauté chrétienne»",
+      "title": "Obsèques du cardinal Julián: Léon XIV salue un serviteur discret et dévoué de l’Église",
       "publishedAt": "2026-12-30T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/audience-generale-pretre-servir-nourrir-edifier-communaute.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/obseques-cardinal-julian-leon-xiv-salue-serviteur-discret-devoue.html"
     },
     {
       "source": "Riposte Catholique",
@@ -71,9 +63,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Le Pape appelle Cuba et les États-Unis à dialoguer pour le bien du peuple cubain",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/appel-pape-cuba-etats-unis-dialoguer-pour-le-bien-du-peuple.html"
+      "title": "Audience générale: «le prêtre doit servir, nourrir et édifier la communauté chrétienne»",
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/audience-generale-pretre-servir-nourrir-edifier-communaute.html"
     },
     {
       "source": "Riposte Catholique",
@@ -122,12 +114,20 @@
       "title": "Noël et l’histoire",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/noel-histoire-pape-eglise-humanite-litterature-religieuse-jesus.html"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "Hommage du Pape au cardinal Arizmendi Esquivel décédé au Mexique",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/condoleances-pape-deces-du-cardinal-arizmendi-esquivel-mexique.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-31T06:30:45Z",
-    "lastSucceeded": "2026-12-31T06:30:55Z",
+    "lastFetched": "2026-12-31T17:15:43Z",
+    "lastSucceeded": "2026-12-31T17:15:52Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,10 +151,10 @@
       }
     },
     "itemCounts": {
-      "vatican": 3,
+      "vatican": 4,
       "outside_walls": 5,
       "official": 5,
-      "tradition": 1
+      "tradition": 0
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,
