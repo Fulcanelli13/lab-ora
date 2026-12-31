@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:15:52Z",
+  "generatedAt": "2026-12-31T23:39:24Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -15,9 +15,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Sous le signe de l’unité, l’année 2026 de Léon XIV: une voix de paix dans un monde meurtri",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/sous-le-signe-de-l-unite-l-annee-2026-de-leon-xiv-une-voix-de.html"
+      "title": "Léon XIV invite à investir davantage dans l'éducation catholique des plus jeunes",
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-vepres-te-deum-31-decembre-2026-saint-pierre-homelie.html"
     },
     {
       "source": "Riposte Catholique",
@@ -39,9 +39,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Obsèques du cardinal Julián: Léon XIV salue un serviteur discret et dévoué de l’Église",
+      "title": "L’année 2026 de Léon XIV, sous le signe de l’unité et de la paix dans un monde meurtri",
       "publishedAt": "2026-12-30T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/obseques-cardinal-julian-leon-xiv-salue-serviteur-discret-devoue.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/sous-le-signe-de-l-unite-l-annee-2026-de-leon-xiv-une-voix-de.html"
     },
     {
       "source": "Riposte Catholique",
@@ -63,9 +63,9 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Audience générale: «le prêtre doit servir, nourrir et édifier la communauté chrétienne»",
+      "title": "Obsèques du cardinal Julián: Léon XIV salue un serviteur discret et dévoué de l’Église",
       "publishedAt": "2026-12-30T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/audience-generale-pretre-servir-nourrir-edifier-communaute.html"
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/obseques-cardinal-julian-leon-xiv-salue-serviteur-discret-devoue.html"
     },
     {
       "source": "Riposte Catholique",
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-31T17:15:43Z",
-    "lastSucceeded": "2026-12-31T17:15:52Z",
+    "lastFetched": "2026-12-31T23:39:10Z",
+    "lastSucceeded": "2026-12-31T23:39:24Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
