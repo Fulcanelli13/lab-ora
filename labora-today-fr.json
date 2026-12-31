@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30T23:40:07Z",
+  "generatedAt": "2026-12-31T06:30:55Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : 30 décembre",
-    "date": "2026-12-30",
-    "url": "https://opusdei.org/fr/meditation/meditation-30-decembre/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : Anne, la prophétesse annonce l’arrivée du Messie ; Jésus grandissait comme un enfant comme les autres ; les temps de Dieu."
+    "title": "Méditation : 31 décembre",
+    "date": "2026-12-31",
+    "url": "https://opusdei.org/fr/meditation/meditation-31-decembre/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : la fin de l’année, occasion d'un bilan ; offrir au Seigneur ce que nous sommes ; merci, pardon, aide-moi davantage."
   },
   "headlines": [
     {
@@ -34,6 +34,14 @@
       "title": "L'engagement du Saint-Siège en faveur du dialogue entre Cuba et les États-Unis",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/le-saint-siege-en-faveur-du-dialogue-entre-cuba-et-etats-unis.html"
+    },
+    {
+      "source": "Paix Liturgique",
+      "lane": "tradition",
+      "language": "fr",
+      "title": "LETTRE DE L'ABBE PELLABEUF DU 9 SEPTEMBRE 2021 AU SOUVERAIN PONTIFE POUR L'ABROGATION DE TRADITIONIS CUSTODES",
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "url": "http://www.paixliturgique.fr/aff_lettre.asp?LET_N_ID=4557"
     },
     {
       "source": "Vatican News",
@@ -114,20 +122,12 @@
       "title": "Noël et l’histoire",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/noel-histoire-pape-eglise-humanite-litterature-religieuse-jesus.html"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "vatican",
-      "language": "fr",
-      "title": "Hommage du Pape au cardinal Arizmendi Esquivel décédé au Mexique",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/condoleances-pape-deces-du-cardinal-arizmendi-esquivel-mexique.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2026-12-30T23:39:55Z",
-    "lastSucceeded": "2026-12-30T23:40:07Z",
+    "lastFetched": "2026-12-31T06:30:45Z",
+    "lastSucceeded": "2026-12-31T06:30:55Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,10 +151,10 @@
       }
     },
     "itemCounts": {
-      "vatican": 4,
+      "vatican": 3,
       "outside_walls": 5,
       "official": 5,
-      "tradition": 0
+      "tradition": 1
     },
     "discardedMalformed": 0,
     "duplicatesRemoved": 0,
