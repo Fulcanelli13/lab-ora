@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:29:14Z",
+  "generatedAt": "2027-01-01T23:44:26Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -39,9 +39,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Santa Maria in Trastevere",
-      "publishedAt": "2027-01-01T15:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2027/01/santa-maria-in-trastevere.html"
+      "title": "The Feast of the Circumcision 2027",
+      "publishedAt": "2027-01-01T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2027/01/the-feast-of-circumcision-2027.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -71,9 +71,9 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Veni, Creator Spiritus!",
-      "publishedAt": "2027-01-01T12:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2027/01/veni-creator-spiritus.html"
+      "title": "Santa Maria in Trastevere",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2027/01/santa-maria-in-trastevere.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -103,6 +103,14 @@
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
+      "title": "Veni, Creator Spiritus!",
+      "publishedAt": "2027-01-01T12:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2027/01/veni-creator-spiritus.html"
+    },
+    {
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
+      "language": "en",
       "title": "Te Deum Laudamus",
       "publishedAt": "2026-12-31T23:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/te-deum-laudamus.html"
@@ -114,20 +122,12 @@
       "title": "The Legend of Pope St Silvester I",
       "publishedAt": "2026-12-31T13:00:00Z",
       "url": "https://www.newliturgicalmovement.org/2026/12/the-legend-of-pope-st-silvester-i.html"
-    },
-    {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
-      "language": "en",
-      "title": "Advent Fulfilled: The Christmas Sequences of the Use of Paris - Guest Article by Fr Jean-Pierre Herman",
-      "publishedAt": "2026-12-30T21:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/advent-fulfilled-christmas-sequences-of.html"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2027-01-01T17:29:10Z",
-    "lastSucceeded": "2027-01-01T17:29:14Z",
+    "lastFetched": "2027-01-01T23:44:23Z",
+    "lastSucceeded": "2027-01-01T23:44:26Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
