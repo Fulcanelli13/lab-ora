@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T23:39:09Z",
+  "generatedAt": "2027-01-01T07:00:14Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "en",
-    "title": "Meditations: 31 December",
-    "date": "2026-12-31",
-    "url": "https://opusdei.org/en/meditation/meditation-31-december/",
-    "subtitle": "Some reflections that can assist our prayer on the last day of the year."
+    "title": "Meditations: 1 January, Holy Mary, Mother of God",
+    "date": "2027-01-01",
+    "url": "https://opusdei.org/en/meditation/meditation-1-january-holy-mary-mother-of-god/",
+    "subtitle": "Some reflections that can nourish our prayer on the feast of Holy Mary, Mother of God. The topics are: contemplating Mary; Mary’s motherhood; receiving Jesus as Mary did."
   },
   "headlines": [
     {
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2026-12-31T23:39:07Z",
-    "lastSucceeded": "2026-12-31T23:39:09Z",
+    "lastFetched": "2027-01-01T07:00:11Z",
+    "lastSucceeded": "2027-01-01T07:00:14Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -147,7 +147,7 @@
       },
       "holy_see_en": {
         "ok": true,
-        "count": 5
+        "count": 4
       }
     },
     "itemCounts": {
@@ -157,7 +157,7 @@
       "tradition": 4
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 1,
+    "duplicatesRemoved": 0,
     "policy": {
       "target": 14,
       "hardMax": 15,
