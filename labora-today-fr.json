@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:00:30Z",
+  "generatedAt": "2027-01-01T17:29:23Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -15,17 +15,17 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Léon XIV invite à investir davantage dans l'éducation catholique des plus jeunes",
-      "publishedAt": "2026-12-31T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-vepres-te-deum-31-decembre-2026-saint-pierre-homelie.html"
+      "title": "Angélus: «Oui, la paix existe déjà, elle est un don de Dieu»",
+      "publishedAt": "2027-01-01T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2027-01/angelus-pape-leon-solennite-vierge-marie-paix.html"
     },
     {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Retour sur un évêque méconnu qui autorisa largement le rite tridentin dans son diocèse",
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219943"
+      "title": "Riposte catholique souhaite une sainte année 2027 à tous ses lecteurs",
+      "publishedAt": "2027-01-01T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219949"
     },
     {
       "source": "Vatican News",
@@ -47,17 +47,17 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "L’année 2026 de Léon XIV, sous le signe de l’unité et de la paix dans un monde meurtri",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/sous-le-signe-de-l-unite-l-annee-2026-de-leon-xiv-une-voix-de.html"
+      "title": "Léon XIV: «Le nom de Jésus indique le chemin par lequel Dieu sauve»",
+      "publishedAt": "2027-01-01T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2027-01/messe-solennite-vierge-marie-pape-leon-homelie.html"
     },
     {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Nomination du cardinal Christophe Pierre comme envoyé spécial du pape en Russie",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219912"
+      "title": "Retour sur un évêque méconnu qui autorisa largement le rite tridentin dans son diocèse",
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219943"
     },
     {
       "source": "Vatican News",
@@ -71,17 +71,17 @@
       "source": "Vatican News",
       "lane": "vatican",
       "language": "fr",
-      "title": "Obsèques du cardinal Julián: Léon XIV salue un serviteur discret et dévoué de l’Église",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/obseques-cardinal-julian-leon-xiv-salue-serviteur-discret-devoue.html"
+      "title": "Léon XIV invite à investir davantage dans l'éducation catholique des plus jeunes",
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/leon-xiv-vepres-te-deum-31-decembre-2026-saint-pierre-homelie.html"
     },
     {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
-      "title": "Décès du cardinal Justin Rigali",
-      "publishedAt": "2026-12-27T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219934"
+      "title": "Nomination du cardinal Christophe Pierre comme envoyé spécial du pape en Russie",
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219912"
     },
     {
       "source": "Vatican News",
@@ -92,6 +92,22 @@
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/je-vous-apporte-la-benediction-du-pape-parolin-bambino-gesu.html"
     },
     {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "L’année 2026 de Léon XIV, sous le signe de l’unité et de la paix dans un monde meurtri",
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/sous-le-signe-de-l-unite-l-annee-2026-de-leon-xiv-une-voix-de.html"
+    },
+    {
+      "source": "Riposte Catholique",
+      "lane": "outside_walls",
+      "language": "fr",
+      "title": "Décès du cardinal Justin Rigali",
+      "publishedAt": "2026-12-27T12:00:00Z",
+      "url": "https://riposte-catholique.fr/archives/219934"
+    },
+    {
       "source": "Riposte Catholique",
       "lane": "outside_walls",
       "language": "fr",
@@ -100,34 +116,18 @@
       "url": "https://riposte-catholique.fr/archives/219927"
     },
     {
-      "source": "Riposte Catholique",
-      "lane": "outside_walls",
-      "language": "fr",
-      "title": "Fête de saint Étienne, protomartyr",
-      "publishedAt": "2026-12-26T12:00:00Z",
-      "url": "https://riposte-catholique.fr/archives/219921"
-    },
-    {
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
       "title": "Aumônier du Pape: Noël change le regard envers les personnes vulnérables",
       "publishedAt": null,
       "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/aumonier-du-pape-noel-personnes-vulnerables.html"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "official",
-      "language": "fr",
-      "title": "Noël et l’histoire",
-      "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/noel-histoire-pape-eglise-humanite-litterature-religieuse-jesus.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2027-01-01T07:00:14Z",
-    "lastSucceeded": "2027-01-01T07:00:30Z",
+    "lastFetched": "2027-01-01T17:29:14Z",
+    "lastSucceeded": "2027-01-01T17:29:23Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -151,9 +151,9 @@
       }
     },
     "itemCounts": {
-      "vatican": 3,
+      "vatican": 4,
       "outside_walls": 5,
-      "official": 5,
+      "official": 4,
       "tradition": 1
     },
     "discardedMalformed": 0,
