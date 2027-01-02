@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-01T23:44:32Z",
+  "generatedAt": "2027-01-02T06:30:13Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
     "lane": "meditation",
     "language": "fr",
-    "title": "Méditation : 1er janvier, Sainte Marie, Mère de Dieu",
-    "date": "2027-01-01",
-    "url": "https://opusdei.org/fr/meditation/meditation-1er-janvier-sainte-marie-mere-de-dieu/",
-    "subtitle": "Les thèmes proposés pour la méditation du jour sont : contempler Marie ; la maternité de Marie, recevoir Jésus à la manière de Marie."
+    "title": "Méditation : 2 Janvier",
+    "date": "2027-01-02",
+    "url": "https://opusdei.org/fr/meditation/meditation-2-janvier/",
+    "subtitle": "Les thèmes proposés pour la méditation du jour sont : la centralité de Jésus-Christ : « demeurez en moi » ; union avec le Christ ; le Baptiste, modèle pour suivre le Seigneur."
   },
   "headlines": [
     {
@@ -126,8 +126,8 @@
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2027-01-01T23:44:26Z",
-    "lastSucceeded": "2027-01-01T23:44:32Z",
+    "lastFetched": "2027-01-02T06:30:08Z",
+    "lastSucceeded": "2027-01-02T06:30:13Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
