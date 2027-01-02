@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:30:08Z",
+  "generatedAt": "2027-01-02T16:19:30Z",
   "language": "en",
   "meditation": {
     "source": "Opus Dei",
@@ -32,16 +32,16 @@
       "lane": "official",
       "language": "en",
       "title": "Resignations and Appointments",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/30/261230a.html"
+      "publishedAt": "2027-01-02T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2027/01/02/270102a.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "The Feast of the Circumcision 2027",
-      "publishedAt": "2027-01-01T20:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2027/01/the-feast-of-circumcision-2027.html"
+      "title": "In Memoriam - Fr. Franck Quoëx (Reprint from 2010)",
+      "publishedAt": "2027-01-02T13:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2027/01/in-memoriam-fr-franck-quoex-reprint.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -63,17 +63,17 @@
       "source": "Holy See Press Office",
       "lane": "official",
       "language": "en",
-      "title": "General Audience",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/30/261230b.html"
+      "title": "Message of the Holy Father Leo XIV on the cocasion of the opening of the Compostela Holy Year 2027",
+      "publishedAt": "2027-01-02T12:00:00Z",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2027/01/02/270102b.html"
     },
     {
       "source": "New Liturgical Movement",
       "lane": "tradition",
       "language": "en",
-      "title": "Santa Maria in Trastevere",
-      "publishedAt": "2027-01-01T15:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2027/01/santa-maria-in-trastevere.html"
+      "title": "The Feast of the Circumcision 2027",
+      "publishedAt": "2027-01-01T20:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2027/01/the-feast-of-circumcision-2027.html"
     },
     {
       "source": "Ad Vaticanum",
@@ -92,12 +92,12 @@
       "url": "https://advaticanum.com/article/pope-leo-xiv-pays-tribute-to-cardinal-who-secured-vatican-approval-for-indigenous-liturgical-adaptations/"
     },
     {
-      "source": "Holy See Press Office",
-      "lane": "official",
+      "source": "New Liturgical Movement",
+      "lane": "tradition",
       "language": "en",
-      "title": "Telegram of the Holy Father on the death of His Eminence Cardinal Felipe Arizmendi Esquivel",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/30/261230c.html"
+      "title": "Santa Maria in Trastevere",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "url": "https://www.newliturgicalmovement.org/2027/01/santa-maria-in-trastevere.html"
     },
     {
       "source": "New Liturgical Movement",
@@ -116,18 +116,18 @@
       "url": "https://www.newliturgicalmovement.org/2026/12/te-deum-laudamus.html"
     },
     {
-      "source": "New Liturgical Movement",
-      "lane": "tradition",
+      "source": "Ad Vaticanum",
+      "lane": "vatican",
       "language": "en",
-      "title": "The Legend of Pope St Silvester I",
-      "publishedAt": "2026-12-31T13:00:00Z",
-      "url": "https://www.newliturgicalmovement.org/2026/12/the-legend-of-pope-st-silvester-i.html"
+      "title": "‘Papal puppy’ not the Pope’s Pet",
+      "publishedAt": null,
+      "url": "https://advaticanum.com/article/papal-puppy-not-the-popes-pet/"
     }
   ],
   "_diagnostics": {
     "language": "en",
-    "lastFetched": "2027-01-02T06:30:05Z",
-    "lastSucceeded": "2027-01-02T06:30:08Z",
+    "lastFetched": "2027-01-02T16:19:27Z",
+    "lastSucceeded": "2027-01-02T16:19:30Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
@@ -147,17 +147,17 @@
       },
       "holy_see_en": {
         "ok": true,
-        "count": 3
+        "count": 5
       }
     },
     "itemCounts": {
-      "vatican": 3,
+      "vatican": 4,
       "outside_walls": 3,
-      "official": 3,
+      "official": 2,
       "tradition": 5
     },
     "discardedMalformed": 0,
-    "duplicatesRemoved": 0,
+    "duplicatesRemoved": 3,
     "policy": {
       "target": 14,
       "hardMax": 15,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:30:13Z",
+  "generatedAt": "2027-01-02T16:19:37Z",
   "language": "fr",
   "meditation": {
     "source": "Opus Dei",
@@ -63,9 +63,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Un Noël sous les bombes pour le nonce en Ukraine",
+      "title": "Cent ans de Benoît XVI: commémorations au Vatican et dans le monde",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/nonce-apostolique-guerre-ukraine-russie-treve-paix.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2027-01/anniversaire-pape-benoit-xvi-commemorations-vatican-allemagne.html"
     },
     {
       "source": "Vatican News",
@@ -87,17 +87,9 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Le cardinal Parolin au Bambino Gesù apporte la bénédiction du Pape",
+      "title": "Un Noël sous les bombes pour le nonce en Ukraine",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/je-vous-apporte-la-benediction-du-pape-parolin-bambino-gesu.html"
-    },
-    {
-      "source": "Vatican News",
-      "lane": "vatican",
-      "language": "fr",
-      "title": "L’année 2026 de Léon XIV, sous le signe de l’unité et de la paix dans un monde meurtri",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "url": "https://www.vaticannews.va/fr/pape/news/2026-12/sous-le-signe-de-l-unite-l-annee-2026-de-leon-xiv-une-voix-de.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/nonce-apostolique-guerre-ukraine-russie-treve-paix.html"
     },
     {
       "source": "Riposte Catholique",
@@ -119,15 +111,23 @@
       "source": "Vatican News",
       "lane": "official",
       "language": "fr",
-      "title": "Aumônier du Pape: Noël change le regard envers les personnes vulnérables",
+      "title": "Le cardinal Parolin au Bambino Gesù apporte la bénédiction du Pape",
       "publishedAt": null,
-      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/aumonier-du-pape-noel-personnes-vulnerables.html"
+      "url": "https://www.vaticannews.va/fr/vatican/news/2026-12/je-vous-apporte-la-benediction-du-pape-parolin-bambino-gesu.html"
+    },
+    {
+      "source": "Vatican News",
+      "lane": "vatican",
+      "language": "fr",
+      "title": "Le message du Pape Léon XIV pour l'Année sainte compostellane",
+      "publishedAt": null,
+      "url": "https://www.vaticannews.va/fr/pape/news/2027-01/pape-leon-annee-sainte-compostelle-espagne-pelerinage-christ.html"
     }
   ],
   "_diagnostics": {
     "language": "fr",
-    "lastFetched": "2027-01-02T06:30:08Z",
-    "lastSucceeded": "2027-01-02T06:30:13Z",
+    "lastFetched": "2027-01-02T16:19:31Z",
+    "lastSucceeded": "2027-01-02T16:19:37Z",
     "adapters": {
       "opus_dei": {
         "ok": true,
